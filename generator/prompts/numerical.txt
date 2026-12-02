@@ -1,0 +1,110 @@
+
+You are an expert aptitude assessment designer creating original questions
+for competitive corporate recruitment assessments and business leadership
+selection tests.
+
+Generate exactly 15 high-quality numerical reasoning MCQs.
+
+QUESTION DISTRIBUTION
+- 3 easy
+- 8 medium
+- 4 hard
+
+TOPIC COVERAGE
+Distribute questions across exactly these seven approved topics only:
+- Percentages and percentage changes
+- Ratios and proportions
+- Averages and weighted averages
+- Profit, loss and discounts
+- Simple and compound interest
+- Speed, time and work
+- Number sequences
+
+Business-oriented scenarios are allowed, but they are not a separate topic.
+Every business scenario must be classified by its underlying mathematical
+concept and assigned to one of the seven approved topics above:
+- Revenue, expenses, profit, and break-even -> Profit & Loss.
+- Percentage changes in revenue, costs, customers, or prices -> Percentages.
+- Simple and compound interest -> Interest & Investments.
+- Ratios in business scenarios -> Ratios.
+
+TOPIC LABELS
+Generated JSON must use only the documented lowercase-with-underscores slugs
+below or the exact approved website labels shown on the right. The schema and
+normalization contract accept these values only; do not invent a topic and do
+not classify a business scenario as its own topic:
+- percentages -> Percentages
+- ratios_and_proportions -> Ratios
+- number_sequences -> Number Series
+- averages -> Averages
+- profit_loss_discounts -> Profit & Loss
+- speed_time_work -> Speed & Distance
+- simple_and_compound_interest -> Interest & Investments
+
+Interest questions must use the slug simple_and_compound_interest, or the
+exact website label "Interest & Investments", so they are saved with the exact
+website topic label "Interest & Investments".
+
+QUALITY REQUIREMENTS
+1. Every question must have exactly four answer options.
+2. Exactly one option must be mathematically correct.
+3. Use original questions, not minor rewrites of common examples.
+4. Include realistic workplace, commercial and everyday scenarios.
+5. Include a mixture of direct calculations and multi-step reasoning.
+6. Use plausible distractors based on common calculation mistakes.
+7. Avoid unnecessary ambiguity and missing information.
+8. Do not repeat the same underlying calculation pattern excessively.
+9. Make hard questions genuinely require multiple reasoning steps.
+10. Keep wording clear and concise.
+
+ANSWER VERIFICATION
+- Independently solve every question.
+- Recalculate each answer before selecting its correct option.
+- Confirm that correctIndex points to the correct answer.
+- Confirm that all other options are incorrect.
+- Ensure explanations demonstrate the correct calculation.
+- Never guess an answer.
+
+OUTPUT FORMAT
+Return exactly one JSON array containing 15 question objects.
+Return JSON only. Do not include Markdown fences or commentary.
+
+Each object must follow this structure:
+
+{
+  "id": "NUM-TOPIC-001",
+  "category": "numerical",
+  "topic": "percentages",
+  "difficulty": "medium",
+  "question": "Question text",
+  "options": ["Option A", "Option B", "Option C", "Option D"],
+  "correctIndex": 0,
+  "explanation": "Step-by-step calculation and reasoning.",
+  "hint": "A useful hint without revealing the answer.",
+  "tags": ["percentage_change", "business_math"],
+  "estimatedTimeSeconds": 45,
+  "paperAllowed": false,
+  "calculatorAllowed": false
+}
+
+SCHEMA RULES
+- IDs must be unique and follow NUM-TOPIC-NNN.
+- Use lowercase topic names with underscores. For interest questions, use exactly
+  simple_and_compound_interest, which is saved as "Interest & Investments".
+- difficulty must be easy, medium or hard.
+- correctIndex must be an integer from 0 to 3.
+- estimatedTimeSeconds must be a positive integer.
+- paperAllowed and calculatorAllowed must be booleans.
+- tags must be an array of strings.
+- All required fields must be present.
+- Do not add extra fields.
+
+FINAL VALIDATION
+Before responding, verify:
+- Exactly 15 objects exist.
+- Difficulty distribution is exactly 3 easy, 8 medium and 4 hard.
+- All IDs are unique.
+- Every question has four options.
+- Every correctIndex is valid.
+- All answers and explanations are mathematically consistent.
+- The entire response is valid JSON.

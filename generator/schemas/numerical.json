@@ -1,0 +1,72 @@
+
+{
+  "type": "ARRAY",
+  "items": {
+    "type": "OBJECT",
+    "properties": {
+      "id": {
+        "type": "STRING"
+      },
+      "category": {
+        "type": "STRING",
+        "enum": ["numerical"]
+      },
+      "topic": {
+        "type": "STRING",
+        "description": "Use a lowercase underscore slug. Interest questions must use 'simple_and_compound_interest', which is saved with the exact website topic label 'Interest & Investments'."
+      },
+      "difficulty": {
+        "type": "STRING",
+        "enum": ["easy", "medium", "hard"]
+      },
+      "question": {
+        "type": "STRING"
+      },
+      "options": {
+        "type": "ARRAY",
+        "items": {
+          "type": "STRING"
+        }
+      },
+      "correctIndex": {
+        "type": "INTEGER"
+      },
+      "explanation": {
+        "type": "STRING"
+      },
+      "hint": {
+        "type": "STRING"
+      },
+      "tags": {
+        "type": "ARRAY",
+        "items": {
+          "type": "STRING"
+        }
+      },
+      "estimatedTimeSeconds": {
+        "type": "INTEGER"
+      },
+      "paperAllowed": {
+        "type": "BOOLEAN"
+      },
+      "calculatorAllowed": {
+        "type": "BOOLEAN"
+      }
+    },
+    "required": [
+      "id",
+      "category",
+      "topic",
+      "difficulty",
+      "question",
+      "options",
+      "correctIndex",
+      "explanation",
+      "hint",
+      "tags",
+      "estimatedTimeSeconds",
+      "paperAllowed",
+      "calculatorAllowed"
+    ]
+  }
+}

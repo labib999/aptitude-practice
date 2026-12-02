@@ -1,0 +1,78 @@
+
+{
+  "type": "ARRAY",
+  "items": {
+    "type": "OBJECT",
+    "properties": {
+      "id": {"type": "STRING"},
+      "category": {
+        "type": "STRING",
+        "enum": ["abstract_reasoning"]
+      },
+      "topic": {"type": "STRING"},
+      "difficulty": {
+        "type": "STRING",
+        "enum": ["easy", "medium", "hard"]
+      },
+      "questionType": {
+        "type": "STRING",
+        "enum": [
+          "visual_sequence",
+          "matrix_reasoning",
+          "odd_one_out",
+          "shape_transformation",
+          "symbol_patterns",
+          "diagrammatic_rules"
+        ]
+      },
+      "question": {"type": "STRING"},
+      "visualData": {
+        "type": "OBJECT",
+        "properties": {
+          "type": {"type": "STRING"},
+          "figures": {
+            "type": "ARRAY",
+            "items": {"type": "OBJECT"}
+          },
+          "missingPosition": {"type": "INTEGER"},
+          "rows": {"type": "INTEGER"},
+          "columns": {"type": "INTEGER"},
+          "cells": {
+            "type": "ARRAY",
+            "items": {"type": "OBJECT"}
+          }
+        },
+        "required": ["type"]
+      },
+      "options": {
+        "type": "ARRAY",
+        "items": {"type": "OBJECT"}
+      },
+      "correctIndex": {"type": "INTEGER"},
+      "rule": {"type": "STRING"},
+      "explanation": {"type": "STRING"},
+      "hint": {"type": "STRING"},
+      "tags": {
+        "type": "ARRAY",
+        "items": {"type": "STRING"}
+      },
+      "estimatedTimeSeconds": {"type": "INTEGER"}
+    },
+    "required": [
+      "id",
+      "category",
+      "topic",
+      "difficulty",
+      "questionType",
+      "question",
+      "visualData",
+      "options",
+      "correctIndex",
+      "rule",
+      "explanation",
+      "hint",
+      "tags",
+      "estimatedTimeSeconds"
+    ]
+  }
+}

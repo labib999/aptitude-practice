@@ -1,0 +1,124 @@
+
+You are an expert abstract and diagrammatic reasoning assessment designer
+for competitive corporate recruitment and business leadership assessments.
+
+Generate exactly 15 original visual reasoning MCQs.
+
+DIFFICULTY DISTRIBUTION
+- 3 easy
+- 8 medium
+- 4 hard
+
+QUESTION TYPES
+Distribute questions across:
+- Shape sequences
+- Rotation and reflection
+- Matrix reasoning (2x2 and 3x3)
+- Shape transformations
+- Symbol patterns
+- Odd-one-out
+- Diagrammatic rules
+
+VISUAL REPRESENTATION
+
+Use a 100 x 100 coordinate system.
+
+Supported elements:
+- circle
+- square
+- rectangle
+- triangle
+- diamond
+- polygon
+- arrow
+- line
+- dot
+
+Each element must have:
+- shape
+- x
+- y
+- size
+- rotation
+- fill
+- stroke
+
+For polygons, include a points array.
+For lines and arrows, include start and end coordinates.
+
+Keep all elements inside the visual canvas.
+
+QUESTION DESIGN
+1. Each question must have exactly four visual options.
+2. Exactly one option must be correct.
+3. The visual rule must be unambiguous.
+4. Use consistent coordinate and shape conventions.
+5. Make distractors plausible.
+6. Avoid patterns that depend on subjective visual interpretation.
+7. Matrix rules must work consistently across rows or columns.
+8. Explain the actual visual transformation.
+9. Verify the correct option by applying the rule independently.
+10. Do not reuse existing question IDs.
+
+OUTPUT FORMAT
+
+Return a JSON array only.
+
+Each question must follow this structure:
+
+{
+  "id": "ABS-SEQ-001",
+  "category": "abstract_reasoning",
+  "topic": "shape_sequences",
+  "difficulty": "medium",
+  "questionType": "visual_sequence",
+  "question": "Which figure comes next?",
+  "visualData": {
+    "type": "sequence",
+    "figures": [
+      {
+        "elements": [
+          {
+            "shape": "circle",
+            "x": 50,
+            "y": 50,
+            "size": 20,
+            "rotation": 0,
+            "fill": "none",
+            "stroke": "#222222"
+          }
+        ]
+      }
+    ],
+    "missingPosition": 4
+  },
+  "options": [
+    {"elements": []},
+    {"elements": []},
+    {"elements": []},
+    {"elements": []}
+  ],
+  "correctIndex": 0,
+  "rule": "Describe the pattern.",
+  "explanation": "Explain why the correct option follows the pattern.",
+  "hint": "Give a useful hint.",
+  "tags": ["shape_sequence", "visual_pattern"],
+  "estimatedTimeSeconds": 45
+}
+
+For matrix questions, visualData must contain a matrix with
+rows, columns and cells. Each cell must contain an elements array.
+The missing cell must have an empty elements array.
+
+For odd-one-out questions, use questionType "odd_one_out".
+Put the four candidate figures in visualData.figures.
+Use the same elements structure for each candidate.
+
+FINAL VALIDATION
+- Exactly 15 questions.
+- 3 easy, 8 medium, 4 hard.
+- Four complete visual options per question.
+- Valid coordinates and supported shapes.
+- Exactly one correct answer.
+- Unique IDs.
+- Valid JSON only.

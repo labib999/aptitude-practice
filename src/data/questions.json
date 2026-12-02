@@ -1,0 +1,2323 @@
+[
+  {
+    "id": "num-percent-01",
+    "category": "Numerical",
+    "topic": "Percentages",
+    "difficulty": "Easy",
+    "question": "A jacket is priced at $80. It is reduced by 25% in a sale. What is the sale price?",
+    "options": [
+      "$55",
+      "$60",
+      "$65",
+      "$70"
+    ],
+    "correctIndex": 1,
+    "explanation": "25% of $80 is $20, so the sale price is $80 - $20 = $60. Alternatively, paying 75% of $80 gives $60.",
+    "hint": "Work out 25% of the original price first, then subtract it.",
+    "tags": [
+      "percentages",
+      "discount",
+      "arithmetic"
+    ],
+    "estimatedTimeSeconds": 40,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "num-average-01",
+    "category": "Numerical",
+    "topic": "Averages",
+    "difficulty": "Easy",
+    "question": "The average of five numbers is 12. Four of the numbers are 8, 10, 14 and 15. What is the fifth number?",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "15"
+    ],
+    "correctIndex": 2,
+    "explanation": "The five numbers total 5 x 12 = 60. The four known numbers total 8 + 10 + 14 + 15 = 47, so the fifth is 60 - 47 = 13.",
+    "hint": "Start from the total of all five numbers, not from the average alone.",
+    "tags": [
+      "averages",
+      "arithmetic"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": true,
+    "calculatorAllowed": true
+  },
+  {
+    "id": "num-speed-01",
+    "category": "Numerical",
+    "topic": "Speed & Distance",
+    "difficulty": "Medium",
+    "question": "A train travels 240 km in 3 hours. It then travels a further 150 km in 2 hours. What is its average speed for the whole journey?",
+    "options": [
+      "72 km/h",
+      "75 km/h",
+      "78 km/h",
+      "80 km/h"
+    ],
+    "correctIndex": 2,
+    "explanation": "Total distance is 240 + 150 = 390 km. Total time is 3 + 2 = 5 hours. Average speed is 390 / 5 = 78 km/h.",
+    "hint": "Average speed uses the total distance and total time, not the average of the two speeds.",
+    "tags": [
+      "speed",
+      "distance",
+      "averages"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": true
+  },
+  {
+    "id": "num-profit-01",
+    "category": "Numerical",
+    "topic": "Profit & Loss",
+    "difficulty": "Medium",
+    "question": "A shop buys an item for $45 and sells it for $54. What is the percentage profit?",
+    "options": [
+      "16%",
+      "18%",
+      "20%",
+      "25%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Profit is $54 - $45 = $9. Percentage profit is measured against the cost price: 9 / 45 = 0.2, or 20%.",
+    "hint": "Profit percentage is calculated from the buying price, not the selling price.",
+    "tags": [
+      "profit",
+      "percentages"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": true,
+    "calculatorAllowed": true
+  },
+  {
+    "id": "num-ratio-01",
+    "category": "Numerical",
+    "topic": "Ratios",
+    "difficulty": "Hard",
+    "question": "The ratio of men to women in a room is 3:5. If 12 men leave and 12 women join, the ratio becomes 1:3. How many people were in the room originally?",
+    "options": [
+      "72",
+      "84",
+      "96",
+      "108"
+    ],
+    "correctIndex": 2,
+    "explanation": "Let the original numbers be 3x men and 5x women. After the change, (3x - 12) / (5x + 12) = 1/3. Cross-multiplying gives 9x - 36 = 5x + 12, so 4x = 48 and x = 12. The original total was 8x = 96.",
+    "hint": "Write the original group as 3x and 5x, then build an equation from the new ratio.",
+    "tags": [
+      "ratios",
+      "algebra"
+    ],
+    "estimatedTimeSeconds": 90,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-PER-001",
+    "category": "Numerical",
+    "topic": "Percentages",
+    "difficulty": "Easy",
+    "question": "A company's quarterly cloud hosting bill is $400 and increases by 15% next quarter. What is the new quarterly bill?",
+    "options": [
+      "$415",
+      "$440",
+      "$460",
+      "$550"
+    ],
+    "correctIndex": 2,
+    "explanation": "Step 1: Find 10% of $400, which is $40. Step 2: Find 5% of $400, which is half of $40, or $20. Step 3: Add 10% and 5% to get a 15% increase: $40 + $20 = $60. Step 4: Add the increase to the original bill: $400 + $60 = $460. Shortcut: Split 15% into 10% + 5% for fast mental addition.",
+    "hint": "Break 15% into 10% plus half of 10%, then add that amount to $400.",
+    "tags": [
+      "percentages",
+      "mental_math",
+      "expenses"
+    ],
+    "estimatedTimeSeconds": 25,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-RAT-002",
+    "category": "Numerical",
+    "topic": "Ratios",
+    "difficulty": "Easy",
+    "question": "A software delivery squad of 24 engineers has a junior-to-senior ratio of 3:1. How many senior engineers are on the squad?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "18"
+    ],
+    "correctIndex": 1,
+    "explanation": "Step 1: Add the ratio parts together: 3 + 1 = 4 total parts. Step 2: Divide the total squad size by the number of parts: 24 / 4 = 6 engineers per part. Step 3: Multiply by the senior ratio share (1): 1 * 6 = 6 senior engineers. Shortcut: Senior engineers make up 1 out of 4 parts (25%), so divide 24 by 4 directly.",
+    "hint": "Find the total number of ratio parts first, then determine what fraction of the team is senior.",
+    "tags": [
+      "ratios_and_proportions",
+      "mental_math",
+      "team_planning"
+    ],
+    "estimatedTimeSeconds": 25,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-SEQ-003",
+    "category": "Numerical",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "question": "Average daily API latency in milliseconds over five consecutive days follows this sequence: 120, 135, 150, 165, ?. What is the fifth value?",
+    "options": [
+      "170",
+      "175",
+      "180",
+      "195"
+    ],
+    "correctIndex": 2,
+    "explanation": "Step 1: Check the difference between consecutive terms: 135 - 120 = 15, 150 - 135 = 15, and 165 - 150 = 15. Step 2: Identify a constant arithmetic step of +15. Step 3: Add 15 to the fourth term: 165 + 15 = 180. Shortcut: It is a linear progression with a constant step of 15.",
+    "hint": "Subtract each term from the next term to see if the change is constant.",
+    "tags": [
+      "number_sequences",
+      "mental_math",
+      "operations"
+    ],
+    "estimatedTimeSeconds": 20,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-AVG-004",
+    "category": "Numerical",
+    "topic": "Averages",
+    "difficulty": "Medium",
+    "question": "A sales manager closed 5 enterprise deals averaging $40,000 each and 15 SMB deals averaging $8,000 each. What is the weighted average deal size across all 20 deals?",
+    "options": [
+      "$12,000",
+      "$16,000",
+      "$20,000",
+      "$24,000"
+    ],
+    "correctIndex": 1,
+    "explanation": "Step 1: Calculate total enterprise deal value: 5 * $40,000 = $200,000. Step 2: Calculate total SMB deal value: 15 * $8,000 = $120,000. Step 3: Sum both totals: $200,000 + $120,000 = $320,000. Step 4: Divide by total deals (5 + 15 = 20): $320,000 / 20 = $16,000. Shortcut: Enterprise deals are 1/4 of volume and SMB deals are 3/4, so compute (1/4)*40,000 + (3/4)*8,000 = $10,000 + $6,000 = $16,000.",
+    "hint": "Compute total revenue for each deal tier first, then divide the combined total by 20 deals.",
+    "tags": [
+      "averages_and_weighted_averages",
+      "sales_metrics",
+      "paper_math"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-PLD-005",
+    "category": "Numerical",
+    "topic": "Profit & Loss",
+    "difficulty": "Medium",
+    "question": "An office supply retailer buys ergonomic chairs at a cost of $80 each and sets a list price with a 25% markup. During a promotion, it applies a 10% discount to the list price. What is the profit per chair?",
+    "options": [
+      "$10",
+      "$12",
+      "$15",
+      "$20"
+    ],
+    "correctIndex": 0,
+    "explanation": "Step 1: Calculate the list price after a 25% markup on $80: $80 * 1.25 = $100. Step 2: Apply a 10% discount to the $100 list price: $100 * (1 - 0.10) = $90 sale price. Step 3: Subtract the $80 cost from the $90 sale price: $90 - $80 = $10 profit. Shortcut: A 25% markup on $80 is +$20 ($100), and a 10% discount off $100 is -$10, leaving $90.",
+    "hint": "Find the marked-up list price first, then apply the 10% discount before subtracting the $80 cost.",
+    "tags": [
+      "profit_loss_and_discounts",
+      "pricing",
+      "paper_math"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-SCI-006",
+    "category": "Numerical",
+    "topic": "Interest & Investments",
+    "difficulty": "Medium",
+    "question": "A firm places $10,000 into a corporate savings note earning 6% simple interest per year. How much total interest does the note earn in 2.5 years?",
+    "options": [
+      "$600",
+      "$1,200",
+      "$1,500",
+      "$1,600"
+    ],
+    "correctIndex": 2,
+    "explanation": "Step 1: Use the simple interest formula Interest = Principal * Rate * Time. Step 2: Calculate one year's interest: $10,000 * 0.06 = $600 per year. Step 3: Multiply by 2.5 years: $600 * 2.5 = $1,500. Shortcut: Multiply 6% * 2.5 years = 15% total simple interest, then take 15% of $10,000 = $1,500.",
+    "hint": "Simple interest does not compound—find the interest for one year and multiply by 2.5.",
+    "tags": [
+      "simple_and_compound_interest",
+      "treasury",
+      "paper_math"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-STW-007",
+    "category": "Numerical",
+    "topic": "Speed & Distance",
+    "difficulty": "Medium",
+    "question": "Two data analysts working together can reconcile a ledger in 6 hours. Analyst A working alone takes 10 hours. How many hours would Analyst B take working alone?",
+    "options": [
+      "12",
+      "14",
+      "15",
+      "16"
+    ],
+    "correctIndex": 2,
+    "explanation": "Step 1: Express hourly work rates as fractions of the job: Combined rate = 1/6 job/hour; Analyst A rate = 1/10 job/hour. Step 2: Subtract Analyst A's rate from the combined rate to find Analyst B's rate: 1/6 - 1/10 = 5/30 - 3/30 = 2/30 = 1/15 job/hour. Step 3: Invert the rate to find total time: 15 hours. Shortcut: Use (A * B_combined) / (A - B_combined) only when careful, or convert to a 30-unit job: combined = 5 units/hr, A = 3 units/hr, so B = 2 units/hr; 30 / 2 = 15 hours.",
+    "hint": "Convert work times into hourly rates (fraction of the ledger completed per hour) and subtract.",
+    "tags": [
+      "speed_time_and_work",
+      "work_rates",
+      "paper_math"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-BDC-008",
+    "category": "Numerical",
+    "topic": "Profit & Loss",
+    "difficulty": "Medium",
+    "question": "A regional branch recorded revenue of $250,000 in Q1 and $300,000 in Q2. Operating expenses were 60% of revenue in Q1 and 55% of revenue in Q2. By how much did operating profit increase from Q1 to Q2?",
+    "options": [
+      "$25,000",
+      "$35,000",
+      "$50,000",
+      "$65,000"
+    ],
+    "correctIndex": 1,
+    "explanation": "Step 1: In Q1, operating margin is 100% - 60% = 40%, so Q1 operating profit is $250,000 * 0.40 = $100,000. Step 2: In Q2, operating margin is 100% - 55% = 45%, so Q2 operating profit is $300,000 * 0.45 = $135,000. Step 3: Subtract Q1 profit from Q2 profit: $135,000 - $100,000 = $35,000. Shortcut: Calculate profit margins (40% and 45%) directly instead of expenses first.",
+    "hint": "Find operating profit for Q1 and Q2 separately using (1 - expense ratio) * revenue, then take the difference.",
+    "tags": [
+      "business_data_calculations",
+      "profitability",
+      "paper_math"
+    ],
+    "estimatedTimeSeconds": 65,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-PER-009",
+    "category": "Numerical",
+    "topic": "Percentages",
+    "difficulty": "Medium",
+    "question": "After a 20% budget reduction, a marketing department's annual budget is $192,000. What was the original budget before the reduction?",
+    "options": [
+      "$224,000",
+      "$230,400",
+      "$240,000",
+      "$256,000"
+    ],
+    "correctIndex": 2,
+    "explanation": "Step 1: A 20% reduction leaves 80% (0.80) of the original budget. Step 2: Set up the equation 0.80 * Original = $192,000. Step 3: Divide both sides by 0.80: Original = $192,000 / 0.8 = $240,000. Shortcut: Dividing by 0.8 is the same as multiplying by 5/4 (1.25): $192,000 * 5 / 4 = $240,000.",
+    "hint": "$192,000 represents 80% of the original budget, not 100%.",
+    "tags": [
+      "percentages",
+      "reverse_percentage",
+      "budgeting"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-RAT-010",
+    "category": "Numerical",
+    "topic": "Ratios",
+    "difficulty": "Medium",
+    "question": "A distribution center divides 24,000 square feet of storage space among Electronics, Apparel, and Home Goods in the ratio 3:4:5. How many square feet are allocated to Apparel?",
+    "options": [
+      "6,000 sq ft",
+      "8,000 sq ft",
+      "10,000 sq ft",
+      "12,000 sq ft"
+    ],
+    "correctIndex": 1,
+    "explanation": "Step 1: Sum the ratio components: 3 + 4 + 5 = 12 parts. Step 2: Find the area per part: 24,000 / 12 = 2,000 sq ft. Step 3: Multiply by Apparel's share (4): 4 * 2,000 = 8,000 sq ft. Shortcut: Apparel's fraction is 4/12 = 1/3 of the total area, and 24,000 / 3 = 8,000 sq ft.",
+    "hint": "Add 3 + 4 + 5 to get total parts, then simplify Apparel's fraction of the total space.",
+    "tags": [
+      "ratios_and_proportions",
+      "logistics",
+      "paper_math"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-SEQ-011",
+    "category": "Numerical",
+    "topic": "Number Series",
+    "difficulty": "Medium",
+    "question": "Weekly trial sign-ups for a new tool follow this sequence: 40, 80, 70, 140, 130, ?. What is the next number in the sequence?",
+    "options": [
+      "120",
+      "140",
+      "250",
+      "260"
+    ],
+    "correctIndex": 3,
+    "explanation": "Step 1: Inspect the transitions from term to term: 40 * 2 = 80; 80 - 10 = 70; 70 * 2 = 140; 140 - 10 = 130. Step 2: Confirm the alternating rule: multiply by 2, then subtract 10. Step 3: Since the last step was subtract 10, the next step is multiply by 2: 130 * 2 = 260. Shortcut: Watch for alternating multiplication and subtraction rather than a single constant difference.",
+    "hint": "Look at how each step alternates between multiplying and subtracting.",
+    "tags": [
+      "number_sequences",
+      "alternating_pattern",
+      "growth"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-SCI-012",
+    "category": "Numerical",
+    "topic": "Interest & Investments",
+    "difficulty": "Hard",
+    "question": "A treasury team deposits $50,000 into an account earning 8% annual interest compounded semi-annually. What is the total value of the investment after 1 year?",
+    "options": [
+      "$54,000",
+      "$54,080",
+      "$58,000",
+      "$58,320"
+    ],
+    "correctIndex": 1,
+    "explanation": "Step 1: Semi-annual compounding means 2 periods per year at half the annual rate: 8% / 2 = 4% per half-year. Step 2: After the first 6 months, balance is $50,000 * 1.04 = $52,000. Step 3: After the second 6 months (1 year total), interest applies to $52,000: $52,000 * 1.04 = $54,080. Shortcut: 1.04^2 = 1.0816, and $50,000 * 1.0816 = $54,080 (the extra $80 is interest on the first half-year's $2,000 interest).",
+    "hint": "Apply 4% interest twice—once after 6 months and again on the new balance after 12 months.",
+    "tags": [
+      "simple_and_compound_interest",
+      "compounding",
+      "calculator_allowed"
+    ],
+    "estimatedTimeSeconds": 75,
+    "paperAllowed": true,
+    "calculatorAllowed": true
+  },
+  {
+    "id": "NUM-STW-013",
+    "category": "Numerical",
+    "topic": "Speed & Distance",
+    "difficulty": "Hard",
+    "question": "A courier van drives 120 km from a warehouse to a client site at 60 km/h and returns along the same 120 km route at 40 km/h. What is the van's average speed for the entire round trip?",
+    "options": [
+      "45 km/h",
+      "48 km/h",
+      "50 km/h",
+      "52 km/h"
+    ],
+    "correctIndex": 1,
+    "explanation": "Step 1: Calculate outbound driving time: 120 km / 60 km/h = 2 hours. Step 2: Calculate return driving time: 120 km / 40 km/h = 3 hours. Step 3: Sum total distance (120 + 120 = 240 km) and total time (2 + 3 = 5 hours). Step 4: Divide total distance by total time: 240 km / 5 hours = 48 km/h. Shortcut: For equal distances at speeds u and v, average speed is the harmonic mean 2uv/(u+v) = (2 * 60 * 40) / (60 + 40) = 4,800 / 100 = 48 km/h.",
+    "hint": "Average speed is total distance divided by total time—do not simply average 60 and 40.",
+    "tags": [
+      "speed_time_and_work",
+      "average_speed",
+      "paper_math"
+    ],
+    "estimatedTimeSeconds": 70,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-AVG-014",
+    "category": "Numerical",
+    "topic": "Averages",
+    "difficulty": "Hard",
+    "question": "Across 200 support tickets resolved in a week, the overall average resolution time is 12 minutes. Two senior agents resolved 40 of those tickets at an average of 7 minutes each. What is the average resolution time for the remaining 160 tickets?",
+    "options": [
+      "12.5 minutes",
+      "13.0 minutes",
+      "13.25 minutes",
+      "14.5 minutes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Step 1: Compute total resolution time across all 200 tickets: 200 * 12 = 2,400 minutes. Step 2: Compute time spent on the 40 senior-handled tickets: 40 * 7 = 280 minutes. Step 3: Subtract senior ticket time from total time: 2,400 - 280 = 2,120 minutes for the remaining 160 tickets. Step 4: Divide by 160 tickets: 2,120 / 160 = 13.25 minutes. Shortcut: Each of the 40 senior tickets is 5 minutes faster than the 12-minute average, saving 40 * 5 = 200 minutes; spread over 160 tickets that adds 200 / 160 = +1.25 minutes to 12, giving 13.25 minutes.",
+    "hint": "Find total minutes for all 200 tickets first, subtract the 40 fast tickets' minutes, then divide by 160.",
+    "tags": [
+      "averages_and_weighted_averages",
+      "support_metrics",
+      "calculator_allowed"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": true
+  },
+  {
+    "id": "NUM-BDC-015",
+    "category": "Numerical",
+    "topic": "Percentages",
+    "difficulty": "Hard",
+    "question": "A subscription business starts the month with 1,000 active customers paying $50/month. During the month, 8% of existing customers cancel, and 120 new customers join at the same $50/month price. What is the net percentage change in monthly recurring revenue (MRR)?",
+    "options": [
+      "+2.0%",
+      "+3.7%",
+      "+4.0%",
+      "+8.0%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Step 1: Starting MRR is 1,000 * $50 = $50,000. Step 2: Churned customers = 8% of 1,000 = 80 customers (a loss of 80 * $50 = $4,000). Step 3: New customers = 120 customers (a gain of 120 * $50 = $6,000). Step 4: Net customer change is -80 + 120 = +40 customers, which is a net MRR gain of 40 * $50 = $2,000. Step 5: Compute net percentage change on starting MRR: $2,000 / $50,000 = 0.04 = +4.0%. Shortcut: Because the price per customer is constant at $50, the percentage change in MRR equals the net percentage change in active customers (+40 / 1,000 = +4.0%).",
+    "hint": "Calculate lost customers from churn and added new customers first, then compare the net change to the starting 1,000.",
+    "tags": [
+      "business_data_calculations",
+      "saas_metrics",
+      "paper_math"
+    ],
+    "estimatedTimeSeconds": 75,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-PCT-101",
+    "category": "Numerical",
+    "topic": "Percentages",
+    "difficulty": "Easy",
+    "question": "A retail company increases the price of a standard product from $80 to $96. What is the percentage increase in the product's price?",
+    "options": [
+      "16%",
+      "18%",
+      "20%",
+      "25%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Percentage increase = [(96 - 80) / 80] * 100% = (16 / 80) * 100% = 20%.",
+    "hint": "Divide the change in price by the original price and multiply by 100.",
+    "tags": [
+      "percentage_increase",
+      "retail_pricing"
+    ],
+    "estimatedTimeSeconds": 30,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-AVG-101",
+    "category": "Numerical",
+    "topic": "Averages",
+    "difficulty": "Easy",
+    "question": "A sales representative closed deals worth $120,000, $150,000, $90,000, and $180,000 across four consecutive quarters. What was the average deal size per quarter?",
+    "options": [
+      "$125,000",
+      "$130,000",
+      "$135,000",
+      "$140,000"
+    ],
+    "correctIndex": 2,
+    "explanation": "Average deal size = ($120,000 + $150,000 + $90,000 + $180,000) / 4 = $540,000 / 4 = $135,000.",
+    "hint": "Sum all four values and divide by the total number of quarters.",
+    "tags": [
+      "arithmetic_mean",
+      "sales_performance"
+    ],
+    "estimatedTimeSeconds": 30,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-RAT-101",
+    "category": "Numerical",
+    "topic": "Ratios",
+    "difficulty": "Easy",
+    "question": "A startup allocates its marketing budget between digital advertising and influencer marketing in the ratio of 5:3. If the total marketing budget is $40,000, how much money is allocated to digital advertising?",
+    "options": [
+      "$15,000",
+      "$20,000",
+      "$25,000",
+      "$30,000"
+    ],
+    "correctIndex": 2,
+    "explanation": "Digital advertising share = 5 / (5 + 3) = 5/8 of the total budget. Allocated amount = (5/8) * $40,000 = $25,000.",
+    "hint": "Find the total number of ratio parts and determine the fraction corresponding to digital advertising.",
+    "tags": [
+      "ratio_sharing",
+      "budget_allocation"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-PLD-101",
+    "category": "Numerical",
+    "topic": "Profit & Loss",
+    "difficulty": "Medium",
+    "question": "A wholesaler offers a trade discount of 20% on a list price of $500, followed by a cash discount of 5% on prompt payment of the net price. What is the final price paid by a customer who pays cash?",
+    "options": [
+      "$375",
+      "$380",
+      "$390",
+      "$400"
+    ],
+    "correctIndex": 1,
+    "explanation": "Price after 20% trade discount = $500 * (1 - 0.20) = $400. Price after 5% cash discount = $400 * (1 - 0.05) = $380.",
+    "hint": "Apply successive discounts sequentially to the net price rather than adding percentages together.",
+    "tags": [
+      "successive_discounts",
+      "commercial_math"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-INT-101",
+    "category": "Numerical",
+    "topic": "Interest & Investments",
+    "difficulty": "Medium",
+    "question": "An investor deposits $10,000 into a fixed-deposit account earning 8% per annum compound interest, compounded annually. What is the total interest earned at the end of 2 years?",
+    "options": [
+      "$1,600",
+      "$1,664",
+      "$1,680",
+      "$1,800"
+    ],
+    "correctIndex": 1,
+    "explanation": "Total amount after 2 years = $10,000 * (1.08)^2 = $10,000 * 1.1664 = $11,664. Total interest = $11,664 - $10,000 = $1,664.",
+    "hint": "Remember that compound interest earns interest on the interest accrued from previous periods.",
+    "tags": [
+      "compound_interest",
+      "investments"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-STW-101",
+    "category": "Numerical",
+    "topic": "Speed & Distance",
+    "difficulty": "Medium",
+    "question": "Machine A can assemble 120 units per hour, while Machine B can assemble 180 units per hour. Working together simultaneously, how long will it take both machines to produce a total of 900 units?",
+    "options": [
+      "2.5 hours",
+      "3 hours",
+      "3.5 hours",
+      "4 hours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Combined rate = 120 + 180 = 300 units/hour. Total time required = 900 / 300 = 3 hours.",
+    "hint": "Add the individual production rates to find the total work produced per hour.",
+    "tags": [
+      "work_rate",
+      "production_efficiency"
+    ],
+    "estimatedTimeSeconds": 40,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-SEQ-101",
+    "category": "Numerical",
+    "topic": "Number Series",
+    "difficulty": "Medium",
+    "question": "What is the next number in the following sequence: 4, 11, 25, 53, 109, ?",
+    "options": [
+      "215",
+      "221",
+      "225",
+      "227"
+    ],
+    "correctIndex": 1,
+    "explanation": "The pattern rule is x_n = 2 * x_(n-1) + 3. Thus, (109 * 2) + 3 = 218 + 3 = 221.",
+    "hint": "Look at the relationship between adjacent terms involving multiplication and addition.",
+    "tags": [
+      "number_series",
+      "pattern_recognition"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-BUS-101",
+    "category": "Numerical",
+    "topic": "Profit & Loss",
+    "difficulty": "Medium",
+    "question": "A software enterprise has fixed monthly operating costs of $45,000. Each active user subscription yields $50 in monthly revenue, with direct variable hosting costs of $10 per subscription. How many active monthly subscriptions are required to reach break-even?",
+    "options": [
+      "900",
+      "1,000",
+      "1,125",
+      "1,250"
+    ],
+    "correctIndex": 2,
+    "explanation": "Contribution margin per subscription = $50 - $10 = $40. Break-even quantity = Fixed Costs / Contribution Margin = $45,000 / $40 = 1,125 subscriptions.",
+    "hint": "Subtract variable cost per unit from revenue per unit to find contribution margin per subscriber.",
+    "tags": [
+      "break_even",
+      "unit_economics"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-AVG-102",
+    "category": "Numerical",
+    "topic": "Averages",
+    "difficulty": "Medium",
+    "question": "A company employs 60 junior staff earning an average annual salary of $40,000 and 40 senior staff earning an average annual salary of $90,000. What is the overall average annual salary across all 100 employees?",
+    "options": [
+      "$55,000",
+      "$60,000",
+      "$65,000",
+      "$70,000"
+    ],
+    "correctIndex": 1,
+    "explanation": "Total payroll = (60 * $40,000) + (40 * $90,000) = $2,400,000 + $3,600,000 = $6,000,000. Weighted average salary = $6,000,000 / 100 = $60,000.",
+    "hint": "Weight each group's salary by the number of employees in that category.",
+    "tags": [
+      "weighted_average",
+      "payroll"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-PCT-102",
+    "category": "Numerical",
+    "topic": "Percentages",
+    "difficulty": "Medium",
+    "question": "In a corporate office of 600 employees, 45% are remote workers. If 20% of the remote workers and 10% of the non-remote workers are independent contractors, what is the total number of independent contractors in the company?",
+    "options": [
+      "75",
+      "82",
+      "87",
+      "94"
+    ],
+    "correctIndex": 2,
+    "explanation": "Remote workers = 600 * 0.45 = 270. Non-remote workers = 600 - 270 = 330. Remote contractors = 270 * 0.20 = 54. Non-remote contractors = 330 * 0.10 = 33. Total contractors = 54 + 33 = 87.",
+    "hint": "Calculate the number of employees in each group first, then compute contractors for each category separately.",
+    "tags": [
+      "multi_step_percentages",
+      "workforce_analytics"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-PLD-102",
+    "category": "Numerical",
+    "topic": "Profit & Loss",
+    "difficulty": "Medium",
+    "question": "A retailer sells a high-end laptop at a 15% discount off its marked price and still achieves a profit of 20% on the cost price. If the cost price of the laptop is $680, what was its marked price?",
+    "options": [
+      "$896",
+      "$920",
+      "$960",
+      "$980"
+    ],
+    "correctIndex": 2,
+    "explanation": "Selling Price = $680 * (1 + 0.20) = $816. Since Selling Price = Marked Price * (1 - 0.15), Marked Price = $816 / 0.85 = $960.",
+    "hint": "Determine actual selling price using cost price and profit percentage, then reverse calculation for marked price.",
+    "tags": [
+      "marked_price",
+      "profit_margin"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-STW-102",
+    "category": "Numerical",
+    "topic": "Speed & Distance",
+    "difficulty": "Hard",
+    "question": "Worker A can complete a project alone in 12 days, while Worker B can complete it alone in 15 days. A and B work together for 4 days, after which A leaves. Worker C joins B, and together B and C complete the remaining work in 3 days. How many days would Worker C take to complete the entire project working alone?",
+    "options": [
+      "10 days",
+      "12 days",
+      "15 days",
+      "18 days"
+    ],
+    "correctIndex": 2,
+    "explanation": "A's rate = 1/12, B's rate = 1/15. Work completed in first 4 days = 4 * (1/12 + 1/15) = 4 * (9/60) = 36/60 = 3/5. Remaining work = 1 - 3/5 = 2/5. Combined rate of B and C = (2/5) / 3 = 2/15 per day. C's daily rate = (2/15) - B's rate (1/15) = 1/15 per day. C alone takes 1 / (1/15) = 15 days.",
+    "hint": "Express each person's work speed as a daily rate fraction, calculate completed fractions, and solve for C's daily rate.",
+    "tags": [
+      "work_time",
+      "collaborative_work"
+    ],
+    "estimatedTimeSeconds": 90,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-BUS-102",
+    "category": "Numerical",
+    "topic": "Percentages",
+    "difficulty": "Hard",
+    "question": "A logistics firm's total fuel expenditure in Year 1 was $200,000 when the price of fuel was $4.00 per gallon. In Year 2, the price per gallon increased by 25%, but fuel consumption decreased by 10% due to route efficiency. What was the percentage change in total fuel expenditure from Year 1 to Year 2?",
+    "options": [
+      "+10.0%",
+      "+12.5%",
+      "+15.0%",
+      "+22.5%"
+    ],
+    "correctIndex": 1,
+    "explanation": "Year 1 gallons = $200,000 / $4.00 = 50,000 gallons. Year 2 price = $4.00 * 1.25 = $5.00/gallon. Year 2 gallons = 50,000 * 0.90 = 45,000 gallons. Year 2 expenditure = 45,000 * $5.00 = $225,000. Percentage change = ($225,000 - $200,000) / $200,000 = $25,000 / $200,000 = +12.5%.",
+    "hint": "Calculate physical fuel consumption in Year 1, apply price and quantity adjustments for Year 2, then compare expenditures.",
+    "tags": [
+      "commercial_metrics",
+      "cost_variance"
+    ],
+    "estimatedTimeSeconds": 75,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-INT-102",
+    "category": "Numerical",
+    "topic": "Interest & Investments",
+    "difficulty": "Hard",
+    "question": "An investment fund allocates $500,000 across two assets, X and Y. Asset X yields a simple interest rate of 10% per annum, while Asset Y yields a compound interest rate of 10% per annum compounded annually. If $200,000 is placed in Asset X and $300,000 in Asset Y, what is the combined total interest earned from both assets after 2 years?",
+    "options": [
+      "$98,000",
+      "$100,000",
+      "$103,000",
+      "$106,000"
+    ],
+    "correctIndex": 2,
+    "explanation": "Interest from Asset X (Simple) = $200,000 * 0.10 * 2 = $40,000. Final Value of Asset Y (Compound) = $300,000 * (1.10)^2 = $363,000; Interest from Asset Y = $363,000 - $300,000 = $63,000. Total interest = $40,000 + $63,000 = $103,000.",
+    "hint": "Calculate interest for simple interest asset and compound interest asset separately over the 2-year duration.",
+    "tags": [
+      "portfolio_yield",
+      "interest_comparison"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-RAT-102",
+    "category": "Numerical",
+    "topic": "Ratios",
+    "difficulty": "Hard",
+    "question": "Partners A, B, and C invest capital in a joint business in the ratio 2:3:5. After 6 months, partner A doubles their capital investment, while B and C make no changes. If the total annual profit of $220,000 is shared in proportion to capital invested multiplied by time (in months), what is partner A's share of the profit?",
+    "options": [
+      "$50,000",
+      "$55,000",
+      "$60,000",
+      "$70,000"
+    ],
+    "correctIndex": 2,
+    "explanation": "Capital-time units: A = (2 * 6 months) + (4 * 6 months) = 12 + 24 = 36 unit-months. B = 3 * 12 months = 36 unit-months. C = 5 * 12 months = 60 unit-months. Ratio of A:B:C = 36:36:60 = 3:3:5. Total ratio parts = 11. Partner A's profit share = (3 / 11) * $220,000 = $60,000.",
+    "hint": "Multiply capital proportions by the duration in months for each phase to establish effective investment units.",
+    "tags": [
+      "partnership_profit",
+      "capital_time_ratio"
+    ],
+    "estimatedTimeSeconds": 90,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-PCT-201",
+    "category": "Numerical",
+    "topic": "Percentages",
+    "difficulty": "Easy",
+    "question": "A retail boutique increased the selling price of a luxury handbag from $120 to $150. What was the percentage increase in price?",
+    "options": [
+      "20%",
+      "25%",
+      "30%",
+      "33.33%"
+    ],
+    "correctIndex": 1,
+    "explanation": "The price increase is $150 - $120 = $30. Percentage increase = (30 / 120) * 100 = 25%.",
+    "hint": "Divide the absolute increase by the original price.",
+    "tags": [
+      "percentage_change",
+      "retail_math"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": true,
+    "calculatorAllowed": true
+  },
+  {
+    "id": "NUM-RAT-201",
+    "category": "Numerical",
+    "topic": "Ratios",
+    "difficulty": "Easy",
+    "question": "The ratio of male to female software engineers at a technology firm is 5:3. If there are 40 male software engineers, how many female software engineers are there?",
+    "options": [
+      "15",
+      "24",
+      "30",
+      "32"
+    ],
+    "correctIndex": 1,
+    "explanation": "5 parts represent 40 male engineers, so 1 part = 40 / 5 = 8. The number of female engineers is 3 parts = 3 * 8 = 24.",
+    "hint": "Find the value represented by one ratio unit.",
+    "tags": [
+      "ratios",
+      "workforce_planning"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": true,
+    "calculatorAllowed": true
+  },
+  {
+    "id": "NUM-AVG-201",
+    "category": "Numerical",
+    "topic": "Averages",
+    "difficulty": "Easy",
+    "question": "A business consultant recorded monthly sales revenues of $12,000, $15,000, $18,000, and $11,000 over four consecutive months. What was the average monthly revenue?",
+    "options": [
+      "$13,500",
+      "$14,000",
+      "$14,500",
+      "$15,000"
+    ],
+    "correctIndex": 1,
+    "explanation": "Total revenue = 12000 + 15000 + 18000 + 11000 = $56,000. Average monthly revenue = 56000 / 4 = $14,000.",
+    "hint": "Sum all monthly revenues and divide by four.",
+    "tags": [
+      "averages",
+      "sales_analysis"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": true,
+    "calculatorAllowed": true
+  },
+  {
+    "id": "NUM-PLD-201",
+    "category": "Numerical",
+    "topic": "Profit & Loss",
+    "difficulty": "Medium",
+    "question": "A wholesaler buys a laptop for $800. He marks up the price by 40% and subsequently offers a 15% discount on the marked price to corporate clients. What is his net profit per laptop?",
+    "options": [
+      "$120",
+      "$152",
+      "$168",
+      "$200"
+    ],
+    "correctIndex": 1,
+    "explanation": "Marked price = 800 * 1.40 = $1,120. Selling price after 15% discount = 1120 * 0.85 = $952. Net profit = 952 - 800 = $152.",
+    "hint": "Calculate the marked price first, then deduct the discount percentage to find the selling price.",
+    "tags": [
+      "markup_discount",
+      "profit_loss"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": true
+  },
+  {
+    "id": "NUM-STW-201",
+    "category": "Numerical",
+    "topic": "Speed & Distance",
+    "difficulty": "Medium",
+    "question": "Worker A can complete a software audit in 12 hours, whereas Worker B can complete the same audit in 6 hours. Working together at their respective constant rates, how many hours will it take them to complete the audit?",
+    "options": [
+      "3 hours",
+      "4 hours",
+      "4.5 hours",
+      "9 hours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Worker A completes 1/12 of the audit per hour. Worker B completes 1/6 (or 2/12) per hour. Combined rate = 1/12 + 2/12 = 3/12 = 1/4 of the audit per hour. Total time needed = 1 / (1/4) = 4 hours.",
+    "hint": "Add their hourly work rates together to find the combined rate.",
+    "tags": [
+      "work_rate",
+      "time_management"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": true
+  },
+  {
+    "id": "NUM-PCT-202",
+    "category": "Numerical",
+    "topic": "Percentages",
+    "difficulty": "Medium",
+    "question": "A firm's quarterly revenue decreased by 20% in Q1 relative to Q4 of the previous year, but then increased by 25% in Q2 relative to Q1. What was the net percentage change in revenue from Q4 to Q2?",
+    "options": [
+      "-5%",
+      "0%",
+      "+5%",
+      "+10%"
+    ],
+    "correctIndex": 1,
+    "explanation": "Assume Q4 revenue is 100. Q1 revenue = 100 * (1 - 0.20) = 80. Q2 revenue = 80 * (1 + 0.25) = 100. Net percentage change from 100 to 100 is 0%.",
+    "hint": "Base successive percentage changes on the updated value rather than adding percentages directly.",
+    "tags": [
+      "percentage_change",
+      "successive_change"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": true
+  },
+  {
+    "id": "NUM-RAT-202",
+    "category": "Numerical",
+    "topic": "Ratios",
+    "difficulty": "Medium",
+    "question": "Three partners, X, Y, and Z, share annual company profits in the ratio 2:3:5. If partner Z receives $45,000 more than partner X, what is the total profit generated by the company?",
+    "options": [
+      "$120,000",
+      "$135,000",
+      "$150,000",
+      "$180,000"
+    ],
+    "correctIndex": 2,
+    "explanation": "Difference between Z and X in ratio units = 5 - 2 = 3 parts. 3 parts = $45,000, so 1 part = $15,000. Total ratio parts = 2 + 3 + 5 = 10 parts. Total profit = 10 * $15,000 = $150,000.",
+    "hint": "Determine the monetary value of one ratio part using the difference between Z and X.",
+    "tags": [
+      "ratios",
+      "profit_sharing"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": true
+  },
+  {
+    "id": "NUM-AVG-202",
+    "category": "Numerical",
+    "topic": "Averages",
+    "difficulty": "Medium",
+    "question": "The average annual salary of 15 junior analysts is $40,000. When 5 senior analysts join the team, the overall average annual salary for all 20 employees increases to $50,000. What is the average annual salary of the 5 senior analysts?",
+    "options": [
+      "$70,000",
+      "$75,000",
+      "$80,000",
+      "$85,000"
+    ],
+    "correctIndex": 2,
+    "explanation": "Total salary of 15 junior analysts = 15 * 40000 = $600,000. Total salary of all 20 analysts = 20 * 50000 = $1,000,000. Combined salary of 5 senior analysts = 1000000 - 600000 = $400,000. Average salary of senior analysts = 400000 / 5 = $80,000.",
+    "hint": "Subtract the total sum of initial salaries from the total sum of new salaries.",
+    "tags": [
+      "weighted_averages",
+      "payroll"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": true
+  },
+  {
+    "id": "NUM-PLD-202",
+    "category": "Numerical",
+    "topic": "Profit & Loss",
+    "difficulty": "Medium",
+    "question": "A manufacturer sells a product to a distributor at a 20% profit. The distributor then sells it to a retailer at a 10% profit. If the retailer pays $396 for the product, what was the manufacturer's original cost price?",
+    "options": [
+      "$280",
+      "$300",
+      "$320",
+      "$330"
+    ],
+    "correctIndex": 1,
+    "explanation": "Let cost price be CP. Manufacturer selling price = 1.20 * CP. Distributor selling price = 1.10 * (1.20 * CP) = 1.32 * CP. 1.32 * CP = 396 => CP = 396 / 1.32 = $300.",
+    "hint": "Set up a chain multiplication of profit factors equal to the final retailer price.",
+    "tags": [
+      "profit_margin",
+      "cost_price"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": true
+  },
+  {
+    "id": "NUM-SCI-202",
+    "category": "Numerical",
+    "topic": "Interest & Investments",
+    "difficulty": "Hard",
+    "question": "The difference between compound interest (compounded annually) and simple interest earned on a principal sum at 10% per annum for 3 years is $186. What is the principal sum?",
+    "options": [
+      "$5,000",
+      "$5,500",
+      "$6,000",
+      "$6,500"
+    ],
+    "correctIndex": 2,
+    "explanation": "Simple Interest for 3 years = P * 0.10 * 3 = 0.30 P. Compound Interest for 3 years = P * ((1.10)^3 - 1) = P * (1.331 - 1) = 0.331 P. Difference = 0.331 P - 0.30 P = 0.031 P. Given 0.031 P = 186, Principal P = 186 / 0.031 = $6,000.",
+    "hint": "Express both SI and CI as functions of principal P, then solve for P.",
+    "tags": [
+      "interest_difference",
+      "financial_math"
+    ],
+    "estimatedTimeSeconds": 90,
+    "paperAllowed": true,
+    "calculatorAllowed": true
+  },
+  {
+    "id": "NUM-STW-202",
+    "category": "Numerical",
+    "topic": "Speed & Distance",
+    "difficulty": "Hard",
+    "question": "Two delivery vans start simultaneously from City A and City B, driving toward each other along a straight highway. Van 1 drives from A to B at 60 km/h, while Van 2 drives from B to A at 40 km/h. If City A and City B are 300 km apart, and Van 1 suffers a 30-minute breakdown before the vans meet, at what distance from City A will the two vans meet?",
+    "options": [
+      "150 km",
+      "162 km",
+      "168 km",
+      "180 km"
+    ],
+    "correctIndex": 2,
+    "explanation": "Let total elapsed time until meeting be t hours. Van 2 travels for t hours at 40 km/h (Distance = 40t). Van 1 travels for (t - 0.5) hours at 60 km/h (Distance = 60(t - 0.5)). Total distance: 60(t - 0.5) + 40t = 300 => 60t - 30 + 40t = 300 => 100t = 330 => t = 3.3 hours. Distance from City A is Van 1's distance = 60 * (3.3 - 0.5) = 60 * 2.8 = 168 km.",
+    "hint": "Account for the delay by reducing Van 1's active driving time relative to total elapsed time.",
+    "tags": [
+      "relative_speed",
+      "distance_time"
+    ],
+    "estimatedTimeSeconds": 90,
+    "paperAllowed": true,
+    "calculatorAllowed": true
+  },
+  {
+    "id": "NUM-SEQ-202",
+    "category": "Numerical",
+    "topic": "Number Series",
+    "difficulty": "Hard",
+    "question": "Which number completes the sequence: 7, 16, 41, 90, 171, ?",
+    "options": [
+      "272",
+      "285",
+      "292",
+      "305"
+    ],
+    "correctIndex": 2,
+    "explanation": "Examine the differences between consecutive terms: 16-7 = 9 (3^2), 41-16 = 25 (5^2), 90-41 = 49 (7^2), 171-90 = 81 (9^2). The differences are squares of consecutive odd numbers. The next difference is 11^2 = 121. Thus, the missing term is 171 + 121 = 292.",
+    "hint": "Analyze the pattern formed by the differences between successive numbers.",
+    "tags": [
+      "number_series",
+      "quadratic_differences"
+    ],
+    "estimatedTimeSeconds": 90,
+    "paperAllowed": true,
+    "calculatorAllowed": true
+  },
+  {
+    "id": "NUM-AVG-203",
+    "category": "Numerical",
+    "topic": "Averages",
+    "difficulty": "Hard",
+    "question": "In a corporate branch of 50 employees, the average age of male employees is 38 years and the average age of female employees is 32 years. If the combined average age of all 50 employees is 35.6 years, how many female employees work at this branch?",
+    "options": [
+      "18",
+      "20",
+      "22",
+      "30"
+    ],
+    "correctIndex": 1,
+    "explanation": "Let M be the number of male employees and F be female employees (M + F = 50, so M = 50 - F). Sum of ages: 38M + 32F = 35.6 * 50 = 1780. Substitute M: 38(50 - F) + 32F = 1780 => 1900 - 38F + 32F = 1780 => 6F = 120 => F = 20.",
+    "hint": "Use weighted average equations with total employees equal to 50.",
+    "tags": [
+      "weighted_averages",
+      "demographics"
+    ],
+    "estimatedTimeSeconds": 90,
+    "paperAllowed": true,
+    "calculatorAllowed": true
+  },
+  {
+    "id": "NUM-SEQ-201",
+    "category": "Numerical",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "question": "Identify the next number in the following sequence representing monthly customer registrations: 14, 21, 35, 56, 84, ?",
+    "options": [
+      "112",
+      "119",
+      "126",
+      "105"
+    ],
+    "correctIndex": 1,
+    "explanation": "The differences between consecutive terms are increasing multiples of 7: 21 - 14 = 7, 35 - 21 = 14, 56 - 35 = 21, 84 - 56 = 28. The next difference is 35, so the next term is 84 + 35 = 119.",
+    "hint": "Examine the differences between consecutive terms to find a pattern involving multiples of 7.",
+    "tags": [
+      "number_series",
+      "pattern_recognition"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-RAT-203",
+    "category": "Numerical",
+    "topic": "Ratios",
+    "difficulty": "Easy",
+    "question": "A marketing department splits a campaign budget of $48,000 between digital ads and print ads in the ratio 5:3. How much money is allocated specifically to digital ads?",
+    "options": [
+      "$18,000",
+      "$28,000",
+      "$30,000",
+      "$32,000"
+    ],
+    "correctIndex": 2,
+    "explanation": "The total ratio parts equal 5 + 3 = 8. Each part represents $48,000 / 8 = $6,000. Digital ads receive 5 parts, so 5 * $6,000 = $30,000.",
+    "hint": "Divide the total budget by the sum of the ratio parts to find the value of one part.",
+    "tags": [
+      "ratios",
+      "budgeting"
+    ],
+    "estimatedTimeSeconds": 40,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-SCI-203",
+    "category": "Numerical",
+    "topic": "Interest & Investments",
+    "difficulty": "Medium",
+    "question": "A business loan of $50,000 yields $5,000 in simple interest over a 2-year term. If the same principal were invested for 2 years at the same annual interest rate compounded annually, how much additional interest would be earned?",
+    "options": [
+      "$100",
+      "$125",
+      "$250",
+      "$500"
+    ],
+    "correctIndex": 1,
+    "explanation": "First, find the simple annual interest rate: $5,000 = $50,000 * r * 2 => r = 0.05 (5%). Under 5% annual compound interest for 2 years, total compound interest = $50,000 * ((1.05)^2 - 1) = $50,000 * 0.1025 = $5,125. The additional interest earned is $5,125 - $5,000 = $125.",
+    "hint": "Find the annual rate from the simple interest formula, then compute the compound interest using that rate.",
+    "tags": [
+      "simple_vs_compound",
+      "interest_comparison"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": true
+  },
+  {
+    "id": "NUM-SEQ-203",
+    "category": "Numerical",
+    "topic": "Number Series",
+    "difficulty": "Medium",
+    "question": "Find the missing number in the sequence tracking operational defect counts: 120, 114, 102, 84, 60, ?",
+    "options": [
+      "30",
+      "36",
+      "42",
+      "24"
+    ],
+    "correctIndex": 0,
+    "explanation": "The differences between consecutive terms decrease by increasing multiples of 6: 120 - 6 = 114, 114 - 12 = 102, 102 - 18 = 84, 84 - 24 = 60. The next subtraction is 30, so 60 - 30 = 30.",
+    "hint": "Look at the differences between successive numbers: -6, -12, -18, -24...",
+    "tags": [
+      "number_series",
+      "decreasing_sequence"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-RAT-204",
+    "category": "Numerical",
+    "topic": "Ratios",
+    "difficulty": "Medium",
+    "question": "A chemical solution weighing 200 kg contains Polymer A and Polymer B in a ratio of 7:3. How many kilograms of Polymer B must be added to alter the ratio of Polymer A to Polymer B to 7:5?",
+    "options": [
+      "20 kg",
+      "30 kg",
+      "40 kg",
+      "50 kg"
+    ],
+    "correctIndex": 2,
+    "explanation": "Initially, Polymer A = (7/10) * 200 = 140 kg, and Polymer B = (3/10) * 200 = 60 kg. To achieve a 7:5 ratio without changing Polymer A (140 kg), 7 parts equal 140 kg, which means 1 part = 20 kg. Therefore, 5 parts of Polymer B equal 5 * 20 = 100 kg. Polymer B to add = 100 kg - 60 kg = 40 kg.",
+    "hint": "Calculate the existing weight of Polymer A and set up the proportion for the target ratio.",
+    "tags": [
+      "ratios",
+      "mixture_problems"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-STW-203",
+    "category": "Numerical",
+    "topic": "Speed & Distance",
+    "difficulty": "Medium",
+    "question": "Server X can process a dataset batch in 40 minutes, while Server Y takes 60 minutes for the same batch. If Server X runs alone for 15 minutes and then Server Y is added to work alongside Server X, how many total minutes will it take to complete the dataset batch?",
+    "options": [
+      "25 minutes",
+      "27 minutes",
+      "30 minutes",
+      "33 minutes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Server X's rate = 1/40 per min; Server Y's rate = 1/60 per min. In 15 minutes, Server X completes 15/40 = 3/8 of the work. Remaining work = 1 - 3/8 = 5/8. Combined rate of X and Y = 1/40 + 1/60 = 5/120 = 1/24 per min. Time required for remaining work = (5/8) / (1/24) = 15 minutes. Total time = 15 + 15 = 30 minutes.",
+    "hint": "Determine how much work Server X completes in 15 minutes, then divide the remaining fraction by their combined rate.",
+    "tags": [
+      "work_rate",
+      "combined_time"
+    ],
+    "estimatedTimeSeconds": 75,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-AVG-204",
+    "category": "Numerical",
+    "topic": "Averages",
+    "difficulty": "Medium",
+    "question": "An executive evaluation combines Strategy (weighted 40%), Execution (weighted 40%), and Leadership (weighted 20%). If a manager scores 85 in Strategy and 75 in Leadership, what minimum score must they achieve in Execution to reach an overall weighted average score of 83?",
+    "options": [
+      "82",
+      "84",
+      "85",
+      "88"
+    ],
+    "correctIndex": 2,
+    "explanation": "Weighted average formula: (0.40 * Strategy) + (0.40 * Execution) + (0.20 * Leadership) = 83. Substitute known values: (0.40 * 85) + (0.40 * Execution) + (0.20 * 75) = 83 => 34 + 0.40 * Execution + 15 = 83 => 49 + 0.40 * Execution = 83 => 0.40 * Execution = 34 => Execution = 34 / 0.40 = 85.",
+    "hint": "Multiply each score by its corresponding decimal weight and solve for the unknown Execution score.",
+    "tags": [
+      "weighted_average",
+      "performance_metrics"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-PCT-203",
+    "category": "Numerical",
+    "topic": "Percentages",
+    "difficulty": "Medium",
+    "question": "A software provider increases its annual enterprise subscription price by 15%. Due to price sensitivity, the total number of enterprise subscribers declines by 10%. By what net percentage does the company's total subscription revenue change?",
+    "options": [
+      "Decrease of 5.0%",
+      "Increase of 3.5%",
+      "Increase of 5.0%",
+      "Increase of 4.5%"
+    ],
+    "correctIndex": 1,
+    "explanation": "Let initial price = P and initial subscribers = S. Initial revenue = P * S. New price = 1.15 P and new subscribers = 0.90 S. New revenue = (1.15 P) * (0.90 S) = 1.035 * (P * S). The revenue increases by 3.5%.",
+    "hint": "Multiply the relative price multiplier (1.15) by the subscriber multiplier (0.90).",
+    "tags": [
+      "percentage_change",
+      "revenue_analysis"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-SCI-204",
+    "category": "Numerical",
+    "topic": "Interest & Investments",
+    "difficulty": "Hard",
+    "question": "A business fund considers two $200,000 investment options for a 3-year term. Option A offers simple interest at 10% per annum. Option B offers 9% annual interest compounded annually. What is the difference in total interest earned between Option A and Option B at the end of 3 years?",
+    "options": [
+      "$994.20",
+      "$1,005.80",
+      "$1,200.00",
+      "$850.50"
+    ],
+    "correctIndex": 0,
+    "explanation": "Interest for Option A (Simple Interest): $200,000 * 0.10 * 3 = $60,000. Accumulated amount for Option B (Compound Interest): $200,000 * (1.09)^3 = $200,000 * 1.295029 = $259,005.80. Interest for Option B = $259,005.80 - $200,000 = $59,005.80. Difference = $60,000 - $59,005.80 = $994.20.",
+    "hint": "Calculate the 3-year simple interest for Option A, then calculate the total 3-year compound interest for Option B and subtract.",
+    "tags": [
+      "compound_interest",
+      "financial_comparison"
+    ],
+    "estimatedTimeSeconds": 90,
+    "paperAllowed": true,
+    "calculatorAllowed": true
+  },
+  {
+    "id": "NUM-SEQ-204",
+    "category": "Numerical",
+    "topic": "Number Series",
+    "difficulty": "Hard",
+    "question": "Find the next value in the quarterly expenditure sequence: 2, 5, 14, 41, 122, ?",
+    "options": [
+      "363",
+      "365",
+      "366",
+      "369"
+    ],
+    "correctIndex": 1,
+    "explanation": "Method 1: Each term is obtained by multiplying the preceding term by 3 and subtracting 1: (2 * 3) - 1 = 5, (5 * 3) - 1 = 14, (14 * 3) - 1 = 41, (41 * 3) - 1 = 122. Thus, the next term is (122 * 3) - 1 = 365. Method 2: The differences are powers of 3: +3, +9, +27, +81, +243; 122 + 243 = 365.",
+    "hint": "Check the relationship between consecutive terms using multiplication and subtraction, or analyze the differences.",
+    "tags": [
+      "number_series",
+      "exponential_growth"
+    ],
+    "estimatedTimeSeconds": 75,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-STW-204",
+    "category": "Numerical",
+    "topic": "Speed & Distance",
+    "difficulty": "Hard",
+    "question": "Truck A leaves Warehouse East driving toward Warehouse West at a constant speed of 70 km/h. Exactly 30 minutes later, Truck B leaves Warehouse West driving toward Warehouse East at a constant speed of 90 km/h. If the distance between the warehouses is 355 km, how far from Warehouse East will the two trucks meet?",
+    "options": [
+      "165 km",
+      "175 km",
+      "180 km",
+      "190 km"
+    ],
+    "correctIndex": 1,
+    "explanation": "In 30 minutes (0.5 hours), Truck A covers 70 * 0.5 = 35 km. The remaining distance between the trucks is 355 - 35 = 320 km. Relative speed of approach = 70 + 90 = 160 km/h. Time taken to meet after Truck B starts = 320 / 160 = 2 hours. Distance traveled by Truck A from Warehouse East = 35 km + (70 km/h * 2 hours) = 35 + 140 = 175 km.",
+    "hint": "First calculate the distance Truck A travels before Truck B starts moving, then use their combined relative speed.",
+    "tags": [
+      "relative_speed",
+      "distance_time"
+    ],
+    "estimatedTimeSeconds": 90,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-PLD-203",
+    "category": "Numerical",
+    "topic": "Profit & Loss",
+    "difficulty": "Hard",
+    "question": "A manufacturer produces an industrial unit at a cost of $600. The manufacturer offers a trade discount of 25% off the catalog list price to distributors, while securing a net profit margin of 25% on the manufacturing cost. What catalog list price must be established?",
+    "options": [
+      "$900",
+      "$950",
+      "$1,000",
+      "$1,050"
+    ],
+    "correctIndex": 2,
+    "explanation": "Target profit = 25% of cost = 0.25 * $600 = $150. Target net selling price S = $600 + $150 = $750. The trade discount is 25% off list price L, meaning S = L * (1 - 0.25) = 0.75 L. Setting 0.75 L = $750 yields L = $750 / 0.75 = $1,000.",
+    "hint": "Determine the required selling price to achieve the target profit, then calculate the list price before the discount.",
+    "tags": [
+      "profit_margin",
+      "trade_discount",
+      "pricing_strategy"
+    ],
+    "estimatedTimeSeconds": 90,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-SCI-205",
+    "category": "Numerical",
+    "topic": "Interest & Investments",
+    "difficulty": "Easy",
+    "question": "An investor deposits $8,000 into a fixed-income account offering a simple interest rate of 5.5% per annum. What is the total interest accrued at the end of 4 years?",
+    "options": [
+      "$1,600",
+      "$1,760",
+      "$1,840",
+      "$1,920"
+    ],
+    "correctIndex": 1,
+    "explanation": "Simple Interest = Principal × Rate × Time. Simple Interest = 8,000 × 0.055 × 4 = $1,760.",
+    "hint": "Multiply the principal by the annual interest rate and the total number of years.",
+    "tags": [
+      "simple_interest",
+      "investments"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-SCI-206",
+    "category": "Numerical",
+    "topic": "Interest & Investments",
+    "difficulty": "Medium",
+    "question": "A capital sum of $20,000 is invested at an annual interest rate of 8% compounded semi-annually. What is the total compound interest earned at the end of 1.5 years?",
+    "options": [
+      "$2,400.00",
+      "$2,497.28",
+      "$2,585.60",
+      "$2,624.00"
+    ],
+    "correctIndex": 1,
+    "explanation": "Semi-annual rate = 8% / 2 = 4% = 0.04. Number of compounding periods = 1.5 × 2 = 3. Final Amount = 20,000 × (1 + 0.04)^3 = 20,000 × 1.124864 = $22,497.28. Compound Interest = $22,497.28 - $20,000 = $2,497.28.",
+    "hint": "Adjust the interest rate per semi-annual period and calculate over 3 compounding periods.",
+    "tags": [
+      "compound_interest",
+      "semi_annual_compounding"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-SCI-207",
+    "category": "Numerical",
+    "topic": "Interest & Investments",
+    "difficulty": "Medium",
+    "question": "An investment fund grows to $14,520 at the end of 2 years when compounded annually at a rate of 10% per annum. What was the initial principal amount invested?",
+    "options": [
+      "$11,500",
+      "$11,800",
+      "$12,000",
+      "$12,500"
+    ],
+    "correctIndex": 2,
+    "explanation": "Amount = Principal × (1 + r)^2. $14,520 = Principal × (1.10)^2 = Principal × 1.21. Principal = 14,520 / 1.21 = $12,000.",
+    "hint": "Divide the final amount by (1 + rate) squared.",
+    "tags": [
+      "compound_interest",
+      "principal_calculation"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-SCI-208",
+    "category": "Numerical",
+    "topic": "Interest & Investments",
+    "difficulty": "Hard",
+    "question": "A corporate treasury invests a total principal of $100,000 split across two financial instruments. Instrument A yields simple interest at 6% per annum, while Instrument B yields simple interest at 9% per annum. If the total annual interest earned from both instruments combined is $7,800, how much principal was invested in Instrument B?",
+    "options": [
+      "$40,000",
+      "$50,000",
+      "$60,000",
+      "$65,000"
+    ],
+    "correctIndex": 2,
+    "explanation": "Let B be the amount invested in Instrument B, so (100,000 - B) is invested in Instrument A. 0.06 × (100,000 - B) + 0.09 × B = 7,800. 6,000 + 0.03 × B = 7,800 => 0.03 × B = 1,800 => B = $60,000.",
+    "hint": "Set up a linear equation for the total interest earned from both instruments.",
+    "tags": [
+      "simple_interest",
+      "capital_allocation",
+      "linear_equations"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-SEQ-205",
+    "category": "Numerical",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "question": "What is the next number in the following sequence tracking weekly output units: 15, 23, 33, 45, 59, ?",
+    "options": [
+      "71",
+      "73",
+      "75",
+      "77"
+    ],
+    "correctIndex": 2,
+    "explanation": "The differences between consecutive terms increase by 2: 23 - 15 = 8; 33 - 23 = 10; 45 - 33 = 12; 59 - 45 = 14. The next difference is 16, so 59 + 16 = 75.",
+    "hint": "Examine the differences between consecutive numbers in the series.",
+    "tags": [
+      "number_series",
+      "arithmetic_differences"
+    ],
+    "estimatedTimeSeconds": 30,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-SEQ-206",
+    "category": "Numerical",
+    "topic": "Number Series",
+    "difficulty": "Medium",
+    "question": "Identify the missing number in the following corporate growth sequence: 3, 7, 19, 55, 163, ?",
+    "options": [
+      "485",
+      "487",
+      "491",
+      "495"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each term is obtained by multiplying the previous term by 3 and subtracting 2: 3 × 3 - 2 = 7; 7 × 3 - 2 = 19; 19 × 3 - 2 = 55; 55 × 3 - 2 = 163; 163 × 3 - 2 = 487.",
+    "hint": "Look for a combination of multiplication and constant subtraction.",
+    "tags": [
+      "number_series",
+      "pattern_recognition"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-SEQ-208",
+    "category": "Numerical",
+    "topic": "Number Series",
+    "difficulty": "Hard",
+    "question": "Which number logically completes the series: 6, 14, 36, 98, 276, ?",
+    "options": [
+      "758",
+      "782",
+      "794",
+      "810"
+    ],
+    "correctIndex": 2,
+    "explanation": "The nth term of the sequence is generated by the formula 3^n + 2^n + 1. For n=1: 3^1+2^1+1 = 6; n=2: 9+4+1 = 14; n=3: 27+8+1 = 36; n=4: 81+16+1 = 98; n=5: 243+32+1 = 276; n=6: 3^6+2^6+1 = 729+64+1 = 794.",
+    "hint": "Consider the sum of powers of 3 and powers of 2 for each term index.",
+    "tags": [
+      "number_series",
+      "exponential_series"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-AVG-205",
+    "category": "Numerical",
+    "topic": "Averages",
+    "difficulty": "Easy",
+    "question": "A software development team records weekly bug resolutions over 5 consecutive weeks: 24, 30, 18, 42, and 36. What is the average number of bugs resolved per week?",
+    "options": [
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sum of resolved bugs = 24 + 30 + 18 + 42 + 36 = 150. Average = 150 / 5 = 30.",
+    "hint": "Add all five weekly totals together and divide by 5.",
+    "tags": [
+      "averages",
+      "simple_mean"
+    ],
+    "estimatedTimeSeconds": 30,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-STW-205",
+    "category": "Numerical",
+    "topic": "Speed & Distance",
+    "difficulty": "Medium",
+    "question": "A freight train traveling at a constant speed of 72 km/h completely passes a stationary cargo platform in 25 seconds. If the length of the cargo platform is 180 meters, what is the length of the freight train?",
+    "options": [
+      "280 m",
+      "300 m",
+      "320 m",
+      "350 m"
+    ],
+    "correctIndex": 2,
+    "explanation": "Convert speed to m/s: 72 km/h × (5/18) = 20 m/s. Total distance covered in 25 s = 20 m/s × 25 s = 500 m. Total distance = Length of train + Length of platform. Length of train = 500 m - 180 m = 320 m.",
+    "hint": "Convert speed from km/h to m/s, then compute total distance traveled during the time interval.",
+    "tags": [
+      "speed_distance_time",
+      "train_problems"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-STW-206",
+    "category": "Numerical",
+    "topic": "Speed & Distance",
+    "difficulty": "Hard",
+    "question": "Inlet Pipe A can fill a commercial water tank in 8 hours, and Inlet Pipe B can fill it in 12 hours. A drainage valve at the bottom can empty a full tank in 24 hours. If both inlet pipes and the drainage valve are left open simultaneously, how long will it take to fill an initially empty tank?",
+    "options": [
+      "4.8 hours",
+      "5.5 hours",
+      "6.0 hours",
+      "6.4 hours"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rate of Pipe A = +1/8 tank/hr. Rate of Pipe B = +1/12 tank/hr. Rate of Drainage = -1/24 tank/hr. Net filling rate = 1/8 + 1/12 - 1/24 = (3 + 2 - 1) / 24 = 4/24 = 1/6 tank/hr. Time required = 1 / (1/6) = 6 hours.",
+    "hint": "Add the filling rates of Pipe A and B, and subtract the emptying rate of the drainage valve.",
+    "tags": [
+      "pipes_and_cisterns",
+      "work_rate"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-PLD-206",
+    "category": "Numerical",
+    "topic": "Profit & Loss",
+    "difficulty": "Hard",
+    "question": "A commercial supplier sells two office printers for $1,200 each. On the first printer, the supplier makes a profit of 20%, while on the second printer, the supplier incurs a loss of 20%. What is the net financial outcome for the supplier across both transactions combined?",
+    "options": [
+      "Break even ($0)",
+      "Loss of $100",
+      "Profit of $100",
+      "Loss of $120"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cost price of 1st printer = 1,200 / 1.20 = $1,000. Cost price of 2nd printer = 1,200 / 0.80 = $1,500. Total Cost Price = $1,000 + $1,500 = $2,500. Total Revenue = $1,200 + $1,200 = $2,400. Net Outcome = $2,400 - $2,500 = -$100 (Loss of $100).",
+    "hint": "Calculate the individual cost price of each printer based on its respective gain or loss percentage.",
+    "tags": [
+      "profit_and_loss",
+      "combined_transactions"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-RAT-209",
+    "category": "Numerical",
+    "topic": "Ratios",
+    "difficulty": "Easy",
+    "question": "In a corporate IT inventory, the ratio of desktop computers to laptops to tablets is 4 : 7 : 2. If the company owns 280 laptops, what is the total number of hardware devices in the inventory?",
+    "options": [
+      "480",
+      "520",
+      "560",
+      "440"
+    ],
+    "correctIndex": 1,
+    "explanation": "The total ratio parts equal 4 + 7 + 2 = 13 parts. Laptops represent 7 parts of the total. Since 7 parts equal 280 laptops, 1 part = 280 / 7 = 40 devices. Therefore, total devices = 13 parts * 40 = 520 devices.",
+    "hint": "Find the value of one ratio part by dividing the number of laptops by its corresponding ratio weight.",
+    "tags": [
+      "ratios",
+      "inventory_management"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-RAT-210",
+    "category": "Numerical",
+    "topic": "Ratios",
+    "difficulty": "Medium",
+    "question": "Two venture capital funds, Alpha and Beta, originally held capital reserves in the ratio 3 : 5. After Fund Alpha received an additional capital injection of $40,000 and Fund Beta disbursed $20,000 for investments, the ratio of their reserves became 5 : 4. What was the initial capital reserve of Fund Alpha?",
+    "options": [
+      "$50,000",
+      "$60,000",
+      "$80,000",
+      "$100,000"
+    ],
+    "correctIndex": 1,
+    "explanation": "Let initial reserves be 3x and 5x for Alpha and Beta respectively. After changes, (3x + 40,000) / (5x - 20,000) = 5 / 4. Cross-multiplying gives 4 * (3x + 40,000) = 5 * (5x - 20,000) => 12x + 160,000 = 25x - 100,000 => 13x = 260,000 => x = 20,000. Thus, Fund Alpha's initial capital was 3 * 20,000 = $60,000.",
+    "hint": "Set up an algebraic proportion equation representing the initial capital in terms of x before and after the monetary adjustments.",
+    "tags": [
+      "ratios",
+      "algebraic_reasoning"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-AVG-211",
+    "category": "Numerical",
+    "topic": "Averages",
+    "difficulty": "Hard",
+    "question": "In a software test suite containing 40 individual modules, the average execution time of the first 25 modules is 18 seconds, and the average execution time of the last 20 modules is 24 seconds. If the overall average execution time for all 40 modules is 20 seconds, what is the average execution time of the 5 modules that overlap between both sets?",
+    "options": [
+      "22",
+      "24",
+      "26",
+      "28"
+    ],
+    "correctIndex": 2,
+    "explanation": "Total sum for all 40 modules = 40 * 20 = 800 seconds. Sum of first 25 modules = 25 * 18 = 450 seconds. Sum of last 20 modules = 20 * 24 = 480 seconds. Combined sum of both subsets = 450 + 480 = 930 seconds. The 5 overlapping modules (modules 21-25) are counted twice, so their sum = 930 - 800 = 130 seconds. Average execution time for the 5 overlapping modules = 130 / 5 = 26 seconds.",
+    "hint": "Compare the sum of the two subsets combined with the total sum of all 40 unique modules to isolate the double-counted subset.",
+    "tags": [
+      "averages",
+      "overlapping_sets"
+    ],
+    "estimatedTimeSeconds": 75,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-PLD-209",
+    "category": "Numerical",
+    "topic": "Profit & Loss",
+    "difficulty": "Easy",
+    "question": "An office supplier bought a pre-owned industrial printer for $4,500 and paid $500 for transportation and maintenance. Due to market surplus, the supplier sold it at a loss of 12% on the total cost. What was the selling price?",
+    "options": [
+      "$3,960",
+      "$4,320",
+      "$4,400",
+      "$4,500"
+    ],
+    "correctIndex": 2,
+    "explanation": "Total outlay cost = $4,500 + $500 = $5,000. Loss amount = 12% of $5,000 = $600. Selling price = Total cost - Loss = $5,000 - $600 = $4,400.",
+    "hint": "Add the setup expense to purchase price to determine total cost before calculating the loss.",
+    "tags": [
+      "profit_and_loss",
+      "cost_basis"
+    ],
+    "estimatedTimeSeconds": 30,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-RAT-211",
+    "category": "Numerical",
+    "topic": "Ratios",
+    "difficulty": "Medium",
+    "question": "Alloy A consists of copper, zinc, and nickel in the ratio 5 : 3 : 2. Alloy B consists of copper and zinc in the ratio 4 : 1. If 20 kg of Alloy A is melted together with 10 kg of Alloy B, what is the ratio of copper to zinc in the resulting composite alloy?",
+    "options": [
+      "9 : 4",
+      "3 : 1",
+      "5 : 2",
+      "11 : 5"
+    ],
+    "correctIndex": 0,
+    "explanation": "In 20 kg of Alloy A: Copper = 20 * (5/10) = 10 kg; Zinc = 20 * (3/10) = 6 kg. In 10 kg of Alloy B: Copper = 10 * (4/5) = 8 kg; Zinc = 10 * (1/5) = 2 kg. Total Copper = 10 + 8 = 18 kg; Total Zinc = 6 + 2 = 8 kg. Ratio of Copper to Zinc = 18 : 8 = 9 : 4.",
+    "hint": "Calculate the exact mass of copper and zinc contained in each alloy separately before combining them.",
+    "tags": [
+      "ratios",
+      "mixtures"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-RAT-212",
+    "category": "Numerical",
+    "topic": "Ratios",
+    "difficulty": "Hard",
+    "question": "At an engineering firm, the ratio of managers to developers was initially 2 : 9. Following a corporate reorganization, 6 managers were promoted out of the department, and 12 new developers were hired. The ratio of managers to developers then became 1 : 6. How many developers were in the firm prior to the reorganization?",
+    "options": [
+      "108",
+      "126",
+      "144",
+      "162"
+    ],
+    "correctIndex": 2,
+    "explanation": "Let initial managers = 2x and initial developers = 9x. After changes, managers = 2x - 6 and developers = 9x + 12. Ratio equation: (2x - 6) / (9x + 12) = 1 / 6. Cross-multiplying yields 6 * (2x - 6) = 1 * (9x + 12) => 12x - 36 = 9x + 12 => 3x = 48 => x = 16. Initial developers = 9 * 16 = 144.",
+    "hint": "Express managers and developers using a common factor x, adjust for promoted and hired personnel, and solve for x.",
+    "tags": [
+      "ratios",
+      "workforce_planning"
+    ],
+    "estimatedTimeSeconds": 75,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-AVG-209",
+    "category": "Numerical",
+    "topic": "Averages",
+    "difficulty": "Easy",
+    "question": "A logistics manager tracks the daily fuel consumption (in liters) of a delivery fleet across 5 business days: 140, 155, 135, 160, and 150. What is the mean daily fuel consumption of the fleet?",
+    "options": [
+      "146",
+      "148",
+      "150",
+      "152"
+    ],
+    "correctIndex": 1,
+    "explanation": "Total fuel consumption = 140 + 155 + 135 + 160 + 150 = 740 liters. Mean daily consumption = 740 / 5 = 148 liters.",
+    "hint": "Sum all daily fuel values and divide by the total number of days recorded.",
+    "tags": [
+      "averages",
+      "logistics"
+    ],
+    "estimatedTimeSeconds": 30,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-AVG-210",
+    "category": "Numerical",
+    "topic": "Averages",
+    "difficulty": "Medium",
+    "question": "The mean evaluation score of 25 candidate portfolios was initially recorded as 72 points. During a quality audit, it was discovered that one portfolio score of 48 was incorrectly recorded as 84, and another portfolio score of 65 was misread as 56. What is the corrected mean score for the 25 portfolios?",
+    "options": [
+      "70.48",
+      "70.92",
+      "71.28",
+      "72.84"
+    ],
+    "correctIndex": 1,
+    "explanation": "Initial total score = 25 * 72 = 1800. Net score correction = (48 - 84) + (65 - 56) = -36 + 9 = -27. Corrected total sum = 1800 - 27 = 1773. Corrected mean = 1773 / 25 = 70.92.",
+    "hint": "Calculate the net difference between the correct scores and the incorrectly recorded scores, then adjust the original total.",
+    "tags": [
+      "averages",
+      "data_correction"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-PLD-210",
+    "category": "Numerical",
+    "topic": "Profit & Loss",
+    "difficulty": "Medium",
+    "question": "A commercial hardware vendor sold two separate server racks for $720 each. On the first server rack, the vendor realized a profit of 20%, while on the second server rack, the vendor realized a profit of 50%. What was the vendor's total financial profit in dollars across both sales combined?",
+    "options": [
+      "$280",
+      "$300",
+      "$360",
+      "$420"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cost of Rack 1 = 720 / 1.20 = $600 (Profit 1 = $720 - $600 = $120). Cost of Rack 2 = 720 / 1.50 = $480 (Profit 2 = $720 - $480 = $240). Total combined profit = $120 + $240 = $360.",
+    "hint": "Calculate the original cost price for each rack separately using their respective selling price and profit percentage.",
+    "tags": [
+      "profit_and_loss",
+      "commercial_sales"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-PLD-211",
+    "category": "Numerical",
+    "topic": "Profit & Loss",
+    "difficulty": "Hard",
+    "question": "Wholesaler A offers consecutive trade discounts of 20% and 15% off the catalog list price of a generator. Wholesaler B offers a single trade discount of 30% off the exact same list price. If buying from Wholesaler A saves a contractor $500 compared to Wholesaler B, what is the catalog list price of the generator?",
+    "options": [
+      "$20,000",
+      "$25,000",
+      "$30,000",
+      "$50,000"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wholesaler A net price multiplier = (1 - 0.20) * (1 - 0.15) = 0.80 * 0.85 = 0.68, representing a 32% net discount. Wholesaler B net discount = 30%. The discount difference = 32% - 30% = 2% of list price. Given 2% of List Price = $500, List Price = $500 / 0.02 = $25,000.",
+    "hint": "Determine the effective single discount percentage for Wholesaler A and compare it with Wholesaler B's discount rate.",
+    "tags": [
+      "discounts",
+      "commercial_pricing"
+    ],
+    "estimatedTimeSeconds": 75,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-SEQ-209",
+    "category": "Numerical",
+    "topic": "Number Series",
+    "difficulty": "Medium",
+    "question": "Identify the missing number in the following sequence tracking monthly operational metric thresholds: 4, 9, 25, 49, 121, 169, ?",
+    "options": [
+      "225",
+      "256",
+      "289",
+      "361"
+    ],
+    "correctIndex": 2,
+    "explanation": "The terms in the sequence represent the squares of consecutive prime numbers: 2^2 = 4, 3^2 = 9, 5^2 = 25, 7^2 = 49, 11^2 = 121, 13^2 = 169. The next prime number after 13 is 17. 17^2 = 289.",
+    "hint": "Examine the square roots of each number in the sequence.",
+    "tags": [
+      "number_series",
+      "prime_numbers"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-SEQ-210",
+    "category": "Numerical",
+    "topic": "Number Series",
+    "difficulty": "Hard",
+    "question": "Which number logically completes the following series representing quarterly customer support tickets: 5, 11, 24, 51, 106, ?",
+    "options": [
+      "212",
+      "217",
+      "219",
+      "221"
+    ],
+    "correctIndex": 1,
+    "explanation": "The recursive rule adds an increasing integer constant after multiplying by 2: (5 * 2) + 1 = 11; (11 * 2) + 2 = 24; (24 * 2) + 3 = 51; (51 * 2) + 4 = 106; (106 * 2) + 5 = 217.",
+    "hint": "Look for a combination of multiplying by 2 and adding a term that increases by 1 each step.",
+    "tags": [
+      "number_series",
+      "recursive_patterns"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-SCI-209",
+    "category": "Numerical",
+    "topic": "Interest & Investments",
+    "difficulty": "Medium",
+    "question": "A corporate fund invests a principal sum for 2 years. In the first year, the investment yields an annual interest rate of 8% compounded annually. In the second year, the rate increases to 15% compounded annually. If total interest accrued over the 2-year period is $6,050, what was the initial principal sum invested?",
+    "options": [
+      "$22,000",
+      "$24,000",
+      "$25,000",
+      "$26,500"
+    ],
+    "correctIndex": 2,
+    "explanation": "Let P be the principal. Total maturity value after 2 years = P * (1 + 0.08) * (1 + 0.15) = P * 1.08 * 1.15 = 1.242 P. Interest earned = 1.242 P - P = 0.242 P. Setting 0.242 P = $6,050 yields P = $6,050 / 0.242 = $25,000.",
+    "hint": "Calculate the compound multiplier for two consecutive years with different interest rates.",
+    "tags": [
+      "compound_interest",
+      "investments"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-STW-209",
+    "category": "Numerical",
+    "topic": "Speed & Distance",
+    "difficulty": "Medium",
+    "question": "Senior Analyst A can complete a comprehensive risk assessment model in 15 hours, whereas Junior Analyst B takes 10 hours to complete the same model. Both analysts work together for 4 hours, after which Analyst B is reassigned. How many additional hours will Analyst A require to finish the remaining model alone?",
+    "options": [
+      "3.5 hours",
+      "4 hours",
+      "5 hours",
+      "6 hours"
+    ],
+    "correctIndex": 2,
+    "explanation": "Analyst A's rate = 1/15 model/hr; Analyst B's rate = 1/10 model/hr. Combined rate = 1/15 + 1/10 = 5/30 = 1/6 model/hr. In 4 joint hours, work done = 4 * (1/6) = 2/3. Remaining work = 1 - 2/3 = 1/3. Additional hours for Analyst A alone = (1/3) / (1/15) = 15 / 3 = 5 hours.",
+    "hint": "Calculate the combined work completed in 4 hours, then divide the remaining work fraction by Analyst A's individual rate.",
+    "tags": [
+      "work_rate",
+      "time_and_work"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-PCT-209",
+    "category": "Numerical",
+    "topic": "Percentages",
+    "difficulty": "Medium",
+    "question": "A production plant's monthly budget for raw material is given by unit price multiplied by quantity purchased. If unit market price increases by 25% and plant management reduces total purchase quantity by 20%, by what net percentage does total raw material expenditure change?",
+    "options": [
+      "0% (No change)",
+      "4% decrease",
+      "5% decrease",
+      "5% increase"
+    ],
+    "correctIndex": 0,
+    "explanation": "Let initial price = P and initial quantity = Q. Initial expenditure = P * Q. New price = 1.25 P; New quantity = 0.80 Q. New expenditure = (1.25 P) * (0.80 Q) = 1.00 P * Q. Thus, net change in total expenditure is exactly 0%.",
+    "hint": "Multiply the relative rate factors for price (1 + 0.25) and quantity (1 - 0.20).",
+    "tags": [
+      "percentages",
+      "expenditure_analysis"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-PCT-301",
+    "category": "Numerical",
+    "topic": "Percentages",
+    "difficulty": "Easy",
+    "question": "A SaaS company increased its monthly recurring revenue (MRR) from $80,000 to $96,000 over one quarter. What was the percentage increase in MRR?",
+    "options": [
+      "16%",
+      "18%",
+      "20%",
+      "25%"
+    ],
+    "correctIndex": 2,
+    "explanation": "The increase in revenue is $96,000 - $80,000 = $16,000. Dividing the increase by the original amount gives ($16,000 / $80,000) * 100 = 20%.",
+    "hint": "Divide the absolute increase by the initial revenue value.",
+    "tags": [
+      "percentage_increase",
+      "revenue"
+    ],
+    "estimatedTimeSeconds": 30,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-PCT-302",
+    "category": "Numerical",
+    "topic": "Percentages",
+    "difficulty": "Medium",
+    "question": "An e-commerce retailer offered a 15% discount on an item during a flash sale. If a customer used an additional promo code for 10% off the discounted price and paid $306, what was the original price before any discounts?",
+    "options": [
+      "$380",
+      "$400",
+      "$420",
+      "$450"
+    ],
+    "correctIndex": 1,
+    "explanation": "Successive discounts of 15% and 10% leave (1 - 0.15) * (1 - 0.10) = 0.85 * 0.90 = 0.765 of the original price. Setting 0.765 * P = $306 yields P = $306 / 0.765 = $400.",
+    "hint": "Multiply the remaining percentage multipliers together to find the overall price fraction.",
+    "tags": [
+      "successive_discounts",
+      "percentages"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-PCT-303",
+    "category": "Numerical",
+    "topic": "Percentages",
+    "difficulty": "Medium",
+    "question": "In a corporate division, 60% of employees are in technical roles and 40% are in non-technical roles. During a restructuring, technical roles increase by 15% while non-technical roles are reduced by 10%. What is the net percentage change in the overall headcount?",
+    "options": [
+      "2.5% increase",
+      "5.0% increase",
+      "7.5% increase",
+      "10.0% increase"
+    ],
+    "correctIndex": 1,
+    "explanation": "Assume 100 employees total (60 technical, 40 non-technical). After changes, technical becomes 60 * 1.15 = 69, and non-technical becomes 40 * 0.90 = 36. Total new headcount = 69 + 36 = 105, which represents a 5% net increase.",
+    "hint": "Use a baseline of 100 total employees to simplify the calculation.",
+    "tags": [
+      "percentage_change",
+      "workforce"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-PCT-304",
+    "category": "Numerical",
+    "topic": "Percentages",
+    "difficulty": "Medium",
+    "question": "A manufacturing plant produced 12,500 units in Q1. Output dropped by 8% in Q2 due to maintenance, but rebounded with a 12% increase in Q3 relative to Q2. How many units were produced in Q3?",
+    "options": [
+      "12,500",
+      "12,780",
+      "12,880",
+      "13,000"
+    ],
+    "correctIndex": 2,
+    "explanation": "Q2 production = 12,500 * (1 - 0.08) = 11,500 units. Q3 production = 11,500 * (1 + 0.12) = 12,880 units.",
+    "hint": "Calculate Q2 production first before applying the Q3 percentage increase.",
+    "tags": [
+      "multi_step_percentages",
+      "production"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-PCT-305",
+    "category": "Numerical",
+    "topic": "Percentages",
+    "difficulty": "Hard",
+    "question": "A company's original quarterly budget was split into Marketing (35%), R&D (25%), Operations (30%), and Reserve (10%). In the revised budget, Marketing increases by 20%, R&D decreases by 10%, and Operations increases by 15%. If the sum of the revised non-reserve allocations total $990,000, what was the total original overall budget (including Reserve)?",
+    "options": [
+      "$990,000",
+      "$1,000,000",
+      "$1,050,000",
+      "$1,100,000"
+    ],
+    "correctIndex": 1,
+    "explanation": "Let original budget be B. New non-reserve total = (0.35 * 1.20 + 0.25 * 0.90 + 0.30 * 1.15) * B = (0.42 + 0.225 + 0.345) * B = 0.99 * B. Given 0.99 * B = $990,000, B = $990,000 / 0.99 = $1,000,000.",
+    "hint": "Find the multiplier for each component as a percentage of the original total budget B.",
+    "tags": [
+      "budgeting",
+      "percentages",
+      "algebra"
+    ],
+    "estimatedTimeSeconds": 75,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-SEQ-301",
+    "category": "Numerical",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "question": "Identify the next number in the following operational performance metric sequence: 14, 21, 28, 35, 42, ?",
+    "options": [
+      "47",
+      "48",
+      "49",
+      "50"
+    ],
+    "correctIndex": 2,
+    "explanation": "The sequence follows an arithmetic pattern adding 7 at each step: 42 + 7 = 49.",
+    "hint": "Determine the difference between consecutive terms.",
+    "tags": [
+      "arithmetic_sequence",
+      "number_patterns"
+    ],
+    "estimatedTimeSeconds": 20,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-SEQ-303",
+    "category": "Numerical",
+    "topic": "Number Series",
+    "difficulty": "Hard",
+    "question": "Find the missing term in the monthly active user growth rate sequence: 3, 7, 18, 47, 123, ?",
+    "options": [
+      "298",
+      "312",
+      "322",
+      "341"
+    ],
+    "correctIndex": 2,
+    "explanation": "The pattern follows the recurrence relation T_n = 3 * T_{n-1} - T_{n-2}. Testing: (3 * 7) - 3 = 18; (3 * 18) - 7 = 47; (3 * 47) - 18 = 123. The next term is (3 * 123) - 47 = 369 - 47 = 322.",
+    "hint": "Express each term as a linear combination of the two preceding terms.",
+    "tags": [
+      "recurrence_relation",
+      "advanced_series"
+    ],
+    "estimatedTimeSeconds": 75,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-STW-301",
+    "category": "Numerical",
+    "topic": "Speed & Distance",
+    "difficulty": "Medium",
+    "question": "Consultant A can complete a financial audit in 12 days, while Consultant B takes 18 days. Working together with an intern, all three complete the audit in 4 days. How many days would it take for the intern to complete the audit alone?",
+    "options": [
+      "8 days",
+      "9 days",
+      "10 days",
+      "12 days"
+    ],
+    "correctIndex": 1,
+    "explanation": "Daily work rates: A = 1/12, B = 1/18, Combined with Intern (I) = 1/4. So 1/12 + 1/18 + 1/I = 1/4. Converting to 36ths: 3/36 + 2/36 + 1/I = 9/36 => 5/36 + 1/I = 9/36 => 1/I = 4/36 = 1/9. The intern alone takes 9 days.",
+    "hint": "Set up a equation summing the individual daily rates to equal the combined daily rate.",
+    "tags": [
+      "work_rate",
+      "time_and_work"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-STW-302",
+    "category": "Numerical",
+    "topic": "Speed & Distance",
+    "difficulty": "Hard",
+    "question": "A delivery truck travels from Warehouse A to Warehouse B at an average speed of 60 km/h. On the return trip along the exact same route, heavy traffic increases the travel time by 50%. What is the average speed of the truck for the entire round trip?",
+    "options": [
+      "45 km/h",
+      "48 km/h",
+      "50 km/h",
+      "52 km/h"
+    ],
+    "correctIndex": 1,
+    "explanation": "Let distance be D. Outbound time t1 = D / 60. Return time t2 is 50% higher, so t2 = 1.5 * (D / 60) = D / 40. Total distance = 2D, total time = D/60 + D/40 = 5D/120 = D/24. Average speed = 2D / (D / 24) = 48 km/h.",
+    "hint": "Calculate total distance divided by total time, taking into account the extra time spent on the return trip.",
+    "tags": [
+      "average_speed",
+      "round_trip"
+    ],
+    "estimatedTimeSeconds": 70,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-SCI-301",
+    "category": "Numerical",
+    "topic": "Interest & Investments",
+    "difficulty": "Easy",
+    "question": "A company deposits $50,000 into a business savings account yielding simple interest at a rate of 6% per annum. What is the total interest earned after 3 years?",
+    "options": [
+      "$6,000",
+      "$8,000",
+      "$9,000",
+      "$9,548"
+    ],
+    "correctIndex": 2,
+    "explanation": "Simple Interest = Principal * Rate * Time = $50,000 * 0.06 * 3 = $9,000.",
+    "hint": "Use the simple interest formula SI = P * R * T.",
+    "tags": [
+      "simple_interest",
+      "investments"
+    ],
+    "estimatedTimeSeconds": 25,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-SCI-302",
+    "category": "Numerical",
+    "topic": "Interest & Investments",
+    "difficulty": "Medium",
+    "question": "A venture firm invests $200,000 in a high-yield instrument compounding annually at a rate of 10% per annum. What will be the total value of the investment at the end of 3 years?",
+    "options": [
+      "$260,000",
+      "$266,200",
+      "$270,000",
+      "$272,400"
+    ],
+    "correctIndex": 1,
+    "explanation": "Compound value A = Principal * (1 + r)^n = $200,000 * (1.10)^3 = $200,000 * 1.331 = $266,200.",
+    "hint": "Apply the annual compounding multiplier (1.10) three times successively.",
+    "tags": [
+      "compound_interest",
+      "investments"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-AVG-301",
+    "category": "Numerical",
+    "topic": "Averages",
+    "difficulty": "Medium",
+    "question": "A retail chain has 5 stores with an average daily sales revenue of $12,000. When a 6th flagship store is opened, the overall average daily revenue across all 6 stores increases to $13,500. What is the daily sales revenue of the 6th store?",
+    "options": [
+      "$18,000",
+      "$19,500",
+      "$21,000",
+      "$22,500"
+    ],
+    "correctIndex": 2,
+    "explanation": "Total daily revenue for 5 stores = 5 * $12,000 = $60,000. Total revenue for 6 stores = 6 * $13,500 = $81,000. 6th store revenue = $81,000 - $60,000 = $21,000.",
+    "hint": "Compare the total sum of revenues before and after adding the 6th store.",
+    "tags": [
+      "averages",
+      "weighted_mean"
+    ],
+    "estimatedTimeSeconds": 40,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-PLD-301",
+    "category": "Numerical",
+    "topic": "Profit & Loss",
+    "difficulty": "Hard",
+    "question": "A wholesaler marks up the price of an article by 40% above cost price. During a clearance event, it is sold at a discount of 15% off the marked price. If the wholesaler makes a profit of $38 per unit, what was the original cost price?",
+    "options": [
+      "$180",
+      "$200",
+      "$220",
+      "$250"
+    ],
+    "correctIndex": 1,
+    "explanation": "Let cost price be C. Marked Price = 1.40 * C. Selling Price = 0.85 * (1.40 * C) = 1.19 * C. Profit = 1.19 * C - C = 0.19 * C. Given Profit = $38, C = $38 / 0.19 = $200.",
+    "hint": "Express the selling price in terms of cost price C after applying markup and discount.",
+    "tags": [
+      "markup",
+      "discounts",
+      "profit"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "NUM-RAT-301",
+    "category": "Numerical",
+    "topic": "Ratios",
+    "difficulty": "Medium",
+    "question": "In a tech firm, the ratio of developers to QA engineers is 5:2. After hiring 6 additional QA engineers, the ratio becomes 5:3. How many developers work at the firm?",
+    "options": [
+      "25",
+      "30",
+      "35",
+      "40"
+    ],
+    "correctIndex": 1,
+    "explanation": "Let developers = 5x and QA engineers = 2x. After hiring 6 QA engineers, 5x / (2x + 6) = 5 / 3. Cross-multiplying: 15x = 10x + 30 => 5x = 30 => x = 6. Number of developers = 5 * 6 = 30.",
+    "hint": "Set up a fraction with variable x and cross-multiply to solve for x.",
+    "tags": [
+      "ratios",
+      "algebraic_proportions"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  }
+]
