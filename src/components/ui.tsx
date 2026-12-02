@@ -72,9 +72,16 @@ interface SegmentedProps<T extends string> {
   value: T
   options: readonly T[]
   onChange: (value: T) => void
+  formatOption?: (value: T) => string
 }
 
-export function Segmented<T extends string>({ label, value, options, onChange }: SegmentedProps<T>) {
+export function Segmented<T extends string>({
+  label,
+  value,
+  options,
+  onChange,
+  formatOption,
+}: SegmentedProps<T>) {
   return (
     <div>
       <span className="mb-2 block text-sm font-medium text-stone-700">{label}</span>
@@ -91,7 +98,7 @@ export function Segmented<T extends string>({ label, value, options, onChange }:
                 : 'border-stone-200 bg-white text-stone-700 hover:border-stone-300 hover:bg-stone-50'
             }`}
           >
-            {option}
+            {formatOption ? formatOption(option) : option}
           </button>
         ))}
       </div>

@@ -1,0 +1,3765 @@
+[
+  {
+    "id": "VER-001",
+    "category": "Language & Verbal Ability",
+    "topic": "Sentence Correction",
+    "difficulty": "Easy",
+    "question": "Which sentence is correct?",
+    "options": [
+      "She is the consultant who I spoke to about the invoice.",
+      "She is the consultant whom I spoke to about the invoice.",
+      "She is the consultant whom spoke to me about the invoice.",
+      "She is the consultant who I spoke about the invoice."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Whom' is the object of the preposition 'to' and must be in the objective case; 'who' is the subjective form. Option C uses 'whom' as a subject, and option D is ungrammatical because it drops the preposition needed after 'spoke.'",
+    "hint": "Ask whether the pronoun is doing the action or receiving it.",
+    "tags": [
+      "grammar",
+      "pronoun-case",
+      "usage"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-002",
+    "category": "Language & Verbal Ability",
+    "topic": "Sentence Correction",
+    "difficulty": "Easy",
+    "question": "Which sentence uses 'affect' or 'effect' correctly?",
+    "options": [
+      "The new policy will effect all staff schedules.",
+      "The new policy will have a significant affect on staff schedules.",
+      "The new policy will cause an affect on staff schedules.",
+      "The new policy will significantly affect staff schedules."
+    ],
+    "correctIndex": 3,
+    "explanation": "'Affect' is a verb meaning to influence, while 'effect' is usually a noun meaning result. Only the last sentence uses 'affect' as a verb correctly; the others misuse 'effect' as a verb or 'affect' as a noun.",
+    "hint": "Decide whether the blank needs a verb meaning 'influence' or a noun meaning 'result.'",
+    "tags": [
+      "grammar",
+      "word-choice",
+      "usage"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-003",
+    "category": "Language & Verbal Ability",
+    "topic": "Sentence Correction",
+    "difficulty": "Easy",
+    "question": "Which sentence uses 'fewer' or 'less' correctly?",
+    "options": [
+      "The branch received fewer complaints this quarter than last.",
+      "The branch received less complaints this quarter than last.",
+      "The branch received fewer complaint this quarter than last.",
+      "The branch received lesser complaints this quarter than last."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Fewer' is used with countable plural nouns such as complaints, while 'less' is used with uncountable quantities. 'Complaint' must remain plural after 'fewer,' and 'lesser' is not the standard comparative here.",
+    "hint": "Count the complaints one by one.",
+    "tags": [
+      "grammar",
+      "word-choice",
+      "usage"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-004",
+    "category": "Language & Verbal Ability",
+    "topic": "Sentence Correction",
+    "difficulty": "Medium",
+    "question": "Which sentence uses 'amount' or 'number' correctly?",
+    "options": [
+      "A large amount of customers attended the launch.",
+      "A large number of customer attended the launch.",
+      "A large number of customers attended the launch.",
+      "A large amount of customer attended the launch."
+    ],
+    "correctIndex": 2,
+    "explanation": "'Number' is used with countable plurals such as customers, while 'amount' is used with uncountable quantities. The correct sentence also keeps the plural noun required by 'a large number of.'",
+    "hint": "Customers can be counted individually.",
+    "tags": [
+      "grammar",
+      "word-choice",
+      "usage"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-005",
+    "category": "Language & Verbal Ability",
+    "topic": "Sentence Correction",
+    "difficulty": "Medium",
+    "question": "Which sentence uses pronoun case correctly?",
+    "options": [
+      "Between you and I, the merger is unlikely to proceed.",
+      "Between you and me, the merger is unlikely to proceed.",
+      "Between yourself and I, the merger is unlikely to proceed.",
+      "Between you and myself, the merger is unlikely to proceed."
+    ],
+    "correctIndex": 1,
+    "explanation": "A pronoun following the preposition 'between' must be in the objective case, so 'between you and me' is correct. 'I' is subjective, and 'myself' is reflexive, which requires an antecedent performing the same action in the sentence.",
+    "hint": "Prepositions take object pronouns.",
+    "tags": [
+      "grammar",
+      "pronoun-case",
+      "usage"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-006",
+    "category": "Language & Verbal Ability",
+    "topic": "Sentence Correction",
+    "difficulty": "Medium",
+    "question": "Which sentence is written in standard English?",
+    "options": [
+      "The reason the launch was delayed is because the vendor missed the deadline.",
+      "The reason for the launch was delayed because the vendor missed the deadline.",
+      "The reason the launch was delayed because the vendor missed the deadline.",
+      "The reason the launch was delayed is that the vendor missed the deadline."
+    ],
+    "correctIndex": 3,
+    "explanation": "After 'the reason ... is,' a that-clause supplies the needed complement. Using 'because' repeats the causal idea and creates a faulty construction; the standard pattern is 'the reason ... is that ...'",
+    "hint": "The reason is not 'because'; the reason is 'that.'",
+    "tags": [
+      "grammar",
+      "sentence-structure",
+      "usage"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-007",
+    "category": "Language & Verbal Ability",
+    "topic": "Sentence Correction",
+    "difficulty": "Hard",
+    "question": "Which sentence uses 'imply' or 'infer' correctly?",
+    "options": [
+      "The support agent implied that the refund had been approved, though the email never said so directly.",
+      "The support agent inferred that the refund had been approved, though the email never said so directly.",
+      "The customer implied from the email that the refund had been approved.",
+      "The support agent implied the customer that the refund had been approved."
+    ],
+    "correctIndex": 0,
+    "explanation": "A speaker or writer implies, meaning suggests indirectly; a listener or reader infers, meaning draws a conclusion. Option C needs 'inferred from,' and option D needs 'implied to the customer.'",
+    "hint": "The sender implies; the receiver infers.",
+    "tags": [
+      "vocabulary",
+      "word-choice",
+      "usage"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-008",
+    "category": "Language & Verbal Ability",
+    "topic": "Sentence Correction",
+    "difficulty": "Hard",
+    "question": "Which sentence uses the correct past participle of 'lie'?",
+    "options": [
+      "The documents have laid on the desk since Monday.",
+      "The documents have lied on the desk since Monday.",
+      "The documents have lain on the desk since Monday.",
+      "The documents have lay on the desk since Monday."
+    ],
+    "correctIndex": 2,
+    "explanation": "The intransitive verb 'lie' (to recline) has the forms lie, lay, lain, so the present perfect is 'have lain.' 'Lay' is transitive (lay, laid, laid), and 'lied' means told an untruth.",
+    "hint": "The documents are reclining, not being placed.",
+    "tags": [
+      "grammar",
+      "verb-forms",
+      "usage"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-009",
+    "category": "Language & Verbal Ability",
+    "topic": "Subject-Verb Agreement",
+    "difficulty": "Easy",
+    "question": "Each of the regional managers ______ a monthly forecast.",
+    "options": [
+      "have",
+      "has",
+      "were having",
+      "are having"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Each' is a singular indefinite pronoun, so it takes the singular verb 'has.' The plural noun 'managers' is the object of 'of' and does not control the verb.",
+    "hint": "Ignore the phrase after 'of' when finding the subject.",
+    "tags": [
+      "grammar",
+      "subject-verb-agreement"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-010",
+    "category": "Language & Verbal Ability",
+    "topic": "Subject-Verb Agreement",
+    "difficulty": "Easy",
+    "question": "The list of approved suppliers ______ updated every quarter.",
+    "options": [
+      "are",
+      "were",
+      "have been",
+      "is"
+    ],
+    "correctIndex": 3,
+    "explanation": "The subject is 'the list,' which is singular. 'Of approved suppliers' is a prepositional phrase modifying 'list' and does not change the verb, so 'is' is correct.",
+    "hint": "Find the head noun before the prepositional phrase.",
+    "tags": [
+      "grammar",
+      "subject-verb-agreement"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-011",
+    "category": "Language & Verbal Ability",
+    "topic": "Subject-Verb Agreement",
+    "difficulty": "Easy",
+    "question": "Neither the supervisor nor the technicians ______ available for the night shift.",
+    "options": [
+      "are",
+      "is",
+      "was",
+      "has been"
+    ],
+    "correctIndex": 0,
+    "explanation": "With 'neither ... nor,' the verb agrees with the nearer subject. 'Technicians' is plural, so the plural verb 'are' is required.",
+    "hint": "Look at the subject closest to the verb.",
+    "tags": [
+      "grammar",
+      "subject-verb-agreement"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-012",
+    "category": "Language & Verbal Ability",
+    "topic": "Subject-Verb Agreement",
+    "difficulty": "Medium",
+    "question": "The number of complaints ______ fallen since the new process was introduced.",
+    "options": [
+      "have",
+      "were",
+      "has",
+      "were being"
+    ],
+    "correctIndex": 2,
+    "explanation": "'The number' is singular and takes 'has.' In contrast, 'a number of complaints' would be plural and take 'have.' The phrase 'of complaints' does not make the subject plural.",
+    "hint": "Distinguish 'the number' from 'a number of.'",
+    "tags": [
+      "grammar",
+      "subject-verb-agreement"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-013",
+    "category": "Language & Verbal Ability",
+    "topic": "Subject-Verb Agreement",
+    "difficulty": "Medium",
+    "question": "Every invoice and receipt ______ filed in the shared drive.",
+    "options": [
+      "are",
+      "is",
+      "were",
+      "have"
+    ],
+    "correctIndex": 1,
+    "explanation": "When 'every' or 'each' modifies compound subjects joined by 'and,' the subject is treated as singular. The correct verb is therefore 'is.'",
+    "hint": "Each item is considered separately.",
+    "tags": [
+      "grammar",
+      "subject-verb-agreement"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-014",
+    "category": "Language & Verbal Ability",
+    "topic": "Subject-Verb Agreement",
+    "difficulty": "Medium",
+    "question": "The board, along with the external advisers, ______ the proposal tomorrow.",
+    "options": [
+      "approve",
+      "are approving",
+      "have approved",
+      "approves"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Along with the external advisers' is a parenthetical phrase, not part of the compound subject. The subject remains the singular 'board,' so the singular verb 'approves' is correct.",
+    "hint": "Phrases set off by commas often do not add to the subject.",
+    "tags": [
+      "grammar",
+      "subject-verb-agreement"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-015",
+    "category": "Language & Verbal Ability",
+    "topic": "Subject-Verb Agreement",
+    "difficulty": "Medium",
+    "question": "Either of the two candidates ______ suitable for the role.",
+    "options": [
+      "is",
+      "are",
+      "were",
+      "have been"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Either' is singular, so it takes the singular verb 'is.' The plural noun 'candidates' follows the preposition 'of' and does not control the verb.",
+    "hint": "'Either' means one of the two.",
+    "tags": [
+      "grammar",
+      "subject-verb-agreement"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-016",
+    "category": "Language & Verbal Ability",
+    "topic": "Subject-Verb Agreement",
+    "difficulty": "Hard",
+    "question": "Ten kilometres ______ a long distance to walk in one afternoon.",
+    "options": [
+      "are",
+      "were",
+      "is",
+      "have been"
+    ],
+    "correctIndex": 2,
+    "explanation": "A distance used as a single measurement is treated as a singular unit, so the verb is 'is.' The plural form 'kilometres' does not make the measurement plural in this construction.",
+    "hint": "Treat the whole measurement as one quantity.",
+    "tags": [
+      "grammar",
+      "subject-verb-agreement",
+      "measurement"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-017",
+    "category": "Language & Verbal Ability",
+    "topic": "Modifier Placement",
+    "difficulty": "Easy",
+    "question": "Which sentence is logical and correctly structured?",
+    "options": [
+      "Walking into the meeting, the presentation surprised Maya.",
+      "Walking into the meeting, Maya was surprised by the presentation.",
+      "Walking into the meeting, the presentation was surprising to Maya.",
+      "Walking into the meeting, it surprised Maya, the presentation."
+    ],
+    "correctIndex": 1,
+    "explanation": "An introductory participial phrase describes the subject of the main clause. Maya is the one walking, so Maya must be the subject; in the other options the presentation appears to be walking.",
+    "hint": "Ask who is doing the walking.",
+    "tags": [
+      "grammar",
+      "modifiers",
+      "dangling-modifier"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-018",
+    "category": "Language & Verbal Ability",
+    "topic": "Modifier Placement",
+    "difficulty": "Easy",
+    "question": "Which sentence is clearest and avoids a dangling or ambiguous modifier?",
+    "options": [
+      "Covered in dust, the inspection of the old files took an hour.",
+      "The old files were inspected by the technician, covered in dust.",
+      "Inspecting the old files, dust covered the technician.",
+      "The technician inspected the old files, which were covered in dust."
+    ],
+    "correctIndex": 3,
+    "explanation": "A participial phrase at the start of a sentence modifies the subject, so the first option says the inspection was covered in dust and the third says dust was inspecting. In the second option the trailing phrase could describe either the technician or the files. The fourth option uses a relative clause that clearly describes the files.",
+    "hint": "The files, not the technician, were dusty.",
+    "tags": [
+      "grammar",
+      "modifiers",
+      "dangling-modifier"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-019",
+    "category": "Language & Verbal Ability",
+    "topic": "Modifier Placement",
+    "difficulty": "Easy",
+    "question": "Which sentence correctly indicates that the intern submitted the report?",
+    "options": [
+      "Having submitted the report, the intern was praised by the manager.",
+      "Having submitted the report, the manager praised the intern.",
+      "Having submitted the report, praise was given to the intern by the manager.",
+      "Having submitted the report, the manager's praise went to the intern."
+    ],
+    "correctIndex": 0,
+    "explanation": "The perfect participle 'having submitted' must describe the subject of the main clause. The intern submitted the report, so the intern must be the subject of the main clause.",
+    "hint": "Who actually submitted the report?",
+    "tags": [
+      "grammar",
+      "modifiers",
+      "dangling-modifier"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-020",
+    "category": "Language & Verbal Ability",
+    "topic": "Modifier Placement",
+    "difficulty": "Medium",
+    "question": "Which sentence most clearly places the phrase 'on paper plates'?",
+    "options": [
+      "She served cake to the guests on paper plates.",
+      "On paper plates, she served cake to the guests.",
+      "She served cake on paper plates to the guests.",
+      "The cake was served to the guests on paper plates."
+    ],
+    "correctIndex": 2,
+    "explanation": "A modifier should sit next to the word it describes. 'On paper plates' describes the cake, so it belongs immediately after 'cake.' In options A and D the phrase appears to describe the guests, and in B it appears to describe how she stood.",
+    "hint": "What is actually on the plates?",
+    "tags": [
+      "grammar",
+      "modifiers",
+      "clarity"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-021",
+    "category": "Language & Verbal Ability",
+    "topic": "Modifier Placement",
+    "difficulty": "Medium",
+    "question": "Which sentence places the descriptive phrase correctly?",
+    "options": [
+      "The company hired a consultant to review the safety procedures with extensive experience.",
+      "The company hired a consultant with extensive experience to review the safety procedures.",
+      "The company hired a consultant to review with extensive experience the safety procedures.",
+      "With extensive experience, the safety procedures were reviewed by a consultant."
+    ],
+    "correctIndex": 1,
+    "explanation": "The phrase 'with extensive experience' describes the consultant, so it must follow 'consultant.' Placing it at the end of the first sentence makes it seem to describe the procedures, and the last sentence dangles the phrase before an abstract subject.",
+    "hint": "Who has the extensive experience?",
+    "tags": [
+      "grammar",
+      "modifiers",
+      "clarity"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-022",
+    "category": "Language & Verbal Ability",
+    "topic": "Modifier Placement",
+    "difficulty": "Medium",
+    "question": "Which sentence places 'only' so that it means the approval happened no earlier than the audit?",
+    "options": [
+      "Only the supervisor approved the request after the audit.",
+      "The supervisor only approved the request after the audit.",
+      "The supervisor approved only the request after the audit.",
+      "The supervisor approved the request only after the audit."
+    ],
+    "correctIndex": 3,
+    "explanation": "'Only' should immediately precede the element it limits. To limit the time of approval, 'only' must sit directly before 'after the audit.' The other placements limit the supervisor, the act of approving, or the request.",
+    "hint": "Put 'only' next to the time phrase.",
+    "tags": [
+      "grammar",
+      "modifiers",
+      "limiting-modifier"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-023",
+    "category": "Language & Verbal Ability",
+    "topic": "Modifier Placement",
+    "difficulty": "Hard",
+    "question": "Which sentence correctly attaches the clause 'that exceeded the budget' to the proposal?",
+    "options": [
+      "The board rejected the proposal that exceeded the budget.",
+      "The proposal was rejected by the board that exceeded the budget.",
+      "The proposal was rejected by the board, that exceeded the budget.",
+      "The board rejected the proposal, that exceeded the budget."
+    ],
+    "correctIndex": 0,
+    "explanation": "A relative clause introduced by 'that' should follow the noun it modifies. The proposal, not the board, exceeded the budget, so the clause belongs next to 'proposal.'",
+    "hint": "What exceeded the budget?",
+    "tags": [
+      "grammar",
+      "modifiers",
+      "relative-clause"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-024",
+    "category": "Language & Verbal Ability",
+    "topic": "Modifier Placement",
+    "difficulty": "Hard",
+    "question": "Which sentence places the relative clause correctly?",
+    "options": [
+      "A small group of investors attended the briefing who had concerns about the merger.",
+      "A small group of investors attended the briefing, who had concerns about the merger.",
+      "A small group of investors who had concerns about the merger attended the briefing.",
+      "Who had concerns about the merger, a small group of investors attended the briefing."
+    ],
+    "correctIndex": 2,
+    "explanation": "The relative clause 'who had concerns' must immediately follow 'investors,' the noun it describes. Otherwise it seems to describe the briefing, and the last option is not grammatical English.",
+    "hint": "Keep the describing clause next to the people it describes.",
+    "tags": [
+      "grammar",
+      "modifiers",
+      "relative-clause"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-025",
+    "category": "Language & Verbal Ability",
+    "topic": "Parallelism",
+    "difficulty": "Easy",
+    "question": "Which sentence has a parallel series?",
+    "options": [
+      "The role requires planning, organizing, and to lead meetings.",
+      "The role requires planning, organizing, and leading meetings.",
+      "The role requires to plan, organizing, and leading meetings.",
+      "The role requires planning, to organize, and leading meetings."
+    ],
+    "correctIndex": 1,
+    "explanation": "Items in a series must share the same grammatical form. 'Planning' and 'organizing' are gerunds, so the third item must also be a gerund: 'leading.'",
+    "hint": "Make all three items end in -ing.",
+    "tags": [
+      "grammar",
+      "parallelism"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-026",
+    "category": "Language & Verbal Ability",
+    "topic": "Parallelism",
+    "difficulty": "Easy",
+    "question": "Which sentence keeps the list of duties parallel?",
+    "options": [
+      "She is responsible for drafting reports, scheduling meetings, and client calls.",
+      "She is responsible for drafting reports, scheduling meetings, and to handle client calls.",
+      "She is responsible for drafting reports, to schedule meetings, and handling client calls.",
+      "She is responsible for drafting reports, scheduling meetings, and handling client calls."
+    ],
+    "correctIndex": 3,
+    "explanation": "The objects of 'responsible for' must be parallel. 'Drafting,' 'scheduling,' and 'handling' are all gerunds; 'client calls' and 'to handle' break the pattern.",
+    "hint": "All three duties should be gerunds.",
+    "tags": [
+      "grammar",
+      "parallelism"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-027",
+    "category": "Language & Verbal Ability",
+    "topic": "Parallelism",
+    "difficulty": "Easy",
+    "question": "Which sentence uses parallel adjectives?",
+    "options": [
+      "The new system is faster, cheaper, and easier to use.",
+      "The new system is faster, cheaper, and it is easier to use.",
+      "The new system is faster, cheaper, and it has ease of use.",
+      "The new system is faster, cheaper, and easy to use it."
+    ],
+    "correctIndex": 0,
+    "explanation": "Predicate adjectives joined by 'and' must be parallel. 'Faster,' 'cheaper,' and 'easier' are adjectives; adding 'it is' creates a separate clause and breaks the series.",
+    "hint": "Keep the three descriptions as adjectives.",
+    "tags": [
+      "grammar",
+      "parallelism"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-028",
+    "category": "Language & Verbal Ability",
+    "topic": "Parallelism",
+    "difficulty": "Medium",
+    "question": "Which sentence uses parallel infinitives?",
+    "options": [
+      "The manager prefers to delegate tasks rather than micromanaging.",
+      "The manager prefers delegating tasks rather than to micromanage.",
+      "The manager prefers to delegate tasks rather than micromanage.",
+      "The manager prefers to delegate tasks rather than micromanagement."
+    ],
+    "correctIndex": 2,
+    "explanation": "'Prefer to X rather than Y' requires parallel infinitives: 'to delegate ... rather than micromanage.' The other options mix an infinitive with a gerund or a noun.",
+    "hint": "Both halves of 'rather than' should be base verbs.",
+    "tags": [
+      "grammar",
+      "parallelism",
+      "infinitives"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-029",
+    "category": "Language & Verbal Ability",
+    "topic": "Parallelism",
+    "difficulty": "Medium",
+    "question": "Which sentence uses correlative conjunctions correctly?",
+    "options": [
+      "Not only did the team meet the deadline, but also the budget was undercut.",
+      "Not only did the team meet the deadline, but it also came in under budget.",
+      "Not only the team met the deadline, but also came in under budget.",
+      "Not only did the team meet the deadline, but also under budget."
+    ],
+    "correctIndex": 1,
+    "explanation": "Correlative conjunctions ('not only ... but also') must join parallel structures. Option B pairs two independent clauses with parallel verbs; the others place the second element incorrectly or leave it incomplete.",
+    "hint": "Both halves need a subject and a verb.",
+    "tags": [
+      "grammar",
+      "parallelism",
+      "correlative-conjunctions"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-030",
+    "category": "Language & Verbal Ability",
+    "topic": "Parallelism",
+    "difficulty": "Medium",
+    "question": "Which sentence keeps the training topics parallel?",
+    "options": [
+      "The training covers how to greet customers, how to handle complaints, and resolving conflicts.",
+      "The training covers how to greet customers, handling complaints, and conflict resolution.",
+      "The training covers greeting customers, how to handle complaints, and resolving conflicts.",
+      "The training covers how to greet customers, how to handle complaints, and how to resolve conflicts."
+    ],
+    "correctIndex": 3,
+    "explanation": "The list after 'covers' must be parallel. Three 'how to' phrases are parallel; 'resolving' and 'conflict resolution' do not match that structure.",
+    "hint": "Repeat the same 'how to' pattern for each item.",
+    "tags": [
+      "grammar",
+      "parallelism"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-031",
+    "category": "Language & Verbal Ability",
+    "topic": "Parallelism",
+    "difficulty": "Medium",
+    "question": "Which sentence keeps the company's aims parallel?",
+    "options": [
+      "The company aims to reduce costs, increase sales, and improve retention.",
+      "The company aims to reduce costs, increase sales, and improving retention.",
+      "The company aims to reduce costs, increasing sales, and improve retention.",
+      "The company aims to reduce costs, to increase sales, and improving retention."
+    ],
+    "correctIndex": 0,
+    "explanation": "The three objects of 'aims to' must be base-form verbs: 'reduce,' 'increase,' and 'improve.' A gerund breaks the series.",
+    "hint": "After 'aims to,' keep all three verbs in base form.",
+    "tags": [
+      "grammar",
+      "parallelism"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-032",
+    "category": "Language & Verbal Ability",
+    "topic": "Parallelism",
+    "difficulty": "Hard",
+    "question": "Which sentence uses parallel noun phrases after 'not ... but'?",
+    "options": [
+      "What the board requested was not a new budget but that the timeline be shortened.",
+      "What the board requested was not a new budget but shortening the timeline.",
+      "What the board requested was not a new budget but a shortened timeline.",
+      "What the board requested was not a new budget, but it wanted a shortened timeline."
+    ],
+    "correctIndex": 2,
+    "explanation": "'Not X but Y' requires parallel grammatical forms. A noun phrase ('a shortened timeline') matches 'a new budget'; a that-clause or a gerund does not.",
+    "hint": "Both items after 'not ... but' should be noun phrases.",
+    "tags": [
+      "grammar",
+      "parallelism",
+      "correlative-conjunctions"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-033",
+    "category": "Language & Verbal Ability",
+    "topic": "Subjunctive Mood",
+    "difficulty": "Easy",
+    "question": "The board requires that every employee ______ the compliance training.",
+    "options": [
+      "completes",
+      "completed",
+      "complete",
+      "will complete"
+    ],
+    "correctIndex": 2,
+    "explanation": "The mandative subjunctive follows 'requires that' and uses the base form 'complete' regardless of the subject.",
+    "hint": "After 'requires that,' use the base verb.",
+    "tags": [
+      "grammar",
+      "subjunctive",
+      "verb-mood"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-034",
+    "category": "Language & Verbal Ability",
+    "topic": "Subjunctive Mood",
+    "difficulty": "Easy",
+    "question": "It is essential that the fire drill ______ conducted monthly.",
+    "options": [
+      "be",
+      "is",
+      "was",
+      "will be"
+    ],
+    "correctIndex": 0,
+    "explanation": "After 'It is essential that,' the subjunctive uses 'be' for all subjects. The indicative 'is' or 'was' is not used in this construction.",
+    "hint": "Expressions of necessity trigger the base form 'be.'",
+    "tags": [
+      "grammar",
+      "subjunctive",
+      "verb-mood"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-035",
+    "category": "Language & Verbal Ability",
+    "topic": "Subjunctive Mood",
+    "difficulty": "Medium",
+    "question": "The director insisted that the meeting ______ postponed until Monday.",
+    "options": [
+      "was",
+      "is",
+      "will be",
+      "be"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Insisted that' expressing a demand takes the subjunctive 'be postponed,' not the past or present indicative form.",
+    "hint": "A demand, not a statement of fact, calls for the subjunctive.",
+    "tags": [
+      "grammar",
+      "subjunctive",
+      "verb-mood"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-036",
+    "category": "Language & Verbal Ability",
+    "topic": "Subjunctive Mood",
+    "difficulty": "Medium",
+    "question": "If I ______ you, I would escalate the issue to the regional manager.",
+    "options": [
+      "was",
+      "were",
+      "am",
+      "be"
+    ],
+    "correctIndex": 1,
+    "explanation": "A hypothetical condition contrary to fact uses 'were' for all subjects: 'If I were you.' The indicative 'was' is not standard in this unreal conditional.",
+    "hint": "This is an imagined, not real, situation.",
+    "tags": [
+      "grammar",
+      "subjunctive",
+      "conditionals"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-037",
+    "category": "Language & Verbal Ability",
+    "topic": "Subjunctive Mood",
+    "difficulty": "Medium",
+    "question": "The policy requires that each visitor ______ a badge at the front desk.",
+    "options": [
+      "wears",
+      "wore",
+      "wear",
+      "is wearing"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Requires that' triggers the subjunctive base form 'wear,' not the third-person singular 'wears.'",
+    "hint": "The base form does not take -s in the subjunctive.",
+    "tags": [
+      "grammar",
+      "subjunctive",
+      "verb-mood"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-038",
+    "category": "Language & Verbal Ability",
+    "topic": "Subjunctive Mood",
+    "difficulty": "Hard",
+    "question": "Were the shipment ______ tomorrow, we would still miss the deadline.",
+    "options": [
+      "to arrive",
+      "arrives",
+      "arrived",
+      "arriving"
+    ],
+    "correctIndex": 0,
+    "explanation": "Inverted unreal conditionals use 'Were + subject + to + base verb': 'Were the shipment to arrive.' 'Arrived' would create a passive form with no auxiliary, and the other options do not fit the inverted pattern.",
+    "hint": "The pattern is 'Were + subject + to + verb.'",
+    "tags": [
+      "grammar",
+      "subjunctive",
+      "conditionals"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-039",
+    "category": "Language & Verbal Ability",
+    "topic": "Tense Consistency",
+    "difficulty": "Easy",
+    "question": "The team prepared the slides, booked the room, and ______ the client.",
+    "options": [
+      "notify",
+      "notified",
+      "notifying",
+      "has notified"
+    ],
+    "correctIndex": 1,
+    "explanation": "The three verbs describe completed past actions in sequence, so all should be simple past: 'prepared,' 'booked,' and 'notified.'",
+    "hint": "Keep all three actions in the same past tense.",
+    "tags": [
+      "grammar",
+      "tense",
+      "consistency"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-040",
+    "category": "Language & Verbal Ability",
+    "topic": "Tense Consistency",
+    "difficulty": "Easy",
+    "question": "She reviews the invoice, approves it, and ______ it to finance.",
+    "options": [
+      "forwarded",
+      "forwarding",
+      "has forwarded",
+      "forwards"
+    ],
+    "correctIndex": 3,
+    "explanation": "The sentence describes a regular present routine, so all three verbs should be simple present. 'Forwards' matches 'reviews' and 'approves.'",
+    "hint": "The sentence describes what she does routinely.",
+    "tags": [
+      "grammar",
+      "tense",
+      "consistency"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-041",
+    "category": "Language & Verbal Ability",
+    "topic": "Tense Consistency",
+    "difficulty": "Easy",
+    "question": "Last year the company expanded overseas and ______ three new offices.",
+    "options": [
+      "opened",
+      "open",
+      "opening",
+      "has opened"
+    ],
+    "correctIndex": 0,
+    "explanation": "The time marker 'last year' and the past verb 'expanded' require the simple past 'opened.' The present perfect 'has opened' is not used with a finished past time.",
+    "hint": "'Last year' signals a completed past action.",
+    "tags": [
+      "grammar",
+      "tense",
+      "consistency"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-042",
+    "category": "Language & Verbal Ability",
+    "topic": "Tense Consistency",
+    "difficulty": "Medium",
+    "question": "By the time the auditors arrived, the manager ______ the documents and was ready to present them.",
+    "options": [
+      "has already filed",
+      "already filed",
+      "had already filed",
+      "was already filing"
+    ],
+    "correctIndex": 2,
+    "explanation": "'By the time' plus a past event calls for the past perfect for the earlier completed action: 'had already filed.' The continuous form would mean she was still filing and not yet ready to present the documents.",
+    "hint": "Which action happened first?",
+    "tags": [
+      "grammar",
+      "tense",
+      "past-perfect"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-043",
+    "category": "Language & Verbal Ability",
+    "topic": "Tense Consistency",
+    "difficulty": "Medium",
+    "question": "The project ______ for six months when the budget was cut, so the team had little to show.",
+    "options": [
+      "has been running",
+      "had been running",
+      "runs",
+      "will run"
+    ],
+    "correctIndex": 1,
+    "explanation": "The duration began before the budget was cut, so the past perfect continuous 'had been running' expresses the earlier ongoing action.",
+    "hint": "The running started before the budget cut and continued up to it.",
+    "tags": [
+      "grammar",
+      "tense",
+      "past-perfect-continuous"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-044",
+    "category": "Language & Verbal Ability",
+    "topic": "Tense Consistency",
+    "difficulty": "Medium",
+    "question": "He said that he ______ the report the previous day.",
+    "options": [
+      "has finished",
+      "finishes",
+      "will finish",
+      "had finished"
+    ],
+    "correctIndex": 3,
+    "explanation": "In reported speech, a past reporting verb ('said') normally shifts the earlier action to the past perfect: 'had finished.'",
+    "hint": "The finishing happened before he spoke.",
+    "tags": [
+      "grammar",
+      "tense",
+      "reported-speech"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-045",
+    "category": "Language & Verbal Ability",
+    "topic": "Tense Consistency",
+    "difficulty": "Medium",
+    "question": "While the technician ______ the server, the power failed. Which tense best shows that the repair was in progress when the power failed?",
+    "options": [
+      "was repairing",
+      "repaired",
+      "has repaired",
+      "repairs"
+    ],
+    "correctIndex": 0,
+    "explanation": "The past continuous 'was repairing' describes the longer background action that was interrupted by the power failure.",
+    "hint": "One action was in progress when another happened.",
+    "tags": [
+      "grammar",
+      "tense",
+      "past-continuous"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-046",
+    "category": "Language & Verbal Ability",
+    "topic": "Tense Consistency",
+    "difficulty": "Hard",
+    "question": "The company announced that it ______ operations in the region by the end of the year.",
+    "options": [
+      "will cease",
+      "ceases",
+      "would cease",
+      "has ceased"
+    ],
+    "correctIndex": 2,
+    "explanation": "Future-in-the-past uses 'would' after a past reporting verb: the company announced that it 'would cease.' The plain future 'will cease' does not match the past perspective.",
+    "hint": "The announcement is past; the closure is future from that past point.",
+    "tags": [
+      "grammar",
+      "tense",
+      "future-in-the-past"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-047",
+    "category": "Language & Verbal Ability",
+    "topic": "Pronoun-Antecedent Agreement",
+    "difficulty": "Easy",
+    "question": "The company updated ______ policy manual last month.",
+    "options": [
+      "their",
+      "its",
+      "they're",
+      "it's"
+    ],
+    "correctIndex": 1,
+    "explanation": "A company is a singular entity, so the possessive pronoun is 'its.' 'It's' means 'it is,' and 'their' is plural.",
+    "hint": "A company is one entity, not many people here.",
+    "tags": [
+      "grammar",
+      "pronouns",
+      "agreement"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-048",
+    "category": "Language & Verbal Ability",
+    "topic": "Pronoun-Antecedent Agreement",
+    "difficulty": "Easy",
+    "question": "The employees submitted ______ expense claims before the deadline.",
+    "options": [
+      "his",
+      "its",
+      "there",
+      "their"
+    ],
+    "correctIndex": 3,
+    "explanation": "The plural antecedent 'employees' requires the plural possessive 'their.' 'There' is a place word, not a possessive pronoun.",
+    "hint": "Match the possessive to the plural people.",
+    "tags": [
+      "grammar",
+      "pronouns",
+      "agreement"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-049",
+    "category": "Language & Verbal Ability",
+    "topic": "Pronoun-Antecedent Agreement",
+    "difficulty": "Easy",
+    "question": "The machine lost ______ calibration after the power surge.",
+    "options": [
+      "its",
+      "their",
+      "they're",
+      "hers"
+    ],
+    "correctIndex": 0,
+    "explanation": "The singular antecedent 'machine' takes 'its.' 'Their' is plural, 'they're' means 'they are,' and 'hers' refers to a female person.",
+    "hint": "The machine is a single, non-human thing.",
+    "tags": [
+      "grammar",
+      "pronouns",
+      "agreement"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-050",
+    "category": "Language & Verbal Ability",
+    "topic": "Pronoun-Antecedent Agreement",
+    "difficulty": "Medium",
+    "question": "Neither the manager nor the employees had submitted ______ reports.",
+    "options": [
+      "his",
+      "its",
+      "their",
+      "our"
+    ],
+    "correctIndex": 2,
+    "explanation": "With 'neither ... nor,' the possessive pronoun usually agrees with the nearer subject, 'employees,' which is plural, so 'their' is correct.",
+    "hint": "The noun closest to the pronoun controls it.",
+    "tags": [
+      "grammar",
+      "pronouns",
+      "agreement"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-051",
+    "category": "Language & Verbal Ability",
+    "topic": "Pronoun-Antecedent Agreement",
+    "difficulty": "Medium",
+    "question": "Each of the branches must display ______ licence near the entrance.",
+    "options": [
+      "their",
+      "its",
+      "they're",
+      "our"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Each' is singular, so the possessive is 'its,' not the plural 'their.' The plural noun 'branches' is the object of 'of' and does not control the pronoun.",
+    "hint": "'Each' means one branch at a time.",
+    "tags": [
+      "grammar",
+      "pronouns",
+      "agreement"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-052",
+    "category": "Language & Verbal Ability",
+    "topic": "Pronoun-Antecedent Agreement",
+    "difficulty": "Medium",
+    "question": "The consultants, who had flown in that morning, presented ______ findings.",
+    "options": [
+      "his",
+      "its",
+      "whose",
+      "their"
+    ],
+    "correctIndex": 3,
+    "explanation": "The plural antecedent 'consultants' requires 'their.' 'Its' is singular and non-human, 'his' is singular, and 'whose' is a relative pronoun, not a possessive answer here.",
+    "hint": "The consultants are plural.",
+    "tags": [
+      "grammar",
+      "pronouns",
+      "agreement"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-053",
+    "category": "Language & Verbal Ability",
+    "topic": "Pronoun-Antecedent Agreement",
+    "difficulty": "Medium",
+    "question": "Neither of the proposals addressed ______ main drawback.",
+    "options": [
+      "its",
+      "their",
+      "they're",
+      "our"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Neither' is singular, so 'its' agrees with the singular antecedent 'neither of the proposals.' The plural 'proposals' does not control the pronoun.",
+    "hint": "'Neither' means not one of the two.",
+    "tags": [
+      "grammar",
+      "pronouns",
+      "agreement"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-054",
+    "category": "Language & Verbal Ability",
+    "topic": "Pronoun-Antecedent Agreement",
+    "difficulty": "Hard",
+    "question": "Every division and every subsidiary must report ______ earnings separately.",
+    "options": [
+      "their",
+      "they're",
+      "its",
+      "our"
+    ],
+    "correctIndex": 2,
+    "explanation": "In 'every ... and every ...', each subject is singular, so the possessive is 'its.' The compound structure does not make the antecedent plural.",
+    "hint": "Each 'every' keeps its subject singular.",
+    "tags": [
+      "grammar",
+      "pronouns",
+      "agreement"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-055",
+    "category": "Language & Verbal Ability",
+    "topic": "Punctuation",
+    "difficulty": "Easy",
+    "question": "Which sentence is punctuated correctly?",
+    "options": [
+      "The meeting ended, the team went home.",
+      "The meeting ended, and the team went home.",
+      "The meeting ended and, the team went home.",
+      "The meeting ended; and the team went home."
+    ],
+    "correctIndex": 1,
+    "explanation": "Two independent clauses need more than a comma. A comma plus the coordinating conjunction 'and' correctly joins them; a semicolon before 'and' is not standard here.",
+    "hint": "Use a comma plus a coordinating conjunction.",
+    "tags": [
+      "punctuation",
+      "comma",
+      "compound-sentence"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-056",
+    "category": "Language & Verbal Ability",
+    "topic": "Punctuation",
+    "difficulty": "Easy",
+    "question": "Which sentence correctly shows that the badges belong to several employees?",
+    "options": [
+      "The employee's badges were replaced.",
+      "The employees badges were replaced.",
+      "The employee's' badges were replaced.",
+      "The employees' badges were replaced."
+    ],
+    "correctIndex": 3,
+    "explanation": "The badges belong to multiple employees, so the apostrophe follows the plural -s: employees'. The singular employee's would mean one employee, and the other forms are malformed.",
+    "hint": "Where does the apostrophe go for a plural possessive?",
+    "tags": [
+      "punctuation",
+      "apostrophe",
+      "possessive"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-057",
+    "category": "Language & Verbal Ability",
+    "topic": "Punctuation",
+    "difficulty": "Easy",
+    "question": "Which sentence uses 'its' correctly?",
+    "options": [
+      "The company revised its policy.",
+      "The company revised it's policy.",
+      "The company revised its' policy.",
+      "The company revised it is policy."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Its' is the possessive form; 'it's' is the contraction of 'it is.' The company owns the policy, so 'its' is correct.",
+    "hint": "Test whether 'it is' would make sense in the sentence.",
+    "tags": [
+      "punctuation",
+      "apostrophe",
+      "possessive"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-058",
+    "category": "Language & Verbal Ability",
+    "topic": "Punctuation",
+    "difficulty": "Medium",
+    "question": "Which sentence correctly joins two independent clauses?",
+    "options": [
+      "The deadline is Friday, all reports must be submitted by noon.",
+      "The deadline is Friday; and all reports must be submitted by noon.",
+      "The deadline is Friday; all reports must be submitted by noon.",
+      "The deadline is Friday all reports must be submitted by noon."
+    ],
+    "correctIndex": 2,
+    "explanation": "A semicolon can join two closely related independent clauses. A comma alone creates a comma splice, a semicolon before 'and' is unnecessary, and omitting punctuation creates a run-on.",
+    "hint": "Both halves can stand alone as sentences.",
+    "tags": [
+      "punctuation",
+      "semicolon",
+      "comma-splice"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-059",
+    "category": "Language & Verbal Ability",
+    "topic": "Punctuation",
+    "difficulty": "Medium",
+    "question": "Which sentence introduces its list correctly?",
+    "options": [
+      "The team needs three things, a budget, a timeline, and a lead.",
+      "The team needs three things: a budget, a timeline, and a lead.",
+      "The team needs three things; a budget, a timeline, and a lead.",
+      "The team needs: three things, a budget, a timeline, and a lead."
+    ],
+    "correctIndex": 1,
+    "explanation": "A colon introduces a list after a complete clause. Commas alone cannot introduce the list, and a semicolon would normally separate independent clauses or complex list items.",
+    "hint": "A complete clause comes before the list.",
+    "tags": [
+      "punctuation",
+      "colon",
+      "lists"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-060",
+    "category": "Language & Verbal Ability",
+    "topic": "Punctuation",
+    "difficulty": "Medium",
+    "question": "Which sentence sets off the nonessential clause correctly?",
+    "options": [
+      "Our CFO who joined last year, will lead the review.",
+      "Our CFO, who joined last year will lead the review.",
+      "Our CFO, that joined last year, will lead the review.",
+      "Our CFO, who joined last year, will lead the review."
+    ],
+    "correctIndex": 3,
+    "explanation": "A nonessential clause is set off by commas on both sides. 'That' cannot introduce a nonessential clause about a person, and omitting either comma leaves the clause unclosed.",
+    "hint": "The clause 'who joined last year' can be removed without changing who the CFO is.",
+    "tags": [
+      "punctuation",
+      "comma",
+      "relative-clause"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-061",
+    "category": "Language & Verbal Ability",
+    "topic": "Punctuation",
+    "difficulty": "Medium",
+    "question": "Which sentence punctuates the conjunctive adverb correctly?",
+    "options": [
+      "The proposal was strong; however, the budget was unclear.",
+      "The proposal was strong, however, the budget was unclear.",
+      "The proposal was strong however the budget was unclear.",
+      "The proposal was strong; however the budget, was unclear."
+    ],
+    "correctIndex": 0,
+    "explanation": "A conjunctive adverb such as 'however' joining two independent clauses needs a semicolon before it and a comma after it. A comma before 'however' creates a comma splice.",
+    "hint": "Use a semicolon before the transition and a comma after it.",
+    "tags": [
+      "punctuation",
+      "semicolon",
+      "conjunctive-adverb"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-062",
+    "category": "Language & Verbal Ability",
+    "topic": "Punctuation",
+    "difficulty": "Hard",
+    "question": "Which sentence uses paired dashes correctly?",
+    "options": [
+      "The new hires—three analysts and two associates, will start on Monday.",
+      "The new hires, three analysts and two associates—will start on Monday.",
+      "The new hires—three analysts and two associates—will start on Monday.",
+      "The new hires—three analysts and two associates will start on Monday."
+    ],
+    "correctIndex": 2,
+    "explanation": "Paired dashes enclose a parenthetical element and must be balanced. Mixing a dash with a comma, or leaving the second dash out, breaks the pair.",
+    "hint": "Parenthetical dashes come in pairs.",
+    "tags": [
+      "punctuation",
+      "dashes",
+      "parenthetical"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-063",
+    "category": "Language & Verbal Ability",
+    "topic": "Sentence Completion (Single Blank)",
+    "difficulty": "Easy",
+    "question": "The manager's ______ approach left no room for error; every figure was checked twice.",
+    "options": [
+      "casual",
+      "meticulous",
+      "hasty",
+      "lenient"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Meticulous' means extremely careful about detail, which fits checking every figure twice. 'Casual,' 'hasty,' and 'lenient' all suggest the opposite of strict attention.",
+    "hint": "The second clause describes extreme care.",
+    "tags": [
+      "vocabulary",
+      "sentence-completion",
+      "context"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-064",
+    "category": "Language & Verbal Ability",
+    "topic": "Sentence Completion (Single Blank)",
+    "difficulty": "Easy",
+    "question": "Because the supplier failed to deliver on time, the project was ______ by two weeks.",
+    "options": [
+      "accelerated",
+      "completed",
+      "approved",
+      "delayed"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Delayed' means made later, matching the missed delivery. The other words describe faster or successful completion, which contradicts the stated cause.",
+    "hint": "A late delivery pushes the schedule back.",
+    "tags": [
+      "vocabulary",
+      "sentence-completion",
+      "cause-effect"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-065",
+    "category": "Language & Verbal Ability",
+    "topic": "Sentence Completion (Single Blank)",
+    "difficulty": "Easy",
+    "question": "The new software is remarkably ______; even staff with no technical background learned it in a day.",
+    "options": [
+      "intuitive",
+      "complicated",
+      "expensive",
+      "obsolete"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Intuitive' means easy to understand without instruction, matching how quickly non-technical staff learned it. 'Complicated' and 'obsolete' would make quick learning unlikely, and expense is irrelevant to ease of use.",
+    "hint": "The software was easy for beginners to pick up.",
+    "tags": [
+      "vocabulary",
+      "sentence-completion",
+      "context"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-066",
+    "category": "Language & Verbal Ability",
+    "topic": "Sentence Completion (Single Blank)",
+    "difficulty": "Medium",
+    "question": "The consultant's report was so ______ that the board requested a one-page summary.",
+    "options": [
+      "concise",
+      "vague",
+      "verbose",
+      "brief"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Verbose' means using more words than necessary, which explains the request for a one-page summary. 'Concise' and 'brief' would not need shortening, and 'vague' concerns clarity rather than length.",
+    "hint": "The report was too long, not too short.",
+    "tags": [
+      "vocabulary",
+      "sentence-completion",
+      "context"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-067",
+    "category": "Language & Verbal Ability",
+    "topic": "Sentence Completion (Single Blank)",
+    "difficulty": "Medium",
+    "question": "The two departments had ______ goals, so their joint campaign often sent conflicting messages.",
+    "options": [
+      "identical",
+      "divergent",
+      "complementary",
+      "aligned"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Divergent' means differing or conflicting, which explains the conflicting messages. 'Identical,' 'complementary,' and 'aligned' would produce consistent messages instead.",
+    "hint": "Conflicting messages come from goals that do not match.",
+    "tags": [
+      "vocabulary",
+      "sentence-completion",
+      "cause-effect"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-068",
+    "category": "Language & Verbal Ability",
+    "topic": "Sentence Completion (Single Blank)",
+    "difficulty": "Medium",
+    "question": "Her presentation was ______, covering only the key figures and skipping the background details.",
+    "options": [
+      "rambling",
+      "exhaustive",
+      "opaque",
+      "succinct"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Succinct' means expressed briefly and clearly, matching the focus on key figures. 'Rambling' and 'exhaustive' are the opposite, and 'opaque' means hard to understand.",
+    "hint": "She kept it short and to the point.",
+    "tags": [
+      "vocabulary",
+      "sentence-completion",
+      "context"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-069",
+    "category": "Language & Verbal Ability",
+    "topic": "Sentence Completion (Single Blank)",
+    "difficulty": "Hard",
+    "question": "His ______ wit made him admired at meetings but feared by junior staff.",
+    "options": [
+      "acerbic",
+      "banal",
+      "placid",
+      "genial"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Acerbic' means sharp or biting in tone, which fits wit that is admired but feared. 'Banal' means dull, 'placid' means calm, and 'genial' means friendly.",
+    "hint": "The wit is sharp enough to be feared.",
+    "tags": [
+      "vocabulary",
+      "sentence-completion",
+      "context"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-070",
+    "category": "Language & Verbal Ability",
+    "topic": "Sentence Completion (Single Blank)",
+    "difficulty": "Hard",
+    "question": "The committee's findings were ______: they neither confirmed nor ruled out a link between the two events.",
+    "options": [
+      "definitive",
+      "unanimous",
+      "inconclusive",
+      "irrelevant"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Inconclusive' means not settling the question, matching 'neither confirmed nor ruled out.' 'Definitive' and 'unanimous' suggest a clear or agreed result, and 'irrelevant' concerns importance rather than certainty.",
+    "hint": "The findings settled nothing either way.",
+    "tags": [
+      "vocabulary",
+      "sentence-completion",
+      "context"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-071",
+    "category": "Language & Verbal Ability",
+    "topic": "Sentence Completion (Double Blank)",
+    "difficulty": "Easy",
+    "question": "The intern was ______ to learn but ______ in experience, so she was paired with a senior mentor.",
+    "options": [
+      "reluctant ... rich",
+      "eager ... lacking",
+      "eager ... abundant",
+      "unwilling ... short"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Eager ... lacking' creates the contrast that explains mentoring: willingness plus inexperience. 'Reluctant ... rich' and 'eager ... abundant' contradict the need for a mentor, and 'unwilling ... short' does not explain why she was paired with one.",
+    "hint": "She wanted to learn, but she had little experience.",
+    "tags": [
+      "vocabulary",
+      "sentence-completion",
+      "contrast"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-072",
+    "category": "Language & Verbal Ability",
+    "topic": "Sentence Completion (Double Blank)",
+    "difficulty": "Easy",
+    "question": "The supplier's prices were ______, so the company switched to a cheaper vendor to reduce ______.",
+    "options": [
+      "reasonable ... spending",
+      "modest ... losses",
+      "competitive ... revenue",
+      "exorbitant ... expenses"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Exorbitant ... expenses' fits the decision to switch to a cheaper vendor in order to cut costs. Reasonable or competitive prices would not prompt the switch, and reducing revenue is not the stated goal.",
+    "hint": "The prices were too high.",
+    "tags": [
+      "vocabulary",
+      "sentence-completion",
+      "cause-effect"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-073",
+    "category": "Language & Verbal Ability",
+    "topic": "Sentence Completion (Double Blank)",
+    "difficulty": "Easy",
+    "question": "The instructions were so ______ that even the newest employee could follow them without ______.",
+    "options": [
+      "clear ... help",
+      "vague ... guidance",
+      "complex ... training",
+      "confusing ... assistance"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Clear ... help' means the instructions were easy enough to follow unaided. 'Vague,' 'complex,' or confusing instructions would require assistance, not remove the need for it.",
+    "hint": "Good instructions can be followed independently.",
+    "tags": [
+      "vocabulary",
+      "sentence-completion",
+      "result"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-074",
+    "category": "Language & Verbal Ability",
+    "topic": "Sentence Completion (Double Blank)",
+    "difficulty": "Medium",
+    "question": "Although the report was ______, its recommendations were too ______ to implement within the current budget.",
+    "options": [
+      "superficial ... affordable",
+      "brief ... cheap",
+      "thorough ... costly",
+      "detailed ... modest"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Thorough ... costly' supplies the contrast signaled by 'although': the report was good, but its recommendations were expensive. The other pairs either remove the contrast or contradict the budget problem.",
+    "hint": "'Although' signals a positive quality followed by a drawback.",
+    "tags": [
+      "vocabulary",
+      "sentence-completion",
+      "contrast"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-075",
+    "category": "Language & Verbal Ability",
+    "topic": "Sentence Completion (Double Blank)",
+    "difficulty": "Medium",
+    "question": "The manager's tone was ______ rather than ______, so employees felt encouraged to raise concerns.",
+    "options": [
+      "harsh ... constructive",
+      "supportive ... critical",
+      "indifferent ... sympathetic",
+      "authoritative ... approachable"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Supportive ... critical' explains why employees felt encouraged to speak up. A harsh, indifferent, or overly authoritative tone would discourage them.",
+    "hint": "The tone made people feel safe to speak.",
+    "tags": [
+      "vocabulary",
+      "sentence-completion",
+      "contrast"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-076",
+    "category": "Language & Verbal Ability",
+    "topic": "Sentence Completion (Double Blank)",
+    "difficulty": "Medium",
+    "question": "The proposal was ______ in theory but ______ in practice, requiring more staff than the department could spare.",
+    "options": [
+      "flawed ... workable",
+      "vague ... feasible",
+      "promising ... realistic",
+      "sound ... impractical"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Sound ... impractical' fits the contrast between a good idea and its staffing problem. 'Flawed' or 'vague' would not be 'sound in theory,' and 'realistic' contradicts the shortage of staff.",
+    "hint": "The idea looked good on paper but could not be done.",
+    "tags": [
+      "vocabulary",
+      "sentence-completion",
+      "contrast"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-077",
+    "category": "Language & Verbal Ability",
+    "topic": "Sentence Completion (Double Blank)",
+    "difficulty": "Hard",
+    "question": "Far from being ______, her feedback was ______, pointing to precise errors and practical fixes.",
+    "options": [
+      "vague ... constructive",
+      "harsh ... destructive",
+      "detailed ... unhelpful",
+      "mild ... destructive"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Vague ... constructive' fits the 'far from X, it was Y' contrast: the feedback was specific and useful. The other pairs either contradict the description or fail to create the intended contrast.",
+    "hint": "The feedback was specific and useful, not vague.",
+    "tags": [
+      "vocabulary",
+      "sentence-completion",
+      "contrast"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-078",
+    "category": "Language & Verbal Ability",
+    "topic": "Sentence Completion (Double Blank)",
+    "difficulty": "Hard",
+    "question": "The negotiations remained ______ for weeks because neither side would make the ______ required to break the deadlock.",
+    "options": [
+      "productive ... demands",
+      "cordial ... apologies",
+      "deadlocked ... concessions",
+      "volatile ... profits"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Deadlocked ... concessions' explains why the deadlock persisted: neither side would give ground. Productive or cordial talks would not be deadlocked, and profits are not what breaks a negotiation deadlock.",
+    "hint": "Each side refused to give something up.",
+    "tags": [
+      "vocabulary",
+      "sentence-completion",
+      "cause-effect"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-079",
+    "category": "Language & Verbal Ability",
+    "topic": "Synonyms",
+    "difficulty": "Easy",
+    "question": "Choose the word closest in meaning to 'astute.'",
+    "options": [
+      "shrewd",
+      "reckless",
+      "wealthy",
+      "hesitant"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Astute' means perceptive and quick to understand, so 'shrewd' is the closest synonym. 'Reckless' suggests poor judgement, while 'wealthy' and 'hesitant' name unrelated qualities.",
+    "hint": "Think of someone who quickly spots what matters.",
+    "tags": [
+      "vocabulary",
+      "synonyms"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-080",
+    "category": "Language & Verbal Ability",
+    "topic": "Synonyms",
+    "difficulty": "Easy",
+    "question": "Choose the word closest in meaning to 'lucrative.'",
+    "options": [
+      "risky",
+      "tedious",
+      "illegal",
+      "profitable"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Lucrative' means producing profit, so 'profitable' is the synonym. 'Risky,' 'tedious,' and 'illegal' are unrelated qualities that a profitable venture may or may not have.",
+    "hint": "Think of a business deal that makes money.",
+    "tags": [
+      "vocabulary",
+      "synonyms"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-081",
+    "category": "Language & Verbal Ability",
+    "topic": "Synonyms",
+    "difficulty": "Easy",
+    "question": "Choose the word closest in meaning to 'candid.'",
+    "options": [
+      "frank",
+      "shy",
+      "rude",
+      "vague"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Candid' means honest and direct, so 'frank' fits. 'Shy' and 'vague' are nearly opposite; 'rude' is not implied by honesty.",
+    "hint": "A candid person says what they honestly think.",
+    "tags": [
+      "vocabulary",
+      "synonyms"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-082",
+    "category": "Language & Verbal Ability",
+    "topic": "Synonyms",
+    "difficulty": "Medium",
+    "question": "Choose the word closest in meaning to 'mitigate.'",
+    "options": [
+      "increase",
+      "ignore",
+      "lessen",
+      "repeat"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Mitigate' means to make less severe, so 'lessen' is correct. 'Increase' is the opposite; 'ignore' and 'repeat' do not capture reduction.",
+    "hint": "Mitigate a risk means to reduce it.",
+    "tags": [
+      "vocabulary",
+      "synonyms"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-083",
+    "category": "Language & Verbal Ability",
+    "topic": "Synonyms",
+    "difficulty": "Medium",
+    "question": "Choose the word closest in meaning to 'pragmatic.'",
+    "options": [
+      "idealistic",
+      "practical",
+      "emotional",
+      "theoretical"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Pragmatic' means practical and concerned with results, so 'practical' fits. 'Idealistic' and 'theoretical' are opposites; 'emotional' concerns feelings rather than practicality.",
+    "hint": "A pragmatic decision focuses on what works.",
+    "tags": [
+      "vocabulary",
+      "synonyms"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-084",
+    "category": "Language & Verbal Ability",
+    "topic": "Synonyms",
+    "difficulty": "Medium",
+    "question": "Choose the word closest in meaning to 'tenacious.'",
+    "options": [
+      "flexible",
+      "timid",
+      "generous",
+      "persistent"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Tenacious' means holding on persistently, so 'persistent' is closest. 'Flexible' is nearly opposite in this sense; 'timid' and 'generous' are unrelated.",
+    "hint": "A tenacious negotiator does not give up easily.",
+    "tags": [
+      "vocabulary",
+      "synonyms"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-085",
+    "category": "Language & Verbal Ability",
+    "topic": "Synonyms",
+    "difficulty": "Hard",
+    "question": "Choose the word closest in meaning to 'perfunctory.'",
+    "options": [
+      "cursory",
+      "thorough",
+      "cautious",
+      "spontaneous"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Perfunctory' means done quickly and without much care, so 'cursory' is the synonym. 'Thorough' is the opposite; 'cautious' and 'spontaneous' describe manner rather than lack of care.",
+    "hint": "A perfunctory inspection is a quick, box-ticking one.",
+    "tags": [
+      "vocabulary",
+      "synonyms"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-086",
+    "category": "Language & Verbal Ability",
+    "topic": "Synonyms",
+    "difficulty": "Hard",
+    "question": "Choose the word closest in meaning to 'obfuscate.'",
+    "options": [
+      "clarify",
+      "reveal",
+      "confuse",
+      "simplify"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Obfuscate' means to make unclear or confusing, so 'confuse' fits. 'Clarify' and 'simplify' are opposites; 'reveal' is not implied.",
+    "hint": "Obfuscating a report makes it harder to understand.",
+    "tags": [
+      "vocabulary",
+      "synonyms"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-087",
+    "category": "Language & Verbal Ability",
+    "topic": "Antonyms",
+    "difficulty": "Easy",
+    "question": "Choose the word most nearly opposite in meaning to 'expand.'",
+    "options": [
+      "broaden",
+      "contract",
+      "extend",
+      "enlarge"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Expand' means to grow larger; 'contract' means to shrink. 'Extend,' 'broaden,' and 'enlarge' are synonyms of expand.",
+    "hint": "Think of what happens to a balloon when air leaves it.",
+    "tags": [
+      "vocabulary",
+      "antonyms"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-088",
+    "category": "Language & Verbal Ability",
+    "topic": "Antonyms",
+    "difficulty": "Easy",
+    "question": "Choose the word most nearly opposite in meaning to 'scarce.'",
+    "options": [
+      "rare",
+      "limited",
+      "meagre",
+      "abundant"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Scarce' means in short supply; 'abundant' means plentiful. 'Rare' and 'limited' are synonyms, and 'meagre' suggests insufficiency.",
+    "hint": "Scarce means not enough; its opposite means more than enough.",
+    "tags": [
+      "vocabulary",
+      "antonyms"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-089",
+    "category": "Language & Verbal Ability",
+    "topic": "Antonyms",
+    "difficulty": "Easy",
+    "question": "Choose the word most nearly opposite in meaning to 'reluctant.'",
+    "options": [
+      "willing",
+      "hesitant",
+      "unwilling",
+      "doubtful"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Reluctant' means unwilling; 'willing' is its opposite. 'Hesitant' is close in meaning, 'unwilling' is a synonym, and 'doubtful' concerns uncertainty.",
+    "hint": "A reluctant volunteer holds back; the opposite volunteers gladly.",
+    "tags": [
+      "vocabulary",
+      "antonyms"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-090",
+    "category": "Language & Verbal Ability",
+    "topic": "Antonyms",
+    "difficulty": "Medium",
+    "question": "Choose the word most nearly opposite in meaning to 'transparent' as used in 'a transparent process.'",
+    "options": [
+      "clear",
+      "visible",
+      "opaque",
+      "honest"
+    ],
+    "correctIndex": 2,
+    "explanation": "In this context 'transparent' means open and easy to understand; 'opaque' means not transparent or hard to see into. 'Clear' and 'honest' are synonyms, and 'visible' concerns sight rather than openness.",
+    "hint": "An opaque process is hard to see into.",
+    "tags": [
+      "vocabulary",
+      "antonyms",
+      "context"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-091",
+    "category": "Language & Verbal Ability",
+    "topic": "Antonyms",
+    "difficulty": "Medium",
+    "question": "Choose the word most nearly opposite in meaning to 'frugal.'",
+    "options": [
+      "thrifty",
+      "extravagant",
+      "cautious",
+      "modest"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Frugal' means economical or sparing; 'extravagant' means spending excessively. 'Thrifty' is a synonym, while 'cautious' and 'modest' are not opposites.",
+    "hint": "A frugal person spends little; the opposite spends too much.",
+    "tags": [
+      "vocabulary",
+      "antonyms"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-092",
+    "category": "Language & Verbal Ability",
+    "topic": "Antonyms",
+    "difficulty": "Medium",
+    "question": "Choose the word most nearly opposite in meaning to 'coherent.'",
+    "options": [
+      "logical",
+      "audible",
+      "concise",
+      "disjointed"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Coherent' means logically connected; 'disjointed' means lacking connection. 'Logical' is a synonym, while 'audible' and 'concise' concern sound and length.",
+    "hint": "A coherent argument holds together; the opposite falls apart.",
+    "tags": [
+      "vocabulary",
+      "antonyms"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-093",
+    "category": "Language & Verbal Ability",
+    "topic": "Antonyms",
+    "difficulty": "Medium",
+    "question": "Choose the word most nearly opposite in meaning to 'cordial.'",
+    "options": [
+      "hostile",
+      "friendly",
+      "polite",
+      "calm"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Cordial' means warm and friendly; 'hostile' is the opposite. 'Friendly' and 'polite' are synonyms or near-synonyms, and 'calm' is unrelated.",
+    "hint": "A cordial welcome is warm; its opposite is unfriendly.",
+    "tags": [
+      "vocabulary",
+      "antonyms"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-094",
+    "category": "Language & Verbal Ability",
+    "topic": "Antonyms",
+    "difficulty": "Hard",
+    "question": "Choose the word most nearly opposite in meaning to 'ephemeral.'",
+    "options": [
+      "fleeting",
+      "fragile",
+      "permanent",
+      "elusive"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Ephemeral' means lasting a very short time; 'permanent' is the opposite. 'Fleeting' is a synonym; 'fragile' and 'elusive' describe different qualities.",
+    "hint": "Ephemeral fame fades quickly; the opposite lasts.",
+    "tags": [
+      "vocabulary",
+      "antonyms"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-095",
+    "category": "Language & Verbal Ability",
+    "topic": "Contextual Vocabulary",
+    "difficulty": "Easy",
+    "question": "In the sentence 'The team's progress was sluggish after the holiday,' what does 'sluggish' most nearly mean?",
+    "options": [
+      "rapid",
+      "slow",
+      "steady",
+      "uncertain"
+    ],
+    "correctIndex": 1,
+    "explanation": "In this context 'sluggish' means slow-moving or lacking energy, which fits progress after a holiday. 'Rapid' is the opposite; 'steady' and 'uncertain' do not capture the lack of speed.",
+    "hint": "Sluggish progress moves like a tired animal.",
+    "tags": [
+      "vocabulary",
+      "context",
+      "word-meaning"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-096",
+    "category": "Language & Verbal Ability",
+    "topic": "Contextual Vocabulary",
+    "difficulty": "Easy",
+    "question": "In the sentence 'The company decided to outsource its payroll function,' what does 'outsource' most nearly mean?",
+    "options": [
+      "hire more permanent staff",
+      "move the function to another office",
+      "reduce the function's budget",
+      "contract the work to an outside provider"
+    ],
+    "correctIndex": 3,
+    "explanation": "To outsource is to hire an outside provider to perform work previously done internally, which fits moving payroll to a vendor. The other options describe internal changes, not contracting out.",
+    "hint": "The prefix 'out-' points to an external provider.",
+    "tags": [
+      "vocabulary",
+      "context",
+      "business"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-097",
+    "category": "Language & Verbal Ability",
+    "topic": "Contextual Vocabulary",
+    "difficulty": "Easy",
+    "question": "In the sentence 'The supervisor flagged the discrepancy for review,' what does 'flagged' most nearly mean?",
+    "options": [
+      "called attention to",
+      "deleted",
+      "ignored",
+      "approved"
+    ],
+    "correctIndex": 0,
+    "explanation": "To flag something is to call attention to it for action, matching the discrepancy being sent for review. Deleting, ignoring, or approving would not prompt a review.",
+    "hint": "A flagged item is marked so someone will look at it.",
+    "tags": [
+      "vocabulary",
+      "context",
+      "workplace"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-098",
+    "category": "Language & Verbal Ability",
+    "topic": "Contextual Vocabulary",
+    "difficulty": "Medium",
+    "question": "In the sentence 'Her measured response to the complaint calmed the customer,' what does 'measured' most nearly mean?",
+    "options": [
+      "angry",
+      "lengthy",
+      "careful and restrained",
+      "confused"
+    ],
+    "correctIndex": 2,
+    "explanation": "A measured response is deliberate and restrained, which explains why it calmed the customer. Angry or confused responses would not calm; 'lengthy' concerns length, not tone.",
+    "hint": "The response was controlled rather than emotional.",
+    "tags": [
+      "vocabulary",
+      "context",
+      "word-meaning"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-099",
+    "category": "Language & Verbal Ability",
+    "topic": "Contextual Vocabulary",
+    "difficulty": "Medium",
+    "question": "In the sentence 'The report's nuanced analysis considered several competing explanations,' what does 'nuanced' most nearly mean?",
+    "options": [
+      "simple",
+      "subtle and detailed",
+      "biased",
+      "humorous"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Nuanced' means showing subtle distinctions, matching an analysis that weighs competing explanations. 'Simple' is the opposite; 'biased' and 'humorous' are not supported by the context.",
+    "hint": "A nuanced view notices fine differences.",
+    "tags": [
+      "vocabulary",
+      "context",
+      "word-meaning"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-100",
+    "category": "Language & Verbal Ability",
+    "topic": "Contextual Vocabulary",
+    "difficulty": "Medium",
+    "question": "In the sentence 'The supply of replacement parts was sporadic, arriving in unpredictable batches,' what does 'sporadic' most nearly mean?",
+    "options": [
+      "constant",
+      "intermittent",
+      "expensive",
+      "abundant"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Sporadic' means occurring at irregular intervals, so 'intermittent' fits the unpredictable batches. 'Constant' and 'abundant' suggest the opposite or a different idea, and 'expensive' concerns cost rather than timing.",
+    "hint": "The phrase after the comma describes the timing.",
+    "tags": [
+      "vocabulary",
+      "context",
+      "business"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-101",
+    "category": "Language & Verbal Ability",
+    "topic": "Contextual Vocabulary",
+    "difficulty": "Medium",
+    "question": "In the sentence 'The new policy was contentious among staff,' what does 'contentious' most nearly mean?",
+    "options": [
+      "causing disagreement",
+      "widely praised",
+      "easily understood",
+      "legally binding"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Contentious' means causing disagreement, which explains why staff debated the policy. 'Widely praised' is the opposite; 'easily understood' and 'legally binding' concern clarity and law.",
+    "hint": "A contentious issue sparks arguments.",
+    "tags": [
+      "vocabulary",
+      "context",
+      "word-meaning"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-102",
+    "category": "Language & Verbal Ability",
+    "topic": "Contextual Vocabulary",
+    "difficulty": "Hard",
+    "question": "In the sentence 'The report highlighted the salient risks facing the project,' what does 'salient' most nearly mean?",
+    "options": [
+      "easily overlooked",
+      "poorly organized",
+      "most significant",
+      "open to dispute"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Salient' means most noticeable or important, so 'most significant' fits the risks that were highlighted. 'Easily overlooked' is the opposite; the other options concern organization or dispute.",
+    "hint": "Salient points stand out as the important ones.",
+    "tags": [
+      "vocabulary",
+      "context",
+      "word-meaning"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-103",
+    "category": "Language & Verbal Ability",
+    "topic": "Idioms",
+    "difficulty": "Easy",
+    "question": "In the sentence 'The project is on track,' what does 'on track' mean?",
+    "options": [
+      "behind schedule",
+      "over budget",
+      "proceeding as planned",
+      "cancelled"
+    ],
+    "correctIndex": 2,
+    "explanation": "'On track' means proceeding as planned or expected. It does not mean behind schedule, over budget, or cancelled.",
+    "hint": "A train on its track is heading where it should.",
+    "tags": [
+      "idioms",
+      "business-english"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-104",
+    "category": "Language & Verbal Ability",
+    "topic": "Idioms",
+    "difficulty": "Easy",
+    "question": "In the sentence 'I will touch base with the client tomorrow,' what does 'touch base' mean?",
+    "options": [
+      "make brief contact",
+      "end the contract",
+      "negotiate a price",
+      "file a complaint"
+    ],
+    "correctIndex": 0,
+    "explanation": "'To touch base' is to make brief contact to share or check information. It does not mean ending a contract, negotiating a price, or filing a complaint.",
+    "hint": "Think of a quick check-in.",
+    "tags": [
+      "idioms",
+      "business-english"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-105",
+    "category": "Language & Verbal Ability",
+    "topic": "Idioms",
+    "difficulty": "Medium",
+    "question": "In the sentence 'The team decided to bite the bullet and accept the higher fee,' what does 'bite the bullet' mean?",
+    "options": [
+      "avoid a difficult task",
+      "speak rudely",
+      "celebrate a success",
+      "accept something unpleasant"
+    ],
+    "correctIndex": 3,
+    "explanation": "'To bite the bullet' means to accept something difficult or unpleasant that cannot be avoided, which fits accepting the higher fee.",
+    "hint": "It describes enduring a painful but necessary choice.",
+    "tags": [
+      "idioms",
+      "business-english"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-106",
+    "category": "Language & Verbal Ability",
+    "topic": "Idioms",
+    "difficulty": "Medium",
+    "question": "In the sentence 'The contractor cut corners to finish early,' what does 'cut corners' mean?",
+    "options": [
+      "work extra hours",
+      "do something cheaply or quickly at the cost of quality",
+      "delay a decision",
+      "ask for help"
+    ],
+    "correctIndex": 1,
+    "explanation": "'To cut corners' means to do something in the cheapest or quickest way, usually sacrificing quality, which fits finishing early.",
+    "hint": "The shortcut comes at the expense of standards.",
+    "tags": [
+      "idioms",
+      "business-english"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-107",
+    "category": "Language & Verbal Ability",
+    "topic": "Idioms",
+    "difficulty": "Medium",
+    "question": "In the sentence 'Let's get the ball rolling on the new campaign,' what does 'get the ball rolling' mean?",
+    "options": [
+      "stop working",
+      "take a break",
+      "start an activity",
+      "reach an agreement"
+    ],
+    "correctIndex": 2,
+    "explanation": "'To get the ball rolling' means to begin an activity or process. It does not mean stopping, resting, or concluding an agreement.",
+    "hint": "A ball starts moving when it is pushed.",
+    "tags": [
+      "idioms",
+      "business-english"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-108",
+    "category": "Language & Verbal Ability",
+    "topic": "Idioms",
+    "difficulty": "Hard",
+    "question": "In the sentence 'The manager let the cat out of the bag about the merger,' what does 'let the cat out of the bag' mean?",
+    "options": [
+      "reveal a secret prematurely",
+      "arrive late",
+      "take the blame",
+      "exaggerate a claim"
+    ],
+    "correctIndex": 0,
+    "explanation": "'To let the cat out of the bag' means to reveal a secret, often prematurely, which fits disclosing the merger before the announcement.",
+    "hint": "A secret escapes like an animal from a bag.",
+    "tags": [
+      "idioms",
+      "business-english"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-109",
+    "category": "Language & Verbal Ability",
+    "topic": "Prepositions",
+    "difficulty": "Easy",
+    "question": "The report must be submitted ______ 5 p.m. on Friday.",
+    "options": [
+      "until",
+      "on",
+      "by",
+      "since"
+    ],
+    "correctIndex": 2,
+    "explanation": "'By 5 p.m.' marks a deadline, meaning no later than that time. 'Until' would mean continuously up to that time, 'on 5 p.m.' is not grammatical, and 'since' marks a starting point.",
+    "hint": "A deadline uses 'by,' not 'until.'",
+    "tags": [
+      "grammar",
+      "prepositions",
+      "usage"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-110",
+    "category": "Language & Verbal Ability",
+    "topic": "Prepositions",
+    "difficulty": "Easy",
+    "question": "She is responsible ______ the northern region.",
+    "options": [
+      "for",
+      "to",
+      "with",
+      "at"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Responsible for' is the fixed collocation meaning having a duty for something. 'Responsible to' would mean accountable to a person, which is not the meaning here.",
+    "hint": "One is responsible 'for' a task or area.",
+    "tags": [
+      "grammar",
+      "prepositions",
+      "collocation"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-111",
+    "category": "Language & Verbal Ability",
+    "topic": "Prepositions",
+    "difficulty": "Medium",
+    "question": "The team has been working ______ the proposal since Monday.",
+    "options": [
+      "at",
+      "in",
+      "with",
+      "on"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Work on' is the standard collocation for developing or improving something. 'Work at' would suggest a place, 'work in' a field or location, and 'work with' a person or tool.",
+    "hint": "You work 'on' a project.",
+    "tags": [
+      "grammar",
+      "prepositions",
+      "collocation"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-112",
+    "category": "Language & Verbal Ability",
+    "topic": "Prepositions",
+    "difficulty": "Medium",
+    "question": "The new policy applies ______ all permanent employees.",
+    "options": [
+      "for",
+      "to",
+      "with",
+      "on"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Apply to' is used for people or things affected by a rule. 'Apply for' is used for a job, grant, or permission, which is not the meaning here.",
+    "hint": "A rule applies 'to' the people it covers.",
+    "tags": [
+      "grammar",
+      "prepositions",
+      "collocation"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-113",
+    "category": "Language & Verbal Ability",
+    "topic": "Prepositions",
+    "difficulty": "Medium",
+    "question": "All suppliers must comply ______ the safety regulations.",
+    "options": [
+      "to",
+      "for",
+      "with",
+      "at"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Comply with' is the fixed preposition for following rules or regulations. 'Comply to' is not standard English.",
+    "hint": "The verb 'comply' takes 'with.'",
+    "tags": [
+      "grammar",
+      "prepositions",
+      "collocation"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-114",
+    "category": "Language & Verbal Ability",
+    "topic": "Prepositions",
+    "difficulty": "Hard",
+    "question": "The board approved the merger ______ the condition that no jobs would be cut.",
+    "options": [
+      "on",
+      "in",
+      "at",
+      "for"
+    ],
+    "correctIndex": 0,
+    "explanation": "'On the condition that' is the fixed phrase introducing a stipulation. 'In,' 'at,' and 'for' do not form this expression.",
+    "hint": "The phrase is '___ the condition that.'",
+    "tags": [
+      "grammar",
+      "prepositions",
+      "idiomatic-expression"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-115",
+    "category": "Language & Verbal Ability",
+    "topic": "Proportional Analogies",
+    "difficulty": "Easy",
+    "question": "Author : Book :: Composer : ?",
+    "options": [
+      "Painting",
+      "Symphony",
+      "Orchestra",
+      "Piano"
+    ],
+    "correctIndex": 1,
+    "explanation": "A composer creates a symphony, just as an author creates a book. The bridge is creator to created work; a painting is made by a painter, an orchestra performs, and a piano is an instrument.",
+    "hint": "What does a composer create?",
+    "tags": [
+      "analogies",
+      "relationships",
+      "creator-creation"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-116",
+    "category": "Language & Verbal Ability",
+    "topic": "Proportional Analogies",
+    "difficulty": "Easy",
+    "question": "Hammer : Carpenter :: Scalpel : ?",
+    "options": [
+      "Wound",
+      "Hospital",
+      "Patient",
+      "Surgeon"
+    ],
+    "correctIndex": 3,
+    "explanation": "A scalpel is the tool of a surgeon, just as a hammer is the tool of a carpenter. The bridge is tool to its user; a wound is what a scalpel may treat, and a hospital is a workplace.",
+    "hint": "Who uses a scalpel?",
+    "tags": [
+      "analogies",
+      "relationships",
+      "tool-user"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-117",
+    "category": "Language & Verbal Ability",
+    "topic": "Proportional Analogies",
+    "difficulty": "Easy",
+    "question": "Seed : Tree :: Egg : ?",
+    "options": [
+      "Bird",
+      "Nest",
+      "Feather",
+      "Shell"
+    ],
+    "correctIndex": 0,
+    "explanation": "A seed develops into a tree; an egg develops into a bird. The bridge is origin to mature form. A nest is a location, a feather is a part, and a shell is a covering.",
+    "hint": "What hatches from an egg?",
+    "tags": [
+      "analogies",
+      "relationships",
+      "origin-product"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-118",
+    "category": "Language & Verbal Ability",
+    "topic": "Proportional Analogies",
+    "difficulty": "Medium",
+    "question": "Thermometer : Temperature :: Barometer : ?",
+    "options": [
+      "Humidity",
+      "Wind speed",
+      "Atmospheric pressure",
+      "Rainfall"
+    ],
+    "correctIndex": 2,
+    "explanation": "A barometer measures atmospheric pressure, just as a thermometer measures temperature. The bridge is instrument to the quantity it measures; humidity and rainfall have other instruments.",
+    "hint": "What does a barometer measure?",
+    "tags": [
+      "analogies",
+      "relationships",
+      "instrument-measurement"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-119",
+    "category": "Language & Verbal Ability",
+    "topic": "Proportional Analogies",
+    "difficulty": "Medium",
+    "question": "Drought : Famine :: Flood : ?",
+    "options": [
+      "Rain",
+      "Destruction",
+      "River",
+      "Evacuation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Drought causes famine; a flood causes destruction. The bridge is cause to effect. Rain contributes to a flood rather than resulting from it, and a river is a body of water.",
+    "hint": "What does a flood leave behind?",
+    "tags": [
+      "analogies",
+      "relationships",
+      "cause-effect"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-120",
+    "category": "Language & Verbal Ability",
+    "topic": "Proportional Analogies",
+    "difficulty": "Medium",
+    "question": "Coach : Team :: Conductor : ?",
+    "options": [
+      "Instrument",
+      "Audience",
+      "Stage",
+      "Orchestra"
+    ],
+    "correctIndex": 3,
+    "explanation": "A conductor leads an orchestra, just as a coach leads a team. The bridge is leader to the group led; an audience watches, and an instrument is played.",
+    "hint": "Who does a conductor direct?",
+    "tags": [
+      "analogies",
+      "relationships",
+      "leader-group"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-121",
+    "category": "Language & Verbal Ability",
+    "topic": "Proportional Analogies",
+    "difficulty": "Medium",
+    "question": "Finger : Hand :: Toe : ?",
+    "options": [
+      "Foot",
+      "Leg",
+      "Shoe",
+      "Ankle"
+    ],
+    "correctIndex": 0,
+    "explanation": "A toe is part of a foot, just as a finger is part of a hand. The bridge is part to whole; a shoe is worn on the foot, and the ankle connects the foot to the leg.",
+    "hint": "Where is a toe located?",
+    "tags": [
+      "analogies",
+      "relationships",
+      "part-whole"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-122",
+    "category": "Language & Verbal Ability",
+    "topic": "Proportional Analogies",
+    "difficulty": "Medium",
+    "question": "Frugal : Miserly :: Confident : ?",
+    "options": [
+      "Timid",
+      "Humble",
+      "Arrogant",
+      "Calm"
+    ],
+    "correctIndex": 2,
+    "explanation": "Miserly is an excessive, negative form of frugal; arrogant is an excessive, negative form of confident. The bridge is moderate quality to its excessive, negative extreme.",
+    "hint": "Both second words describe a quality taken too far.",
+    "tags": [
+      "analogies",
+      "relationships",
+      "degree"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-123",
+    "category": "Language & Verbal Ability",
+    "topic": "Proportional Analogies",
+    "difficulty": "Hard",
+    "question": "Prologue : Novel :: Overture : ?",
+    "options": [
+      "Poem",
+      "Opera",
+      "Singer",
+      "Stage"
+    ],
+    "correctIndex": 1,
+    "explanation": "A prologue introduces a novel; an overture introduces an opera. The bridge is introductory part to the whole work it begins.",
+    "hint": "An overture opens what kind of performance?",
+    "tags": [
+      "analogies",
+      "relationships",
+      "part-whole"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-124",
+    "category": "Language & Verbal Ability",
+    "topic": "Proportional Analogies",
+    "difficulty": "Hard",
+    "question": "Cacophony : Harmony :: Chaos : ?",
+    "options": [
+      "Noise",
+      "Confusion",
+      "Crowd",
+      "Order"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cacophony is the opposite of harmony; chaos is the opposite of order. The bridge is antonymy, not cause or example.",
+    "hint": "Both pairs are opposites.",
+    "tags": [
+      "analogies",
+      "relationships",
+      "antonyms"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-125",
+    "category": "Language & Verbal Ability",
+    "topic": "Semantic Relationships",
+    "difficulty": "Easy",
+    "question": "Which word does not belong with the others?",
+    "options": [
+      "rose",
+      "oak",
+      "tulip",
+      "daisy"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rose, tulip, and daisy are flowers, while oak is a tree. The others belong to the same class of flowering plants.",
+    "hint": "Three are flowers; one is much larger.",
+    "tags": [
+      "semantics",
+      "classification",
+      "odd-one-out"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-126",
+    "category": "Language & Verbal Ability",
+    "topic": "Semantic Relationships",
+    "difficulty": "Easy",
+    "question": "Which item is not in the same category as the others?",
+    "options": [
+      "carrot",
+      "potato",
+      "onion",
+      "apple"
+    ],
+    "correctIndex": 3,
+    "explanation": "Carrot, potato, and onion are vegetables, while apple is a fruit. The odd word differs in the category it belongs to.",
+    "hint": "Which one is sweet and grows on a tree?",
+    "tags": [
+      "semantics",
+      "classification",
+      "odd-one-out"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-127",
+    "category": "Language & Verbal Ability",
+    "topic": "Semantic Relationships",
+    "difficulty": "Easy",
+    "question": "Which word is not an occupation?",
+    "options": [
+      "patient",
+      "accountant",
+      "engineer",
+      "lawyer"
+    ],
+    "correctIndex": 0,
+    "explanation": "Accountant, engineer, and lawyer are professions, while a patient is a person receiving medical care. The others describe occupations.",
+    "hint": "Three are jobs; one is a role in a hospital.",
+    "tags": [
+      "semantics",
+      "classification",
+      "odd-one-out"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-128",
+    "category": "Language & Verbal Ability",
+    "topic": "Semantic Relationships",
+    "difficulty": "Medium",
+    "question": "Which material is not a metal?",
+    "options": [
+      "copper",
+      "iron",
+      "plastic",
+      "silver"
+    ],
+    "correctIndex": 2,
+    "explanation": "Copper, iron, and silver are metals, while plastic is a synthetic material. The others share the property of being metallic elements.",
+    "hint": "Three conduct electricity as metals.",
+    "tags": [
+      "semantics",
+      "classification",
+      "odd-one-out"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-129",
+    "category": "Language & Verbal Ability",
+    "topic": "Semantic Relationships",
+    "difficulty": "Medium",
+    "question": "Which pair of words is related as cause and effect?",
+    "options": [
+      "pen : ink",
+      "carelessness : error",
+      "teacher : student",
+      "quick : slow"
+    ],
+    "correctIndex": 1,
+    "explanation": "Carelessness causes errors, a cause-to-effect relationship. Pen and ink are used together, teacher and student are linked roles, and quick and slow are opposites.",
+    "hint": "One word makes the other happen.",
+    "tags": [
+      "semantics",
+      "relationships",
+      "cause-effect"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-130",
+    "category": "Language & Verbal Ability",
+    "topic": "Semantic Relationships",
+    "difficulty": "Medium",
+    "question": "Which pair of words is related as part to whole?",
+    "options": [
+      "author : novel",
+      "hot : cold",
+      "hammer : nail",
+      "petal : flower"
+    ],
+    "correctIndex": 3,
+    "explanation": "A petal is part of a flower, a part-to-whole relationship. Author and novel are creator and creation, hot and cold are opposites, and hammer and nail are tool and object.",
+    "hint": "One item is a component of the other.",
+    "tags": [
+      "semantics",
+      "relationships",
+      "part-whole"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-131",
+    "category": "Language & Verbal Ability",
+    "topic": "Semantic Relationships",
+    "difficulty": "Medium",
+    "question": "Which pair of words are antonyms?",
+    "options": [
+      "abundant : scarce",
+      "begin : start",
+      "rapid : swift",
+      "brief : short"
+    ],
+    "correctIndex": 0,
+    "explanation": "Abundant and scarce are opposites. Begin and start are synonyms, rapid and swift are synonyms, and brief and short are synonyms.",
+    "hint": "Look for the pair with opposite meanings.",
+    "tags": [
+      "semantics",
+      "relationships",
+      "antonyms"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-132",
+    "category": "Language & Verbal Ability",
+    "topic": "Semantic Relationships",
+    "difficulty": "Medium",
+    "question": "Which word is the broad category that includes invoices, receipts, and purchase orders?",
+    "options": [
+      "payment",
+      "customer",
+      "document",
+      "envelope"
+    ],
+    "correctIndex": 2,
+    "explanation": "A document is the broad category that includes invoices, receipts, and purchase orders. Payment, customer, and envelope are related words but not the category itself.",
+    "hint": "All three are pieces of paper or files that record information.",
+    "tags": [
+      "semantics",
+      "classification",
+      "hypernym"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-133",
+    "category": "Language & Verbal Ability",
+    "topic": "Semantic Relationships",
+    "difficulty": "Hard",
+    "question": "Which pair of words is related by degree of intensity?",
+    "options": [
+      "warm : cool",
+      "warm : scorching",
+      "hot : cold",
+      "heat : thermometer"
+    ],
+    "correctIndex": 1,
+    "explanation": "Warm and scorching differ in degree, with scorching much more intense. Warm and cool are opposites, hot and cold are opposites, and heat and thermometer are a measured quantity and its instrument.",
+    "hint": "One word is a stronger version of the other.",
+    "tags": [
+      "semantics",
+      "relationships",
+      "degree"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-134",
+    "category": "Language & Verbal Ability",
+    "topic": "Semantic Relationships",
+    "difficulty": "Hard",
+    "question": "Which pair of words is related by function or purpose?",
+    "options": [
+      "hammer : carpenter",
+      "seed : tree",
+      "book : library",
+      "thermometer : measure temperature"
+    ],
+    "correctIndex": 3,
+    "explanation": "A thermometer is used to measure temperature, a function relationship. Hammer and carpenter are tool and user, seed and tree are origin and product, and book and library are item and location.",
+    "hint": "One item exists to perform the action named by the other.",
+    "tags": [
+      "semantics",
+      "relationships",
+      "function"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-RC-01",
+    "category": "Language & Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Easy",
+    "question": "Which statement best expresses the main idea of the passage?",
+    "options": [
+      "Meridian Logistics abandoned hybrid work after employees complained.",
+      "Junior employees prefer working from home to working in the office.",
+      "Meridian adjusted its hybrid policy to preserve informal on-the-job learning.",
+      "Anchor days reduced the company's office costs."
+    ],
+    "correctIndex": 2,
+    "explanation": "The passage explains that Meridian kept hybrid work but added anchor days after discovering that new hires were missing informal learning. The other options either contradict the passage or mention benefits it never claims.",
+    "hint": "Focus on the problem and the company's response.",
+    "tags": [
+      "reading-comprehension",
+      "main-idea",
+      "workplace"
+    ],
+    "estimatedTimeSeconds": 40,
+    "paperAllowed": true,
+    "calculatorAllowed": false,
+    "passage": "When Meridian Logistics announced in January that its 400 office staff would move to a hybrid schedule, the leadership expected a smooth transition. Instead, the first quarter revealed an unexpected problem: junior employees were learning far less than their managers assumed. In a survey, two-thirds of new hires said they had never observed a senior colleague handle a difficult client call, a task that had once been absorbed simply by sitting nearby. The company responded not by abandoning hybrid work but by scheduling two 'anchor days' each week, when teams must be on site together. Attendance on those days has been strong, and mentoring hours have nearly doubled. Meridian's operations director now describes the policy as 'a compromise that protects both flexibility and the apprenticeship that only proximity provides.'"
+  },
+  {
+    "id": "VER-RC-02",
+    "category": "Language & Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Medium",
+    "question": "It can reasonably be inferred that Meridian's leaders initially assumed that...",
+    "options": [
+      "new hires would learn as much remotely as they had in the office.",
+      "junior staff would refuse to attend anchor days.",
+      "senior colleagues would leave the company.",
+      "clients would object to hybrid scheduling."
+    ],
+    "correctIndex": 0,
+    "explanation": "The passage says leadership expected a smooth transition and that new hires were learning 'far less than their managers assumed.' This implies the leaders underestimated how much informal learning had depended on physical proximity.",
+    "hint": "What did managers assume about learning before the survey?",
+    "tags": [
+      "reading-comprehension",
+      "inference",
+      "workplace"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false,
+    "passage": "When Meridian Logistics announced in January that its 400 office staff would move to a hybrid schedule, the leadership expected a smooth transition. Instead, the first quarter revealed an unexpected problem: junior employees were learning far less than their managers assumed. In a survey, two-thirds of new hires said they had never observed a senior colleague handle a difficult client call, a task that had once been absorbed simply by sitting nearby. The company responded not by abandoning hybrid work but by scheduling two 'anchor days' each week, when teams must be on site together. Attendance on those days has been strong, and mentoring hours have nearly doubled. Meridian's operations director now describes the policy as 'a compromise that protects both flexibility and the apprenticeship that only proximity provides.'"
+  },
+  {
+    "id": "VER-RC-03",
+    "category": "Language & Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Easy",
+    "question": "According to the passage, what happened after the anchor days were introduced?",
+    "options": [
+      "New hires began handling difficult client calls alone.",
+      "The company returned to a fully office-based schedule.",
+      "The number of new hires doubled.",
+      "Mentoring hours nearly doubled."
+    ],
+    "correctIndex": 3,
+    "explanation": "The passage states directly that 'mentoring hours have nearly doubled' after anchor days were introduced. No other outcome listed in the options is mentioned.",
+    "hint": "Find the sentence beginning 'Attendance on those days...'",
+    "tags": [
+      "reading-comprehension",
+      "detail",
+      "workplace"
+    ],
+    "estimatedTimeSeconds": 40,
+    "paperAllowed": true,
+    "calculatorAllowed": false,
+    "passage": "When Meridian Logistics announced in January that its 400 office staff would move to a hybrid schedule, the leadership expected a smooth transition. Instead, the first quarter revealed an unexpected problem: junior employees were learning far less than their managers assumed. In a survey, two-thirds of new hires said they had never observed a senior colleague handle a difficult client call, a task that had once been absorbed simply by sitting nearby. The company responded not by abandoning hybrid work but by scheduling two 'anchor days' each week, when teams must be on site together. Attendance on those days has been strong, and mentoring hours have nearly doubled. Meridian's operations director now describes the policy as 'a compromise that protects both flexibility and the apprenticeship that only proximity provides.'"
+  },
+  {
+    "id": "VER-RC-04",
+    "category": "Language & Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Medium",
+    "question": "What is the passage mainly about?",
+    "options": [
+      "Handle time is the most reliable measure of service quality.",
+      "Customers prefer longer calls to shorter ones.",
+      "Relying on a single service metric can reward the wrong behaviour.",
+      "The insurance firm reduced its workforce after the study."
+    ],
+    "correctIndex": 2,
+    "explanation": "The passage describes how a speed-only metric encouraged premature closure and how adding a resolution measure improved results. Its conclusion is that a measure used alone can reward the wrong behaviour.",
+    "hint": "Look at the final sentence for the writer's point.",
+    "tags": [
+      "reading-comprehension",
+      "main-idea",
+      "customer-service"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false,
+    "passage": "A decade ago, most companies measured customer service by how quickly agents closed tickets. Speed was easy to track, and a short handle time looked like efficiency. But research at a large insurance firm suggests that this metric quietly encouraged agents to rush callers off the phone before their problems were solved. Customers whose issues were closed quickly but incompletely were three times more likely to call back within a week, erasing any gain. The firm therefore introduced a 'resolution rate' alongside handle time, rewarding agents when a customer did not need to return. Within six months, repeat calls fell by a quarter, even though average call length rose by nearly a minute. The lesson is not that speed is unimportant, but that a measure used alone can reward the wrong behaviour."
+  },
+  {
+    "id": "VER-RC-05",
+    "category": "Language & Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Hard",
+    "question": "The author's attitude toward using handle time as the only measure of service is best described as...",
+    "options": [
+      "critical",
+      "enthusiastic",
+      "indifferent",
+      "nostalgic"
+    ],
+    "correctIndex": 0,
+    "explanation": "The author notes that the speed metric 'quietly encouraged agents to rush callers' and that a measure used alone 'can reward the wrong behaviour.' That is a critical evaluation, not enthusiasm or indifference.",
+    "hint": "Notice the phrase 'reward the wrong behaviour.'",
+    "tags": [
+      "reading-comprehension",
+      "tone",
+      "customer-service"
+    ],
+    "estimatedTimeSeconds": 75,
+    "paperAllowed": true,
+    "calculatorAllowed": false,
+    "passage": "A decade ago, most companies measured customer service by how quickly agents closed tickets. Speed was easy to track, and a short handle time looked like efficiency. But research at a large insurance firm suggests that this metric quietly encouraged agents to rush callers off the phone before their problems were solved. Customers whose issues were closed quickly but incompletely were three times more likely to call back within a week, erasing any gain. The firm therefore introduced a 'resolution rate' alongside handle time, rewarding agents when a customer did not need to return. Within six months, repeat calls fell by a quarter, even though average call length rose by nearly a minute. The lesson is not that speed is unimportant, but that a measure used alone can reward the wrong behaviour."
+  },
+  {
+    "id": "VER-RC-06",
+    "category": "Language & Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Easy",
+    "question": "As used in the passage, 'resolution rate' most nearly means the proportion of...",
+    "options": [
+      "calls completed within a set time limit.",
+      "customers who rated the service highly.",
+      "agents who met their daily targets.",
+      "problems fully solved without a return call."
+    ],
+    "correctIndex": 3,
+    "explanation": "The passage defines the new measure through the phrase 'rewarding agents when a customer did not need to return,' which means problems were fully resolved on the first contact.",
+    "hint": "The next sentence explains what the firm rewarded.",
+    "tags": [
+      "reading-comprehension",
+      "contextual-meaning",
+      "customer-service"
+    ],
+    "estimatedTimeSeconds": 40,
+    "paperAllowed": true,
+    "calculatorAllowed": false,
+    "passage": "A decade ago, most companies measured customer service by how quickly agents closed tickets. Speed was easy to track, and a short handle time looked like efficiency. But research at a large insurance firm suggests that this metric quietly encouraged agents to rush callers off the phone before their problems were solved. Customers whose issues were closed quickly but incompletely were three times more likely to call back within a week, erasing any gain. The firm therefore introduced a 'resolution rate' alongside handle time, rewarding agents when a customer did not need to return. Within six months, repeat calls fell by a quarter, even though average call length rose by nearly a minute. The lesson is not that speed is unimportant, but that a measure used alone can reward the wrong behaviour."
+  },
+  {
+    "id": "VER-RC-07",
+    "category": "Language & Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Medium",
+    "question": "The passage is primarily concerned with...",
+    "options": [
+      "Bookshops should always sell coffee to survive.",
+      "The owner's original formula was flawed in every location.",
+      "A retail format must be adapted to the customers its location attracts.",
+      "Fiction sells better in suburban neighbourhoods."
+    ],
+    "correctIndex": 2,
+    "explanation": "The owner copies her successful formula, struggles, then adapts the store to commuter traffic and becomes profitable. The passage's point is that the shop had to fit its street rather than the reverse.",
+    "hint": "The owner's final quotation states the lesson.",
+    "tags": [
+      "reading-comprehension",
+      "main-idea",
+      "retail"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false,
+    "passage": "When the owner of a small chain of bookshops decided to open a fourth branch, she assumed that success would follow the same formula as the first three: a central location, a wide selection, and late opening hours. The new store, however, struggled. Its neighbourhood was full of commuters who passed through in the morning and evening but rarely lingered. Sales of coffee, which had been an afterthought in the other shops, soon accounted for almost half the new branch's revenue. The owner cut the shelf space for fiction, installed more tables, and began opening at six in the morning. Within a year the branch was profitable, though it sold fewer books than any other in the chain. Her conclusion was blunt: 'A shop should fit its street, not the other way round.'"
+  },
+  {
+    "id": "VER-RC-08",
+    "category": "Language & Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Medium",
+    "question": "The owner's remark at the end suggests that she believes a shop should...",
+    "options": [
+      "adapt its model to local conditions rather than copy a standard format.",
+      "avoid opening in neighbourhoods with commuters.",
+      "sell only coffee and no books.",
+      "keep late opening hours regardless of demand."
+    ],
+    "correctIndex": 0,
+    "explanation": "The quotation 'A shop should fit its street, not the other way round' means the business should respond to its location's customers. The other options either contradict the passage or exaggerate her changes.",
+    "hint": "Interpret the quotation metaphorically.",
+    "tags": [
+      "reading-comprehension",
+      "inference",
+      "retail"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false,
+    "passage": "When the owner of a small chain of bookshops decided to open a fourth branch, she assumed that success would follow the same formula as the first three: a central location, a wide selection, and late opening hours. The new store, however, struggled. Its neighbourhood was full of commuters who passed through in the morning and evening but rarely lingered. Sales of coffee, which had been an afterthought in the other shops, soon accounted for almost half the new branch's revenue. The owner cut the shelf space for fiction, installed more tables, and began opening at six in the morning. Within a year the branch was profitable, though it sold fewer books than any other in the chain. Her conclusion was blunt: 'A shop should fit its street, not the other way round.'"
+  },
+  {
+    "id": "VER-RC-09",
+    "category": "Language & Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Medium",
+    "question": "As used in the passage, 'afterthought' most nearly means something...",
+    "options": [
+      "planned carefully from the start.",
+      "required by local regulations.",
+      "more profitable than expected.",
+      "added without much planning or emphasis."
+    ],
+    "correctIndex": 3,
+    "explanation": "Coffee had been 'an afterthought in the other shops,' meaning it was added without much planning and was not central to the business. Its later success was therefore unexpected.",
+    "hint": "Contrast the word with the coffee's unexpected success.",
+    "tags": [
+      "reading-comprehension",
+      "contextual-meaning",
+      "retail"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false,
+    "passage": "When the owner of a small chain of bookshops decided to open a fourth branch, she assumed that success would follow the same formula as the first three: a central location, a wide selection, and late opening hours. The new store, however, struggled. Its neighbourhood was full of commuters who passed through in the morning and evening but rarely lingered. Sales of coffee, which had been an afterthought in the other shops, soon accounted for almost half the new branch's revenue. The owner cut the shelf space for fiction, installed more tables, and began opening at six in the morning. Within a year the branch was profitable, though it sold fewer books than any other in the chain. Her conclusion was blunt: 'A shop should fit its street, not the other way round.'"
+  },
+  {
+    "id": "VER-RC-10",
+    "category": "Language & Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Medium",
+    "question": "Which option best summarises the passage's central claim?",
+    "options": [
+      "Automation always leads to layoffs among entry-level workers.",
+      "Apprentices are unwilling to learn new skills.",
+      "At one firm, automation changed the entry-level work rather than eliminating it.",
+      "Robotic welders produce worse results than human workers."
+    ],
+    "correctIndex": 2,
+    "explanation": "The passage uses one manufacturer's experience to argue that automation altered the bottom rung of the career ladder by shifting it toward programming and maintenance, rather than removing entry-level work entirely.",
+    "hint": "The passage presents a 'more complicated picture.'",
+    "tags": [
+      "reading-comprehension",
+      "main-idea",
+      "automation"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false,
+    "passage": "Automation is often described as a threat to entry-level jobs, but the experience of one manufacturing firm suggests a more complicated picture. When the company installed robotic welders, it eliminated the tasks that had traditionally given new employees their first foothold: moving parts, holding pieces in place, and checking simple joins. Rather than lay off its apprentices, the firm partnered with a local college to teach them how to program and maintain the new machines. Two years later, the apprentices were more productive than the workers they replaced, and the company had reduced its defect rate by a third. The transition was not painless; several experienced employees chose to retire early rather than retrain. Still, the firm's training manager argues that automation did not remove the bottom rung of the ladder so much as move it."
+  },
+  {
+    "id": "VER-RC-11",
+    "category": "Language & Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Hard",
+    "question": "The training manager's comment that automation 'move it' suggests that the bottom rung of the ladder...",
+    "options": [
+      "was relocated to new skills rather than removed.",
+      "disappeared completely.",
+      "became easier to reach.",
+      "was reserved for experienced employees."
+    ],
+    "correctIndex": 0,
+    "explanation": "The metaphor says automation did not remove the bottom rung 'so much as move it.' In context, the entry point shifted to programming and maintaining machines, so it was relocated rather than eliminated.",
+    "hint": "The passage already described apprentices learning to program and maintain machines.",
+    "tags": [
+      "reading-comprehension",
+      "inference",
+      "automation"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false,
+    "passage": "Automation is often described as a threat to entry-level jobs, but the experience of one manufacturing firm suggests a more complicated picture. When the company installed robotic welders, it eliminated the tasks that had traditionally given new employees their first foothold: moving parts, holding pieces in place, and checking simple joins. Rather than lay off its apprentices, the firm partnered with a local college to teach them how to program and maintain the new machines. Two years later, the apprentices were more productive than the workers they replaced, and the company had reduced its defect rate by a third. The transition was not painless; several experienced employees chose to retire early rather than retrain. Still, the firm's training manager argues that automation did not remove the bottom rung of the ladder so much as move it."
+  },
+  {
+    "id": "VER-RC-12",
+    "category": "Language & Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Easy",
+    "question": "According to the passage, what happened to the company's defect rate?",
+    "options": [
+      "It doubled.",
+      "It stayed the same.",
+      "It fell by half.",
+      "It fell by a third."
+    ],
+    "correctIndex": 3,
+    "explanation": "The passage states that the company 'had reduced its defect rate by a third.' Half, doubled, and unchanged are not supported by the text.",
+    "hint": "Look for the sentence about the apprentices two years later.",
+    "tags": [
+      "reading-comprehension",
+      "detail",
+      "automation"
+    ],
+    "estimatedTimeSeconds": 40,
+    "paperAllowed": true,
+    "calculatorAllowed": false,
+    "passage": "Automation is often described as a threat to entry-level jobs, but the experience of one manufacturing firm suggests a more complicated picture. When the company installed robotic welders, it eliminated the tasks that had traditionally given new employees their first foothold: moving parts, holding pieces in place, and checking simple joins. Rather than lay off its apprentices, the firm partnered with a local college to teach them how to program and maintain the new machines. Two years later, the apprentices were more productive than the workers they replaced, and the company had reduced its defect rate by a third. The transition was not painless; several experienced employees chose to retire early rather than retrain. Still, the firm's training manager argues that automation did not remove the bottom rung of the ladder so much as move it."
+  },
+  {
+    "id": "VER-135",
+    "category": "Language & Verbal Ability",
+    "topic": "Idioms",
+    "difficulty": "Easy",
+    "question": "The new policy was introduced to cut red tape. What does 'cut red tape' mean?",
+    "options": [
+      "Reduce unnecessary bureaucracy",
+      "Increase official paperwork",
+      "Cancel a signed contract",
+      "Hide a financial mistake"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Red tape' refers to excessive bureaucracy and procedural delays, so 'cut red tape' means to reduce it. The other options either reverse the meaning or describe unrelated actions.",
+    "hint": "Think about what 'red tape' usually refers to in organisations.",
+    "tags": [
+      "idioms",
+      "vocabulary"
+    ],
+    "estimatedTimeSeconds": 30,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-136",
+    "category": "Language & Verbal Ability",
+    "topic": "Idioms",
+    "difficulty": "Easy",
+    "question": "When the manager called the proposal 'a dead duck', she meant that it was...",
+    "options": [
+      "very popular",
+      "likely to fail",
+      "still under review",
+      "legally binding"
+    ],
+    "correctIndex": 1,
+    "explanation": "'A dead duck' is an idiom for something that is doomed or no longer has a chance of success. It does not mean popular, under review, or legally binding.",
+    "hint": "The image of a dead duck suggests something that cannot succeed.",
+    "tags": [
+      "idioms",
+      "vocabulary"
+    ],
+    "estimatedTimeSeconds": 30,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-137",
+    "category": "Language & Verbal Ability",
+    "topic": "Idioms",
+    "difficulty": "Medium",
+    "question": "The team decided to bite the bullet and accept the budget cut. This means they...",
+    "options": [
+      "complained publicly about the cut",
+      "delayed the decision indefinitely",
+      "accepted an unpleasant necessity",
+      "reversed their earlier position"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Bite the bullet' means to endure something painful or unpleasant that cannot be avoided. The team accepted the cut rather than complaining, delaying, or reversing course.",
+    "hint": "The idiom is about facing something unpleasant directly.",
+    "tags": [
+      "idioms",
+      "vocabulary"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-138",
+    "category": "Language & Verbal Ability",
+    "topic": "Idioms",
+    "difficulty": "Medium",
+    "question": "His explanation was neither here nor there. This means it was...",
+    "options": [
+      "completely accurate",
+      "highly detailed",
+      "strictly confidential",
+      "irrelevant"
+    ],
+    "correctIndex": 3,
+    "explanation": "'Neither here nor there' means unimportant or irrelevant to the matter at hand. It does not describe accuracy, detail, or confidentiality.",
+    "hint": "The phrase suggests the explanation did not address the point.",
+    "tags": [
+      "idioms",
+      "vocabulary"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-139",
+    "category": "Language & Verbal Ability",
+    "topic": "Prepositions",
+    "difficulty": "Easy",
+    "question": "She is proficient ___ three programming languages.",
+    "options": [
+      "at",
+      "with",
+      "in",
+      "for"
+    ],
+    "correctIndex": 2,
+    "explanation": "The standard collocation is 'proficient in' a subject or field. 'Proficient at' can describe a skill, but 'in' is the natural choice before 'three programming languages'.",
+    "hint": "Which preposition commonly follows 'proficient' before a field of knowledge?",
+    "tags": [
+      "prepositions",
+      "grammar"
+    ],
+    "estimatedTimeSeconds": 30,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-140",
+    "category": "Language & Verbal Ability",
+    "topic": "Prepositions",
+    "difficulty": "Easy",
+    "question": "The committee complied ___ the court's order.",
+    "options": [
+      "to",
+      "with",
+      "for",
+      "by"
+    ],
+    "correctIndex": 1,
+    "explanation": "The verb 'comply' takes the preposition 'with': you comply with a rule, order, or request. The other prepositions do not form this standard collocation.",
+    "hint": "Think of the fixed phrase 'comply ___ the rules'.",
+    "tags": [
+      "prepositions",
+      "grammar"
+    ],
+    "estimatedTimeSeconds": 30,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-141",
+    "category": "Language & Verbal Ability",
+    "topic": "Prepositions",
+    "difficulty": "Medium",
+    "question": "He was accused ___ taking the documents without permission.",
+    "options": [
+      "for",
+      "with",
+      "of",
+      "about"
+    ],
+    "correctIndex": 2,
+    "explanation": "The standard expression is 'accused of' an action. 'Accused for', 'accused with', and 'accused about' are not standard in this construction.",
+    "hint": "Which preposition follows 'accused' when naming the act?",
+    "tags": [
+      "prepositions",
+      "grammar"
+    ],
+    "estimatedTimeSeconds": 30,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-142",
+    "category": "Language & Verbal Ability",
+    "topic": "Prepositions",
+    "difficulty": "Medium",
+    "question": "The report is consistent ___ the earlier findings.",
+    "options": [
+      "to",
+      "in",
+      "with",
+      "for"
+    ],
+    "correctIndex": 2,
+    "explanation": "The adjective 'consistent' takes 'with': one thing is consistent with another. The other prepositions do not form the standard collocation.",
+    "hint": "Think of the phrase 'consistent ___ the evidence'.",
+    "tags": [
+      "prepositions",
+      "grammar"
+    ],
+    "estimatedTimeSeconds": 30,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-143",
+    "category": "Language & Verbal Ability",
+    "topic": "Subjunctive Mood",
+    "difficulty": "Easy",
+    "question": "The manager recommended that the new hire ______ paired with a mentor for the first month.",
+    "options": [
+      "is",
+      "was",
+      "be",
+      "will be"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Recommended that' expresses a recommendation, so the mandative subjunctive uses the base form 'be' for every subject. The indicative forms 'is', 'was', and 'will be' do not follow this construction.",
+    "hint": "After a verb of recommendation, use the base form of the verb.",
+    "tags": [
+      "grammar",
+      "subjunctive",
+      "verb-mood"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-144",
+    "category": "Language & Verbal Ability",
+    "topic": "Subjunctive Mood",
+    "difficulty": "Medium",
+    "question": "It is important that every report ______ reviewed before it is sent to the client.",
+    "options": [
+      "is",
+      "be",
+      "was",
+      "will be"
+    ],
+    "correctIndex": 1,
+    "explanation": "Expressions such as 'It is important that' take the subjunctive 'be' regardless of the subject. 'Is', 'was', and 'will be' are indicative forms and do not fit the mandative pattern.",
+    "hint": "A statement of importance triggers the base form 'be'.",
+    "tags": [
+      "grammar",
+      "subjunctive",
+      "verb-mood"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-145",
+    "category": "Language & Verbal Ability",
+    "topic": "Subjunctive Mood",
+    "difficulty": "Medium",
+    "question": "The committee requested that the chairperson ______ the findings at the next meeting.",
+    "options": [
+      "presents",
+      "presented",
+      "present",
+      "will present"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Requested that' introduces a demand, so the verb takes the subjunctive base form 'present' rather than the third-person singular 'presents', the past 'presented', or 'will present'.",
+    "hint": "The base form does not take -s after a demand.",
+    "tags": [
+      "grammar",
+      "subjunctive",
+      "verb-mood"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "VER-146",
+    "category": "Language & Verbal Ability",
+    "topic": "Subjunctive Mood",
+    "difficulty": "Hard",
+    "question": "Had the team ______ the warning, the outage could have been avoided.",
+    "options": [
+      "took",
+      "taken",
+      "take",
+      "takes"
+    ],
+    "correctIndex": 1,
+    "explanation": "This is a past unreal conditional. The inverted form 'Had the team ...' requires the past participle 'taken': 'Had the team taken the warning.' 'Took' is the simple past, while 'take' and 'takes' are present forms.",
+    "hint": "After 'Had + subject', use the past participle.",
+    "tags": [
+      "grammar",
+      "subjunctive",
+      "conditionals"
+    ],
+    "estimatedTimeSeconds": 65,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  }
+]

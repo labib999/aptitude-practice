@@ -1,0 +1,1242 @@
+[
+  {
+    "id": "CRT-001",
+    "category": "Critical Reasoning",
+    "topic": "Weaken the Argument",
+    "difficulty": "Easy",
+    "question": "A software team began using a new chat app last month. In the same month, the team's average response time to customer tickets fell from six hours to four. The team lead concludes that the chat app caused the faster responses. Which option most weakens the team lead's argument?",
+    "options": [
+      "The team also hired two additional support staff at the start of the month.",
+      "Some team members dislike the new chat app's notification settings.",
+      "The chat app is more expensive than the previous messaging tool.",
+      "Customer ticket volume was similar in the previous month."
+    ],
+    "correctIndex": 0,
+    "explanation": "Conclusion: the new chat app caused the faster ticket responses. Premise: average response time fell from six hours to four in the month the app was introduced. The argument assumes nothing else changed. Hiring two extra support staff is a strong alternative cause for the same improvement, so the app need not be responsible. The trap is option D: similar ticket volume controls one factor but does not explain the drop. Cost and staff preferences are irrelevant to the causal claim.",
+    "hint": "Look for another change in the same month that could explain the faster responses.",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-002",
+    "category": "Critical Reasoning",
+    "topic": "Weaken the Argument",
+    "difficulty": "Easy",
+    "question": "A bakery introduced a loyalty app in March. Sales in March were 18% higher than in February. The owner concludes that the app increased sales. Which option most weakens the owner's conclusion?",
+    "options": [
+      "The app was downloaded by 600 customers.",
+      "The bakery's flour supplier raised prices in April.",
+      "A large office building opened next door in March.",
+      "The bakery has used paper loyalty cards for years."
+    ],
+    "correctIndex": 2,
+    "explanation": "Conclusion: the loyalty app increased sales. Premise: March sales were 18% higher than February sales. This before-and-after comparison assumes no other relevant change. A new office building opened in the same month would bring more potential customers, providing a plausible alternative cause. Option A shows only that the app was adopted and may even support the owner; option B concerns April; option D describes an old scheme and does not explain the March rise.",
+    "hint": "Ask what else changed near the bakery in March.",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-003",
+    "category": "Critical Reasoning",
+    "topic": "Weaken the Argument",
+    "difficulty": "Medium",
+    "question": "A fitness chain found that members who attend at least three times a week have 20% lower annual healthcare costs than members who attend less often. The chain concludes that frequent exercise at its gyms reduces healthcare costs. Which option most weakens this conclusion?",
+    "options": [
+      "The chain raised its membership fees last year.",
+      "Members who already have health conditions are less likely to attend frequently.",
+      "Some members attend yoga classes rather than weight-training classes.",
+      "Healthcare costs vary from one region to another."
+    ],
+    "correctIndex": 1,
+    "explanation": "Conclusion: frequent gym exercise reduces healthcare costs. Premise: frequent attenders have lower costs than infrequent attenders. This is a correlation, and the argument assumes that exercise is the cause. Option B supplies reverse causation or self-selection: people with health problems attend less often, so poorer health produces both low attendance and high costs. Option D raises a general possibility of regional variation but gives no reason to think the two groups differ by region. Fees and class type do not address the causal link.",
+    "hint": "Could poorer health cause low attendance rather than low attendance causing poorer health?",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 65,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-004",
+    "category": "Critical Reasoning",
+    "topic": "Weaken the Argument",
+    "difficulty": "Medium",
+    "question": "After a software company moved to a four-day week, output per employee rose 15%. Management concludes that the shorter week caused the increase. Which option most weakens management's conclusion?",
+    "options": [
+      "Employees reported that they preferred the four-day week.",
+      "The company's main competitor still operates a five-day week.",
+      "Output is measured partly in lines of code.",
+      "During the trial the company replaced its ten-year-old computers and discontinued two low-margin products."
+    ],
+    "correctIndex": 3,
+    "explanation": "Conclusion: the four-day week caused output per employee to rise 15%. Premise: output rose after the schedule changed. The argument depends on the schedule being the only relevant change. Option D identifies two simultaneous changes, better computers and a simpler product range, either of which could raise output. Option A shows satisfaction, not productivity; option B describes a competitor; option C questions the metric but does not supply a competing explanation for the measured rise.",
+    "hint": "Find another change introduced at the same time as the four-day week.",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 70,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-005",
+    "category": "Critical Reasoning",
+    "topic": "Weaken the Argument",
+    "difficulty": "Medium",
+    "question": "An online learning platform found that courses with videos under five minutes had higher completion rates than courses with longer videos. It concludes that shortening videos will raise completion rates. Which option most weakens this conclusion?",
+    "options": [
+      "Short-video courses were mainly introductory topics with simpler assessments.",
+      "Learners can pause or rewind long videos.",
+      "Completion rates were calculated only for learners who paid for the course.",
+      "Some instructors prefer recording long videos."
+    ],
+    "correctIndex": 0,
+    "explanation": "Conclusion: shortening videos will raise completion rates. Premise: courses that already use short videos have higher completion. The argument assumes video length is the cause of the difference. Option A shows a confound: introductory courses are easier and also happen to use short videos, so difficulty may explain both. Option B describes learner control but does not explain why long-video courses complete less often. Option C affects the sample, and option D is an instructor preference unrelated to completion.",
+    "hint": "Compare what else differs between courses with short and long videos.",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 65,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-006",
+    "category": "Critical Reasoning",
+    "topic": "Weaken the Argument",
+    "difficulty": "Medium",
+    "question": "A library extended its opening hours by two hours each evening. Visits rose 20% in the following month. The librarian concludes that the longer hours attracted more visitors. Which option most weakens the librarian's conclusion?",
+    "options": [
+      "The library added more comfortable seating the previous year.",
+      "The library's book collection did not change during the month.",
+      "The extension began in the first week of the school holidays, when visits usually rise.",
+      "Some visitors come only to use the internet."
+    ],
+    "correctIndex": 2,
+    "explanation": "Conclusion: longer opening hours attracted more visitors. Premise: visits rose 20% in the month after the extension. The argument assumes the extension was the only relevant change. Option C supplies a seasonal alternative: school holidays began at the same time and normally increase visits. Option A refers to a change made the previous year, option B says the collection stayed the same, and option D describes why people visit but not why visits increased that month.",
+    "hint": "Consider seasonal patterns that coincide with the new opening hours.",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-007",
+    "category": "Critical Reasoning",
+    "topic": "Weaken the Argument",
+    "difficulty": "Medium",
+    "question": "A company introduced a mandatory 30-minute daily walk break. Self-reported stress levels fell after six weeks. The HR director concludes that the walk break reduced stress. Which option most weakens this conclusion?",
+    "options": [
+      "Some employees walked with colleagues.",
+      "The same stress survey had been conducted during a particularly busy period before the change.",
+      "Employees were allowed to choose their own walking routes.",
+      "The stress survey used a five-point scale."
+    ],
+    "correctIndex": 1,
+    "explanation": "Conclusion: the walk break reduced stress. Premise: self-reported stress fell after six weeks. The argument assumes the change in stress was caused by the walk break. Option B indicates that the earlier measurement was taken during an unusually busy period, so stress would naturally fall once that period ended, even without the walk break. Options A and C describe features of the walk but do not explain the decline; option D concerns the measurement scale but not the trend.",
+    "hint": "Was the starting measurement unusually high for reasons unrelated to the walk break?",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 70,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-008",
+    "category": "Critical Reasoning",
+    "topic": "Weaken the Argument",
+    "difficulty": "Hard",
+    "question": "A study of 5,000 office workers found that those who used standing desks reported 30% fewer back-pain days than those who used seated desks. The authors conclude that standing desks reduce back pain. Which finding most weakens this conclusion?",
+    "options": [
+      "Standing desks cost more than seated desks.",
+      "The study relied on workers' self-reported pain days.",
+      "Some workers alternated between sitting and standing.",
+      "Workers with existing back pain were advised by their doctors not to use standing desks."
+    ],
+    "correctIndex": 3,
+    "explanation": "Conclusion: standing desks reduce back pain. Premise: standing-desk users reported fewer pain days than seated-desk users. The argument assumes the desk choice came before the pain difference. Option D shows that healthier workers were selected into the standing-desk group, so lower pain may have caused the desk use rather than the reverse. Option B weakens the evidence somewhat, but self-report affects both groups and is less decisive. Cost and alternating posture do not explain the group difference.",
+    "hint": "Ask why some workers, rather than others, ended up with standing desks.",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 90,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-009",
+    "category": "Critical Reasoning",
+    "topic": "Weaken the Argument",
+    "difficulty": "Hard",
+    "question": "A retailer found that customers enrolled in its paid membership programme spend 40% more per year than non-members. It concludes that the membership programme causes higher spending. Which option most weakens this conclusion?",
+    "options": [
+      "The programme is marketed mainly to customers who already shop frequently and spend heavily.",
+      "Members receive free delivery on orders over $50.",
+      "Non-members can also use the retailer's mobile app.",
+      "The membership fee is $60 per year."
+    ],
+    "correctIndex": 0,
+    "explanation": "Conclusion: membership causes higher spending. Premise: members spend 40% more per year than non-members. The argument assumes the groups were comparable before joining. Option A shows selection bias: heavy spenders are recruited into the programme, so their higher spending may predate membership. Option B, free delivery, could be a mechanism through which membership raises spending and would support the claim. App access and the fee do not explain the spending gap.",
+    "hint": "Could the retailer be recruiting people who already spend a lot?",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 85,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-010",
+    "category": "Critical Reasoning",
+    "topic": "Strengthen the Argument",
+    "difficulty": "Easy",
+    "question": "A clothing store dimmed its lighting and sales rose 12% the next month. The manager concludes that softer lighting encourages customers to buy. Which option most strengthens the manager's conclusion?",
+    "options": [
+      "Several customers said the store felt calmer after the change.",
+      "Other branches of the same chain, which kept bright lighting, had no sales increase that month.",
+      "The store also changed its window display in the same month.",
+      "The store's electricity costs fell after the lighting was dimmed."
+    ],
+    "correctIndex": 1,
+    "explanation": "Conclusion: softer lighting encourages buying. Premise: sales rose 12% after the lighting was dimmed. The argument is strengthened by ruling out a general sales trend or showing a comparison group without the change. Option B does exactly that: similar branches with unchanged lighting did not see a rise, so the lighting change is more plausibly responsible. Option C introduces an alternative cause and weakens the claim. Calmness is a weak indicator, and lower electricity costs are irrelevant to purchasing.",
+    "hint": "Find a comparison that isolates the lighting change.",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-011",
+    "category": "Critical Reasoning",
+    "topic": "Strengthen the Argument",
+    "difficulty": "Easy",
+    "question": "Employees who joined the company's voluntary wellness programme took 25% fewer sick days last year than employees who did not join. The programme's coordinator concludes that the programme reduced sick leave. Which option most strengthens this conclusion?",
+    "options": [
+      "Employees who joined had the same average sick-day count as non-joiners in the year before the programme.",
+      "The programme includes gym discounts and health checks.",
+      "Some employees joined mainly for the social events.",
+      "The company employs 800 people."
+    ],
+    "correctIndex": 0,
+    "explanation": "Conclusion: the wellness programme reduced sick leave. Premise: participants took 25% fewer sick days than non-participants last year. The key alternative explanation is that participants were already healthier or absent less often. Option A rules this out by showing the groups had equal sick-day averages before the programme, strengthening the claim that the programme made the difference. Option B describes what the programme offers but not that it worked; option C concerns motives; option D is irrelevant to the comparison.",
+    "hint": "Show that the two groups were similar before the programme began.",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-012",
+    "category": "Critical Reasoning",
+    "topic": "Strengthen the Argument",
+    "difficulty": "Medium",
+    "question": "A manufacturer installed sensors that stop a machine when a hand enters a dangerous zone. Reported hand injuries fell from 14 to 3 in the first year. The safety manager concludes that the sensors caused the reduction. Which option most strengthens this conclusion?",
+    "options": [
+      "Workers received new protective gloves at the same time.",
+      "The sensors occasionally stop production unnecessarily.",
+      "Machines without the sensors at the same plant showed no drop in hand injuries over the same year.",
+      "The plant employs fewer workers than it did previously."
+    ],
+    "correctIndex": 2,
+    "explanation": "Conclusion: the sensors caused hand injuries to fall. Premise: injuries fell from 14 to 3 after installation. The argument is stronger if comparable machines without sensors did not improve, because that isolates the sensors from general trends. Option C provides exactly this control. Option A introduces another safety change that could explain the drop; option B concerns cost or inconvenience, not effectiveness; option D introduces a possible confound because fewer workers may mean fewer injuries.",
+    "hint": "Compare machines that received the sensors with similar machines that did not.",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 65,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-013",
+    "category": "Critical Reasoning",
+    "topic": "Strengthen the Argument",
+    "difficulty": "Medium",
+    "question": "A supermarket placed fruit at eye level near the entrance and fruit sales increased 9%. The manager concludes that the new placement increased sales. Which option most strengthens this conclusion?",
+    "options": [
+      "The fruit was fresher than usual that week.",
+      "Customers said they liked the new display.",
+      "The supermarket also reduced the price of fruit.",
+      "A second supermarket matched for size and customers kept fruit in its old location and saw no increase."
+    ],
+    "correctIndex": 3,
+    "explanation": "Conclusion: the new fruit placement increased sales. Premise: fruit sales rose 9% after the move. The argument assumes the placement, rather than another factor, caused the rise. Option D provides a control store with similar conditions but no change, so the rise is more plausibly due to placement. Option A gives an alternative explanation; option C also introduces an alternative cause; option B shows that shoppers noticed the display but not that it changed their purchases.",
+    "hint": "Look for a comparable store that did not change its display.",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-014",
+    "category": "Critical Reasoning",
+    "topic": "Strengthen the Argument",
+    "difficulty": "Medium",
+    "question": "A tutoring company found that students who attended at least 80% of sessions improved their test scores by an average of 12 points, while those attending fewer improved by 3 points. It concludes that attendance causes improvement. Which option most strengthens this conclusion?",
+    "options": [
+      "The tutors were experienced teachers.",
+      "Students were assigned to session times randomly, and attendance varied because of unrelated scheduling conflicts.",
+      "The test was marked by an independent examination board.",
+      "Parents paid for the tutoring themselves."
+    ],
+    "correctIndex": 1,
+    "explanation": "Conclusion: tutoring attendance causes test-score improvement. Premise: high attenders improved more than low attenders. The main worry is self-selection: motivated or able students may both attend more and improve more. Option B reduces this worry by showing attendance was driven by unrelated scheduling conflicts rather than by student motivation, approximating a natural experiment. Tutor experience and independent marking affect both groups similarly; who paid does not explain the difference in improvement.",
+    "hint": "Find evidence that attendance was not simply a sign of already-motivated students.",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 70,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-015",
+    "category": "Critical Reasoning",
+    "topic": "Strengthen the Argument",
+    "difficulty": "Medium",
+    "question": "A call centre introduced a 20-minute daily coaching session. Customer satisfaction rose from 78% to 84% over the quarter. The operations manager concludes that coaching improved satisfaction. Which option most strengthens this conclusion?",
+    "options": [
+      "A similar call centre with no coaching saw satisfaction stay at 78% over the same quarter.",
+      "The coaching sessions focused on handling customer complaints.",
+      "Staff turnover fell during the quarter.",
+      "The company also introduced a new phone system during the quarter."
+    ],
+    "correctIndex": 0,
+    "explanation": "Conclusion: the coaching sessions improved customer satisfaction. Premise: satisfaction rose from 78% to 84% after coaching began. A comparison centre without coaching that stayed flat removes the possibility of a general seasonal or industry-wide rise and strengthens the causal claim. Option B describes the content of coaching but does not show an effect; option C could be a separate consequence or cause; option D introduces a competing explanation for the improvement.",
+    "hint": "Use a control site that did not receive coaching.",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 65,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-016",
+    "category": "Critical Reasoning",
+    "topic": "Strengthen the Argument",
+    "difficulty": "Medium",
+    "question": "A city replaced several busy intersections with roundabouts. Crashes at those intersections fell by 35% in the following two years. The transport department concludes that the roundabouts made the intersections safer. Which option most strengthens this conclusion?",
+    "options": [
+      "Drivers initially found the roundabouts confusing.",
+      "Traffic volume at the converted intersections fell slightly.",
+      "Crash rates at comparable intersections that were not converted remained unchanged.",
+      "Roundabouts cost less to maintain than traffic lights."
+    ],
+    "correctIndex": 2,
+    "explanation": "Conclusion: roundabouts made the converted intersections safer. Premise: crashes there fell 35% after conversion. The argument assumes the fall was not part of a broader trend. Option C provides a control group of comparable intersections with stable crash rates, isolating the conversion. Option B introduces a competing explanation because less traffic could reduce crashes; option A describes a temporary adjustment; option D concerns maintenance cost, not safety.",
+    "hint": "Find evidence about similar intersections that were not converted.",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-017",
+    "category": "Critical Reasoning",
+    "topic": "Strengthen the Argument",
+    "difficulty": "Hard",
+    "question": "A hospital introduced a checklist that surgical teams must complete before operating. Post-surgery infection rates fell from 5% to 3%. The hospital concludes that the checklist reduced infections. Which finding most strengthens this conclusion?",
+    "options": [
+      "Surgeons found the checklist time-consuming at first.",
+      "The hospital also changed its sterilisation supplier at the same time.",
+      "Infection rates were already falling nationally before the checklist was introduced.",
+      "The checklist was introduced in some operating theatres but not others, and infections fell only in the theatres using it."
+    ],
+    "correctIndex": 3,
+    "explanation": "Conclusion: the checklist reduced post-surgery infections. Premise: infection rates fell from 5% to 3% after its introduction. Option D creates a strong internal comparison: theatres that used the checklist improved while those that did not stayed the same, which isolates the checklist from national trends and other hospital-wide changes. Option B introduces a competing cause and weakens the claim; option C also weakens it by suggesting a pre-existing decline; option A concerns staff inconvenience, not infection control.",
+    "hint": "Look for variation in where the checklist was used, not just before-and-after data.",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 90,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-018",
+    "category": "Critical Reasoning",
+    "topic": "Strengthen the Argument",
+    "difficulty": "Hard",
+    "question": "A company gave half its sales staff a new customer-relationship system and the other half the old one, assigning staff to groups by coin toss. After six months, the new-system group had 18% higher sales. The company concludes that the system improved sales. Which option most strengthens this conclusion?",
+    "options": [
+      "The new system cost more to licence than the old one.",
+      "The two groups had nearly identical average sales and experience levels before the trial.",
+      "Some staff in the old-system group asked to switch to the new system.",
+      "The six months included the company's busiest sales season."
+    ],
+    "correctIndex": 1,
+    "explanation": "Conclusion: the new customer-relationship system improved sales. Premise: a randomised trial produced 18% higher sales in the new-system group. Randomisation supports causal inference, but it is stronger when the groups are shown to be balanced at baseline. Option B confirms that the groups started with similar sales performance and experience, so the later gap is more plausibly due to the system. Cost is irrelevant to effectiveness; requests to switch do not explain the result; a busy season affects both groups and does not undermine the comparison.",
+    "hint": "In a randomised trial, what makes the comparison between groups more trustworthy?",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 85,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-019",
+    "category": "Critical Reasoning",
+    "topic": "Identify Assumptions",
+    "difficulty": "Easy",
+    "question": "A delivery company plans to hire 50 more drivers because late deliveries have increased. It expects the extra drivers to reduce delays. Which option is an assumption of the company's plan?",
+    "options": [
+      "Customers would be willing to pay more for faster delivery.",
+      "The new drivers will require training.",
+      "The recent delays are caused mainly by too few drivers rather than by routing or warehouse delays.",
+      "Fuel costs will remain stable over the next year."
+    ],
+    "correctIndex": 2,
+    "explanation": "Conclusion: hiring 50 drivers will reduce late deliveries. Premise: late deliveries have increased. The plan works only if the delays stem from insufficient driver capacity. If delays are actually caused by poor routing or warehouse bottlenecks, adding drivers will not solve them. Option C states this necessary link. Option A concerns pricing, option B is an implementation detail, and option D concerns costs rather than the cause of delays.",
+    "hint": "What must be true about the cause of the delays for more drivers to help?",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-020",
+    "category": "Critical Reasoning",
+    "topic": "Identify Assumptions",
+    "difficulty": "Easy",
+    "question": "A cafe plans to replace disposable cups with reusable ones in order to reduce waste. Which option is an assumption of the cafe's plan?",
+    "options": [
+      "Customers will return the reusable cups often enough for them to be reused rather than lost or thrown away.",
+      "Reusable cups are more attractive than disposable cups.",
+      "The cafe sells more coffee than tea.",
+      "Other cafes in the area have tried reusable cups."
+    ],
+    "correctIndex": 0,
+    "explanation": "Conclusion: switching to reusable cups will reduce waste. Premise: disposable cups currently create waste. The plan depends on the reusable cups actually being returned and used repeatedly; if customers take them away and discard them, the change could produce more waste, not less. Option A states this necessary condition. Attractiveness might encourage returns but is not required; the coffee-to-tea ratio and what other cafes do are irrelevant to whether this plan reduces waste.",
+    "hint": "Reusable cups only reduce waste if they are used more than once.",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-021",
+    "category": "Critical Reasoning",
+    "topic": "Identify Assumptions",
+    "difficulty": "Medium",
+    "question": "To improve productivity, a firm plans to block social media sites on office computers. It argues that employees waste time on those sites. Which option is an assumption behind this argument?",
+    "options": [
+      "Employees sometimes access social media on their phones.",
+      "The time employees spend on social media is largely displacing work rather than occurring during breaks.",
+      "Blocking social media sites is technically possible.",
+      "Some employees use social media for work-related tasks."
+    ],
+    "correctIndex": 1,
+    "explanation": "Conclusion: blocking social media will improve productivity. Premise: employees spend time on social media at work. The argument needs the further premise that this time comes out of productive work. If the browsing happens during breaks, blocking it will not add productive time. Option B supplies that necessary link. Option A would make the plan less effective; option C concerns feasibility rather than the reasoning; option D would undermine the claim that the time is wasted.",
+    "hint": "Distinguish time taken from work from time that would otherwise be a break.",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 65,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-022",
+    "category": "Critical Reasoning",
+    "topic": "Identify Assumptions",
+    "difficulty": "Medium",
+    "question": "A school plans to start classes one hour later in order to improve students' grades. Which option is an assumption of the school's plan?",
+    "options": [
+      "Teachers prefer the later schedule.",
+      "The school bus company can adjust its routes.",
+      "Grades are influenced by many different factors.",
+      "Students will use the later start to sleep longer rather than going to bed later."
+    ],
+    "correctIndex": 3,
+    "explanation": "Conclusion: a later school start will improve grades. Premise: the change is intended to give students more sleep. The plan assumes that a later start actually increases sleep. If students simply stay up an hour later, total sleep may not change, and the proposed mechanism disappears. Option D states this necessary condition. Teacher preference and bus logistics affect feasibility, while option C is a general truth that does not identify what the plan requires.",
+    "hint": "A later start only helps if it produces more sleep, not just a later bedtime.",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-023",
+    "category": "Critical Reasoning",
+    "topic": "Identify Assumptions",
+    "difficulty": "Medium",
+    "question": "An online store plans to cut all prices by 10% in order to increase profit. Which option is an assumption of this plan?",
+    "options": [
+      "The increase in sales volume will be large enough to offset the lower profit margin on each item.",
+      "Competitors will not cut their prices at the same time.",
+      "Customers prefer buying online to shopping in stores.",
+      "The store's website is easy to navigate."
+    ],
+    "correctIndex": 0,
+    "explanation": "Conclusion: a 10% price cut will increase total profit. Premise: lower prices are expected to attract more buyers. Profit depends on both margin per item and number of items sold. The plan therefore assumes that extra volume will more than compensate for the smaller margin. Option A states this necessary arithmetic condition; without it, revenue and profit could fall. Option B could affect how much volume rises but is not strictly required; options C and D do not connect the price cut to profit.",
+    "hint": "Profit equals margin per item multiplied by the number of items sold.",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 70,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-024",
+    "category": "Critical Reasoning",
+    "topic": "Identify Assumptions",
+    "difficulty": "Medium",
+    "question": "A company plans to remove private offices and create an open-plan floor in order to improve collaboration. Which option is an assumption of this plan?",
+    "options": [
+      "Employees dislike private offices.",
+      "The building has enough space for an open-plan floor.",
+      "Increased informal interaction will translate into useful collaboration on work tasks.",
+      "Open-plan offices are cheaper to furnish than private offices."
+    ],
+    "correctIndex": 2,
+    "explanation": "Conclusion: an open-plan floor will improve collaboration. Premise: open plan increases informal interaction among employees. The argument assumes that more interaction produces more useful work collaboration. If employees simply chat more and become distracted, the plan could reduce effective collaboration. Option C states the required link. Option B concerns feasibility, option D concerns cost, and option A concerns employee preference rather than whether collaboration improves.",
+    "hint": "What must be true about casual conversation for it to count as improved collaboration?",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 65,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-025",
+    "category": "Critical Reasoning",
+    "topic": "Identify Assumptions",
+    "difficulty": "Medium",
+    "question": "An employer plans to offer free flu vaccinations in order to reduce sick leave. Which option is an assumption of this plan?",
+    "options": [
+      "Employees are willing to receive injections.",
+      "A substantial share of current sick leave is caused by flu that the vaccine would prevent.",
+      "Vaccinated employees will receive a small gift.",
+      "Sick leave costs the company money."
+    ],
+    "correctIndex": 1,
+    "explanation": "Conclusion: free flu vaccinations will reduce sick leave. Premise: vaccinated employees are less likely to catch the flu. The plan can reduce sick leave only if flu is a meaningful contributor to current absence. If most sick leave is caused by other illnesses, stress, or family emergencies, vaccination will have little effect. Option B states this necessary condition. Willingness to be vaccinated affects uptake, but the core assumption is that flu accounts for enough of the sick leave to make vaccination worthwhile. Option C is an irrelevant inducement.",
+    "hint": "How much of the absence being targeted must actually be flu-related?",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-026",
+    "category": "Critical Reasoning",
+    "topic": "Identify Assumptions",
+    "difficulty": "Hard",
+    "question": "A subscription service plans to lower its monthly price by 20% in order to increase total revenue. Which option is an assumption of this plan?",
+    "options": [
+      "Existing subscribers will not cancel their subscriptions.",
+      "The service can handle a larger number of subscribers.",
+      "Competitors charge similar prices.",
+      "Demand is elastic enough that the percentage increase in subscribers will more than offset the 20% price reduction."
+    ],
+    "correctIndex": 3,
+    "explanation": "Conclusion: cutting the monthly price by 20% will increase total revenue. Premise: a lower price is expected to attract more subscribers. Revenue is price multiplied by the number of subscribers. The plan therefore assumes that the subscriber increase will be proportionally larger than the price cut. Option D states this necessary elasticity condition; if demand is inelastic, a 20% price cut will reduce revenue. Retention, capacity, and competitor prices may affect the outcome but are not the core arithmetic requirement.",
+    "hint": "For revenue to rise after a 20% price cut, how large must the subscriber gain be?",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 90,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-027",
+    "category": "Critical Reasoning",
+    "topic": "Identify Assumptions",
+    "difficulty": "Hard",
+    "question": "A city plans to add more recycling bins in public parks in order to reduce the amount of recyclable waste going to landfill. Which option is an assumption of this plan?",
+    "options": [
+      "People are currently putting recyclable items in general bins mainly because recycling bins are not conveniently available.",
+      "The city's landfill is nearing capacity.",
+      "Most park visitors already recycle at home.",
+      "Recycling bins are more expensive than general waste bins."
+    ],
+    "correctIndex": 0,
+    "explanation": "Conclusion: more recycling bins in parks will reduce recyclable waste going to landfill. Premise: park visitors currently dispose of some recyclable items in general bins. The plan assumes that inconvenience is the main reason for this behaviour. If people ignore nearby recycling bins because they do not care, adding bins will not change disposal habits. Option A states the required behavioural link. Landfill capacity explains why the city cares but not why the plan will work; home recycling habits and bin costs do not establish the causal mechanism.",
+    "hint": "Why are recyclable items currently ending up in general bins?",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 85,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-028",
+    "category": "Critical Reasoning",
+    "topic": "Boldface Roles",
+    "difficulty": "Easy",
+    "question": "**Online sales at a furniture retailer grew 30% last quarter**, according to the company's sales report. **The new mobile app is therefore the main reason for the growth.** Which option best describes the roles of the two bolded portions?",
+    "options": [
+      "The first is the argument's conclusion; the second is evidence offered to support it.",
+      "The first is evidence offered in support of the second, which is the argument's conclusion.",
+      "Both are premises supporting a conclusion that is not stated.",
+      "The first is an assumption; the second is a counterexample to that assumption."
+    ],
+    "correctIndex": 1,
+    "explanation": "The first bolded portion reports a sales increase and is a premise or evidence. The second bolded portion draws the inference that the mobile app caused the increase, so it is the main conclusion. Option B correctly identifies this evidence-to-conclusion structure. Option A reverses the roles; option C is wrong because the conclusion is stated; option D mislabels the first portion as an assumption and the second as a counterexample.",
+    "hint": "Which bolded statement is being supported, and which one does the supporting?",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-029",
+    "category": "Critical Reasoning",
+    "topic": "Boldface Roles",
+    "difficulty": "Medium",
+    "question": "**A factory's defect rate fell after it began buying parts from a new supplier.** The plant manager argues that this shows the new supplier's parts are higher quality. **However, the defect rate also fell at a sister factory that kept its old supplier and adopted a new inspection process.** Which option best describes the roles of the two bolded portions?",
+    "options": [
+      "The first is evidence used to support the manager's explanation; the second is evidence that undermines that explanation.",
+      "The first is the manager's conclusion; the second is a premise that supports it.",
+      "The first is a counterexample to the manager's view; the second is the main conclusion.",
+      "Both are premises that support the same conclusion about the new supplier."
+    ],
+    "correctIndex": 0,
+    "explanation": "The first bolded statement is the observation that the defect rate fell after the supplier changed; the manager uses it as evidence for his explanation that the new supplier's parts are better. The second bolded statement reports that a sister factory improved without changing suppliers but with a new inspection process. This offers an alternative explanation and weakens the manager's claim, so the two portions pull in opposite directions. Option A captures this. Option B reverses the first role, option C wrongly makes the first a counterexample, and option D ignores the contrast.",
+    "hint": "Does the second bolded fact support the manager's explanation or compete with it?",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 70,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-030",
+    "category": "Critical Reasoning",
+    "topic": "Boldface Roles",
+    "difficulty": "Medium",
+    "question": "**Rail ridership rose 14% after the transit authority cut fares.** The authority concludes that **lower fares are the reason for the increase**, and on that basis proposes extending the discount to weekends. Which option best describes the roles of the two bolded portions?",
+    "options": [
+      "The first is the main conclusion; the second is a premise supporting it.",
+      "The first is an assumption; the second is the main conclusion.",
+      "Both are premises offered against the authority's proposal.",
+      "The first is a premise; the second is an intermediate conclusion that also supports the proposal."
+    ],
+    "correctIndex": 3,
+    "explanation": "The first bolded statement is a premise: ridership rose after fares were cut. The second bolded statement is an intermediate conclusion drawn from that premise, namely that lower fares caused the rise. That claim then supports the authority's final recommendation to extend the discount to weekends. Option D correctly identifies both roles. Option A reverses them, option B mislabels the premise as an assumption and treats the intermediate conclusion as final, and option C ignores the support the evidence provides.",
+    "hint": "The final recommendation is the main conclusion; what role does the causal claim play before it?",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 65,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-031",
+    "category": "Critical Reasoning",
+    "topic": "Boldface Roles",
+    "difficulty": "Medium",
+    "question": "**Employees who use the company gym report higher job satisfaction than those who do not.** The HR director concludes that **providing free gym memberships will improve morale across the company**. A critic replies that satisfied employees may simply be more likely to exercise. Which option best describes the roles of the two bolded portions?",
+    "options": [
+      "The first is the critic's conclusion; the second is evidence against it.",
+      "Both are premises supporting the critic's position.",
+      "The first is evidence; the second is the conclusion that the critic is challenging.",
+      "The first is an assumption; the second is a restatement of the evidence."
+    ],
+    "correctIndex": 2,
+    "explanation": "The first bolded statement is survey evidence about gym users and job satisfaction. The second is the HR director's conclusion that free memberships will improve morale. The critic does not deny the survey result but proposes reverse causation: satisfaction may lead to exercise. Thus the first portion is evidence and the second is the conclusion under challenge. Option C is correct. Option A reverses the roles, option B treats the director's conclusion as support for the critic, and option D mislabels an evidence statement as an assumption.",
+    "hint": "Is the second bolded statement the critic's view or the view the critic is attacking?",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-032",
+    "category": "Critical Reasoning",
+    "topic": "Boldface Roles",
+    "difficulty": "Hard",
+    "question": "Some recruiters claim that **graduates of coding bootcamps are now better prepared for junior developer roles than computer science graduates**. This claim rests on the fact that **the number of bootcamp graduates applying for such roles has doubled in three years**. But the pass rate on the company's technical test is identical for both groups. Which option best describes the roles of the two bolded portions?",
+    "options": [
+      "The first is evidence; the second is the main conclusion drawn from it.",
+      "The first is a claim under evaluation; the second is evidence offered in support of it.",
+      "The first is an assumption; the second is a counterexample to it.",
+      "Both are evidence supporting the argument's main conclusion."
+    ],
+    "correctIndex": 1,
+    "explanation": "The first bolded portion is the recruiters' claim that bootcamp graduates are better prepared, so it is the position being evaluated. The second bolded portion, the doubling number of applicants, is the fact the recruiters use as support for that claim. The final unbolded sentence then undermines the claim by noting equal technical-test pass rates. Option B correctly identifies the first as a claim under evaluation and the second as evidence for it. Option A reverses the roles, option C mistakes the applicant count for a counterexample, and option D ignores that the first portion is the claim itself.",
+    "hint": "Which bolded portion is the recruiters' position, and which is the fact they cite for it?",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 90,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-033",
+    "category": "Critical Reasoning",
+    "topic": "Boldface Roles",
+    "difficulty": "Hard",
+    "question": "**The city's bike-share scheme recorded 200,000 rides in its first year.** Officials conclude that the scheme has reduced traffic congestion in the city centre, since the number of cars entering the centre fell by 8% over the same period. But **a new ring road opened at the same time**, offering drivers a faster route around the centre. Which option best describes the roles of the two bolded portions?",
+    "options": [
+      "The first is a premise supporting the officials' conclusion; the second is evidence suggesting an alternative explanation for the observed fall.",
+      "The first is the main conclusion; the second is a premise supporting it.",
+      "The first is a counterexample; the second is the officials' conclusion.",
+      "Both are conclusions, one intermediate and one final."
+    ],
+    "correctIndex": 0,
+    "explanation": "The first bolded statement reports the number of bike-share rides, which the officials use as background support for their claim that the scheme reduced congestion. The second bolded statement reports that a ring road opened simultaneously, an alternative cause for the 8% fall in cars. It therefore weakens the officials' causal conclusion. Option A correctly identifies the first as a supporting premise and the second as evidence suggesting an alternative explanation. Option B treats the ride count as the conclusion, option C mislabels it as a counterexample, and option D ignores that the second portion is evidence, not a conclusion.",
+    "hint": "Does the ring road support the officials' explanation or compete with it?",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 95,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-034",
+    "category": "Critical Reasoning",
+    "topic": "Method of Reasoning",
+    "difficulty": "Easy",
+    "question": "A bookstore manager notes that a nearby restaurant added online ordering and its sales rose 20%. The manager argues: 'Adding online ordering worked for the restaurant, so it should work for us too.' The manager's reasoning proceeds by:",
+    "options": [
+      "eliminating competing explanations for a past event.",
+      "appealing to the authority of a successful business owner.",
+      "drawing a conclusion about one business from an analogy with another.",
+      "generalising from a random sample of local businesses."
+    ],
+    "correctIndex": 2,
+    "explanation": "The manager treats the restaurant and the bookstore as relevantly similar cases: both are local businesses, one benefited from online ordering, so the other should too. This is reasoning by analogy. Option C correctly describes the structure. Option A would require ruling out alternatives, option B would require citing an expert, and option D would require a representative sample; none of these is present. The main weakness is that a restaurant and a bookstore may differ in ways that affect online ordering.",
+    "hint": "What two cases is the manager comparing?",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-035",
+    "category": "Critical Reasoning",
+    "topic": "Method of Reasoning",
+    "difficulty": "Easy",
+    "question": "The server outage was caused either by a memory leak or by a power failure. The logs show that the power supply remained stable throughout. The technician concludes that a memory leak caused the outage. The technician's reasoning is best described as:",
+    "options": [
+      "eliminating one possible explanation in order to infer the other.",
+      "arguing from an analogy with a previous outage.",
+      "attacking the source of a claim rather than the claim itself.",
+      "inferring a cause merely from a correlation."
+    ],
+    "correctIndex": 0,
+    "explanation": "The technician begins with two possible causes, rules out the power failure using log evidence, and concludes that the remaining cause, a memory leak, must be responsible. This is a process of elimination, or disjunctive syllogism. Option A describes it accurately. There is no analogy, no attack on a source, and no mere correlation; the conclusion follows from excluding one alternative in an exhaustive either/or set.",
+    "hint": "What happens to the other possibility once one is ruled out?",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-036",
+    "category": "Critical Reasoning",
+    "topic": "Method of Reasoning",
+    "difficulty": "Medium",
+    "question": "A nutritionist argues that a new breakfast cereal is healthy because 'it was designed by a team of doctors and is recommended by a national heart foundation.' The nutritionist's reasoning relies primarily on:",
+    "options": [
+      "a controlled experiment comparing the cereal with other breakfasts.",
+      "an appeal to authority.",
+      "a counterexample to a general claim about cereals.",
+      "a statistical generalisation from a large sample."
+    ],
+    "correctIndex": 1,
+    "explanation": "The nutritionist cites the credentials of the designers and the endorsement of a health organisation rather than evidence about the cereal's ingredients or effects. This is an appeal to authority. Option B is correct. There is no experiment, no counterexample, and no sample data, so options A, C, and D do not fit. The reasoning could be strengthened by actual nutritional evidence, because expert endorsement alone does not establish that the cereal is healthy.",
+    "hint": "What kind of support is being offered: data, examples, or credentials?",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-037",
+    "category": "Critical Reasoning",
+    "topic": "Method of Reasoning",
+    "difficulty": "Medium",
+    "question": "Someone claims that every successful manager is outgoing. In response, a consultant points to a well-known company founder who is famously reserved and yet built a highly successful firm. The consultant's response proceeds by:",
+    "options": [
+      "providing a causal explanation for why managers succeed.",
+      "appealing to the majority opinion among managers.",
+      "drawing an analogy between two companies.",
+      "offering a counterexample to a general claim."
+    ],
+    "correctIndex": 3,
+    "explanation": "The original claim is universal: every successful manager is outgoing. The consultant identifies one successful manager who is reserved, which is enough to show that the universal claim is false. This is a counterexample. Option D describes it correctly. The consultant does not explain success causally, cite majority opinion, or compare two companies by analogy.",
+    "hint": "How many exceptions are needed to refute a claim about 'every' case?",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 65,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-038",
+    "category": "Critical Reasoning",
+    "topic": "Method of Reasoning",
+    "difficulty": "Medium",
+    "question": "Two groups of volunteers were given the same task. One group worked in a room with natural light; the other worked under artificial light. The natural-light group made 25% fewer errors. The researcher concludes that natural light improves concentration. The researcher's reasoning is best described as:",
+    "options": [
+      "inferring a causal effect from a controlled comparison between groups.",
+      "arguing by analogy from a similar study.",
+      "rejecting a claim because its source is unreliable.",
+      "deriving a conclusion from a general rule."
+    ],
+    "correctIndex": 0,
+    "explanation": "The researcher compares two groups performing the same task under different lighting conditions. If other factors are held constant, the difference in errors supports a causal claim about natural light. This is a controlled comparison. Option A correctly describes the method. There is no analogy, no attack on a source, and no deduction from a general rule; the conclusion is based on observed group differences.",
+    "hint": "What differs between the two groups, and what is held the same?",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 70,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-039",
+    "category": "Critical Reasoning",
+    "topic": "Method of Reasoning",
+    "difficulty": "Hard",
+    "question": "A company's profits fell after it raised prices. The finance director says the fall must be due to the price rise. An analyst replies that the company's largest competitor cut prices sharply at the same time, which would explain the lost sales. The analyst's response is best described as:",
+    "options": [
+      "attacking the finance director's motives rather than the argument.",
+      "offering a counterexample to a universal claim about pricing.",
+      "proposing an alternative explanation that is consistent with the same evidence.",
+      "appealing to an authority on pricing strategy."
+    ],
+    "correctIndex": 2,
+    "explanation": "The finance director infers that the price rise caused the profit fall. The analyst accepts that profits fell but points to a competitor's simultaneous price cut as another cause of lost sales. This is an alternative explanation, not a denial of the evidence. Option C is correct. The analyst does not question motives, cite an authority, or present a counterexample to a universal rule; the dispute is about which causal explanation best fits the same facts.",
+    "hint": "Is the analyst denying the evidence or explaining it differently?",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 85,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-040",
+    "category": "Critical Reasoning",
+    "topic": "Parallel Reasoning",
+    "difficulty": "Easy",
+    "question": "If a permit application is approved, the applicant has paid the fee. The fee for Kim's application has not been paid, so Kim's application was not approved. Which argument has the same logical structure?",
+    "options": [
+      "If an order has been shipped, a tracking number has been emailed. Order 812 has a tracking number, so it has been shipped.",
+      "If an order has been shipped, a tracking number has been emailed. No tracking number was emailed for order 812, so order 812 has not been shipped.",
+      "If an order has been shipped, a tracking number has been emailed. Order 812 has not been shipped, so no tracking number was emailed.",
+      "Most shipped orders receive tracking numbers; order 812 was shipped, so it probably has one."
+    ],
+    "correctIndex": 1,
+    "explanation": "The stimulus has the form: if P then Q; not Q; therefore not P. This is valid contraposition. Option B has exactly the same form: if shipped then tracking emailed; no tracking email; therefore not shipped. Option A affirms the consequent (Q, therefore P), option C denies the antecedent (not P, therefore not Q), and option D is a probabilistic generalisation. Only option B preserves the logical structure.",
+    "hint": "Write the stimulus as 'If P, then Q; not Q, therefore not P' and compare.",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-041",
+    "category": "Critical Reasoning",
+    "topic": "Parallel Reasoning",
+    "difficulty": "Easy",
+    "question": "The clinic's appointment system failed either because the database was corrupted or because the network was down. The network was not down. Therefore the database was corrupted. Which argument has the same logical structure?",
+    "options": [
+      "The missing package was lost either in the warehouse or in transit. It was not lost in the warehouse. Therefore it was lost in transit.",
+      "If the package was lost in transit, the tracking would show a gap. The tracking shows a gap, so the package was lost in transit.",
+      "Most lost packages are lost in transit. This package was lost, so it was probably lost in transit.",
+      "The package was not lost in the warehouse, so it was not lost at all."
+    ],
+    "correctIndex": 0,
+    "explanation": "The stimulus has the form: either A or B; not A; therefore B. This is a valid disjunctive syllogism. Option A matches exactly: either warehouse or transit; not warehouse; therefore transit. Option B affirms the consequent, option C is probabilistic, and option D draws an unsupported conclusion about whether the package was lost at all. Only option A preserves the either/or elimination structure.",
+    "hint": "The stimulus rules out one option and concludes the other must be true.",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-042",
+    "category": "Critical Reasoning",
+    "topic": "Parallel Reasoning",
+    "difficulty": "Easy",
+    "question": "All monthly reports are reviewed by the finance team. All documents reviewed by the finance team are archived for seven years. Therefore all monthly reports are archived for seven years. Which argument has the same logical structure?",
+    "options": [
+      "All oak trees are deciduous. This tree is deciduous. Therefore this tree is an oak.",
+      "Most oak trees are deciduous. This tree is an oak. Therefore it is probably deciduous.",
+      "All oak trees are deciduous. All deciduous trees lose their leaves in winter. Therefore all oak trees lose their leaves in winter.",
+      "All deciduous trees lose their leaves in winter. This tree loses its leaves. Therefore it is deciduous."
+    ],
+    "correctIndex": 2,
+    "explanation": "The stimulus is a categorical chain: all A are B; all B are C; therefore all A are C. Option C has the same form: all oaks are deciduous; all deciduous trees lose their leaves; therefore all oaks lose their leaves. Option A affirms the consequent, option B is a probabilistic inference, and option D also affirms the consequent. Only option C is a valid transitive argument with the same structure.",
+    "hint": "Track the three categories and see which option chains all A to B and all B to C.",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-043",
+    "category": "Critical Reasoning",
+    "topic": "Parallel Reasoning",
+    "difficulty": "Medium",
+    "question": "Every time a city's ice-cream sales rise, hospital admissions for drowning also rise. A commentator concludes that eating ice cream makes people swim more dangerously. Which argument makes the same reasoning error?",
+    "options": [
+      "Every time the temperature drops, heating bills rise. Therefore cold weather causes higher heating bills.",
+      "Some swimmers eat ice cream; therefore all swimmers eat ice cream.",
+      "If drowning admissions rise, ice-cream sales must have risen.",
+      "Every time umbrella sales rise, the number of rainy days rises. Therefore umbrellas cause rain."
+    ],
+    "correctIndex": 3,
+    "explanation": "The stimulus observes a correlation between ice-cream sales and drowning and infers causation, ignoring a likely common cause such as hot summer weather. Option D makes the same error: umbrella sales and rainy days rise together because rain causes both, not because umbrellas cause rain. Option A may be a causal claim, but it does not rely on ignoring an obvious common cause in the same way. Option B is a hasty generalisation, and option C reverses a conditional relationship.",
+    "hint": "What third factor could cause both things in the stimulus to rise?",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 65,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-044",
+    "category": "Critical Reasoning",
+    "topic": "Parallel Reasoning",
+    "difficulty": "Medium",
+    "question": "If a student attends every lecture, she will pass the exam. Maya did not attend every lecture. Therefore Maya will not pass the exam. Which argument has the same logical structure?",
+    "options": [
+      "If a plant receives enough water, it will flower. This plant flowered, so it received enough water.",
+      "If a plant receives enough water, it will flower. This plant did not receive enough water, so it will not flower.",
+      "If a plant receives enough water, it will flower. This plant received enough water, so it will flower.",
+      "Most plants that flower received enough water. This plant flowered, so it probably received enough water."
+    ],
+    "correctIndex": 1,
+    "explanation": "The stimulus denies the antecedent: if P then Q; not P; therefore not Q. This is invalid, because attending every lecture may be sufficient for passing without being necessary; Maya could pass by studying in other ways. Option B has the same invalid form: if water then flower; no water; therefore no flower, even though the plant might flower for other reasons. Option A affirms the consequent, option C is valid modus ponens, and option D is probabilistic.",
+    "hint": "The stimulus treats a sufficient condition as if it were necessary.",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-045",
+    "category": "Critical Reasoning",
+    "topic": "Parallel Reasoning",
+    "difficulty": "Medium",
+    "question": "Each component of a bridge was inexpensive. Therefore the bridge as a whole was inexpensive to build. Which argument has the same logical structure?",
+    "options": [
+      "Each brick in a wall is light. Therefore the wall as a whole is light.",
+      "The wall as a whole is light. Therefore each brick in it is light.",
+      "Some bricks in the wall are expensive. Therefore the wall as a whole is expensive.",
+      "A wall takes longer to build than a single brick."
+    ],
+    "correctIndex": 0,
+    "explanation": "The stimulus moves from a property of each part to the same property of the whole: each component is inexpensive, so the whole is inexpensive. This is a composition inference, and it can fail because many cheap parts can add up to an expensive whole. Option A makes the same move from each brick being light to the whole wall being light, ignoring that many bricks together may be heavy. Option B reasons from whole to parts, option C moves from some parts to the whole, and option D is irrelevant.",
+    "hint": "Is the argument moving from parts to whole, or from whole to parts?",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 70,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-046",
+    "category": "Critical Reasoning",
+    "topic": "Parallel Reasoning",
+    "difficulty": "Medium",
+    "question": "A survey of 40 shoppers at a single mall found that 70% prefer paper bags. The researcher concludes that 70% of the city's residents prefer paper bags. Which argument has the same logical structure?",
+    "options": [
+      "A random sample of 1,000 residents finds that 70% support a new park, so about 70% of residents support it.",
+      "A survey finds that 70% of shoppers at a mall prefer paper bags; therefore 70% of shoppers at that mall prefer paper bags.",
+      "A poll of 30 residents of one apartment block finds that most support a new park, so most city residents support it.",
+      "Because 70% of a random sample prefer paper bags, most residents probably prefer them."
+    ],
+    "correctIndex": 2,
+    "explanation": "The stimulus generalises from a small, unrepresentative group, shoppers at one mall, to the entire city. Option C makes the same hasty generalisation from residents of a single apartment block to all city residents. Option A uses a large random sample and is a reasonable inference, option B merely restates its own sample, and option D is a cautious probabilistic inference from a random sample. Only option C shares the flawed jump from a narrow group to a broad population.",
+    "hint": "Compare the sample with the population it is used to describe.",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 65,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-047",
+    "category": "Critical Reasoning",
+    "topic": "Parallel Reasoning",
+    "difficulty": "Medium",
+    "question": "Either the company's sales fell because of the price increase, or they fell because of the new competitor. The new competitor did not enter the market until after sales fell. Therefore the price increase caused the fall. Which argument has the same logical structure?",
+    "options": [
+      "If a signal failure occurs, trains are delayed. This train was delayed, so a signal failure occurred.",
+      "Either the delay was caused by traffic or by a signal failure. The train is late, so traffic must have caused it.",
+      "Most delays are caused by traffic. This train was delayed, so traffic probably caused it.",
+      "Either the delay was caused by traffic or by a signal failure. The signal failure occurred after the delay began. Therefore traffic caused the delay."
+    ],
+    "correctIndex": 3,
+    "explanation": "The stimulus sets out two possible causes and then uses timing to exclude one: the competitor arrived after sales had already fallen, so it cannot explain the initial fall. Option D matches this structure exactly: the signal failure occurred after the delay began, so it cannot explain the delay, leaving traffic. Option A affirms the consequent, option B simply asserts a cause, and option C is probabilistic.",
+    "hint": "The stimulus uses the timing of one possible cause to rule it out.",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 75,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-048",
+    "category": "Critical Reasoning",
+    "topic": "Parallel Reasoning",
+    "difficulty": "Hard",
+    "question": "Either the manuscript was damaged by damp or by insects. If damp caused the damage, the pages would show water stains. If insects caused it, there would be tiny holes along the edges. The pages show no water stains. Therefore insects caused the damage. Which argument has the same logical structure?",
+    "options": [
+      "Either the crop failure was caused by frost or by disease. There was no frost. Therefore disease caused the failure.",
+      "Either the crop failure was caused by frost or by disease. If frost caused it, the leaves would be blackened. If disease caused it, the stems would show lesions. The leaves are not blackened. Therefore disease caused the failure.",
+      "If frost causes crop failure, the leaves blacken. The leaves are blackened, so frost caused the failure.",
+      "Most crop failures are caused by frost. This crop failed, so frost probably caused the failure."
+    ],
+    "correctIndex": 1,
+    "explanation": "The stimulus uses a two-part structure: there are two possible causes; each cause would produce a distinctive sign; one sign is absent; therefore the other cause is accepted. Option B reproduces every element: frost or disease, a conditional prediction for each, the absence of the frost sign, and the conclusion of disease. Option A is a simpler elimination that does not use the conditional predictions, option C affirms the consequent, and option D is probabilistic. Only option B matches the full structure.",
+    "hint": "Match the disjunction, the two conditional predictions, and the missing sign.",
+    "tags": [
+      "critical_reasoning"
+    ],
+    "estimatedTimeSeconds": 90,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-049",
+    "category": "Critical Reasoning",
+    "topic": "Boldface Roles",
+    "difficulty": "Medium",
+    "question": "**Sales of the new model rose 25% in its first quarter.** Industry analysts therefore expect the company's annual revenue to increase. **This expectation assumes that sales will not fall in the remaining quarters.** Which option best describes the roles of the two bolded portions?",
+    "options": [
+      "The first is the main conclusion; the second is evidence supporting it.",
+      "The first is evidence; the second is an assumption on which the conclusion depends.",
+      "Both are premises supporting a conclusion that is not stated.",
+      "The first is an assumption; the second is the main conclusion."
+    ],
+    "correctIndex": 1,
+    "explanation": "The first bold portion reports a sales increase and supports the analysts' expectation, so it is evidence. The conclusion is that annual revenue will increase. The second bold portion states a condition that must hold for that expectation to follow, so it is an assumption. Option B correctly identifies the evidence-to-assumption structure.",
+    "hint": "Identify the conclusion first, then ask which bold portion supports it and which one it depends on.",
+    "tags": [
+      "critical-reasoning",
+      "boldface"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-050",
+    "category": "Critical Reasoning",
+    "topic": "Boldface Roles",
+    "difficulty": "Medium",
+    "question": "**The city's new bike lanes reduced cycling accidents by 18%.** Some residents argue that the lanes should therefore be extended. **However, the accident reduction may reflect a simultaneous drop in overall traffic.** Which option best describes the roles of the two bolded portions?",
+    "options": [
+      "The first is evidence for the residents' conclusion; the second is a consideration that weakens it.",
+      "The first is the residents' conclusion; the second is evidence supporting it.",
+      "Both are evidence for the same conclusion.",
+      "The first is an assumption; the second is the main conclusion."
+    ],
+    "correctIndex": 0,
+    "explanation": "The residents conclude that the lanes should be extended. The first bold portion supplies the accident reduction as evidence for that recommendation. The second bold portion offers an alternative explanation for the reduction, which weakens the case for extending the lanes. Option A is correct.",
+    "hint": "Separate the recommendation from the evidence offered for it.",
+    "tags": [
+      "critical-reasoning",
+      "boldface"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-051",
+    "category": "Critical Reasoning",
+    "topic": "Boldface Roles",
+    "difficulty": "Hard",
+    "question": "**The company's profits fell sharply after it raised prices.** The board concludes that the price rise caused the decline. **But a major supplier also raised its prices in the same month.** Which option best describes the roles of the two bolded portions?",
+    "options": [
+      "The first is the board's conclusion; the second is evidence supporting it.",
+      "The first is evidence for the board's conclusion; the second offers an alternative explanation.",
+      "Both are assumptions that the board relies on.",
+      "The first is a counterexample; the second is the conclusion."
+    ],
+    "correctIndex": 1,
+    "explanation": "The board's conclusion is that the price rise caused the profit decline. The first bold portion is the observed timing that supports that conclusion. The second bold portion introduces another change in the same month, which could explain the decline and therefore weakens the board's causal claim. Option B is correct.",
+    "hint": "Ask whether the second bold portion supports the conclusion or competes with it.",
+    "tags": [
+      "critical-reasoning",
+      "boldface"
+    ],
+    "estimatedTimeSeconds": 65,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-052",
+    "category": "Critical Reasoning",
+    "topic": "Boldface Roles",
+    "difficulty": "Hard",
+    "question": "**Most employees who completed the training reported higher confidence.** Management concludes that the training improves performance. **Yet confidence is not the same as measurable performance.** Which option best describes the roles of the two bolded portions?",
+    "options": [
+      "The first is evidence for management's conclusion; the second challenges the link between that evidence and the conclusion.",
+      "The first is management's conclusion; the second is evidence supporting it.",
+      "Both are evidence for the same conclusion.",
+      "The first is an assumption; the second is a counterexample to it."
+    ],
+    "correctIndex": 0,
+    "explanation": "The first bold portion is offered as evidence that the training works. The conclusion is that the training improves performance. The second bold portion points out that the evidence measures confidence, not performance, so it undermines the inference from the evidence to the conclusion. Option A is correct.",
+    "hint": "Notice the gap between what was measured and what was concluded.",
+    "tags": [
+      "critical-reasoning",
+      "boldface"
+    ],
+    "estimatedTimeSeconds": 65,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-053",
+    "category": "Critical Reasoning",
+    "topic": "Method of Reasoning",
+    "difficulty": "Easy",
+    "question": "Every previous software release by this team has passed security review. Therefore the next release will probably pass too. Which option best describes the method of reasoning?",
+    "options": [
+      "It argues from a series of past cases to a probabilistic prediction.",
+      "It eliminates alternatives until only one remains.",
+      "It appeals to an expert's authority.",
+      "It assumes what it sets out to prove."
+    ],
+    "correctIndex": 0,
+    "explanation": "The argument uses a consistent pattern in past releases to predict the next one, while allowing that the prediction is only probable. That is inductive reasoning from past cases. It does not eliminate alternatives, cite an authority, or beg the question.",
+    "hint": "Ask what the evidence is and how it is being used.",
+    "tags": [
+      "critical-reasoning",
+      "method"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-054",
+    "category": "Critical Reasoning",
+    "topic": "Method of Reasoning",
+    "difficulty": "Medium",
+    "question": "If the factory is expanding, then demand must be rising. Demand is not rising. Therefore the factory is not expanding. Which option best describes the method of reasoning?",
+    "options": [
+      "Affirming the consequent",
+      "Denying the antecedent",
+      "Modus tollens",
+      "Circular reasoning"
+    ],
+    "correctIndex": 2,
+    "explanation": "The argument has the form: if P then Q; not Q; therefore not P. That is modus tollens, a valid form of reasoning. Affirming the consequent would reason from Q to P, and denying the antecedent would reason from not P to not Q.",
+    "hint": "Write the argument as 'if P then Q' and label the second premise.",
+    "tags": [
+      "critical-reasoning",
+      "method"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-055",
+    "category": "Critical Reasoning",
+    "topic": "Method of Reasoning",
+    "difficulty": "Medium",
+    "question": "Either the server failed or the network failed. The server did not fail. Therefore the network failed. Which option best describes the method of reasoning?",
+    "options": [
+      "Hasty generalisation",
+      "Disjunctive syllogism",
+      "False dilemma",
+      "Straw man"
+    ],
+    "correctIndex": 1,
+    "explanation": "The argument starts with a disjunction, rules out one branch, and concludes the other. That is a disjunctive syllogism. It is not a false dilemma because the disjunction is given as a premise rather than manufactured to limit the options.",
+    "hint": "Two alternatives are stated; one is eliminated.",
+    "tags": [
+      "critical-reasoning",
+      "method"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "CRT-056",
+    "category": "Critical Reasoning",
+    "topic": "Method of Reasoning",
+    "difficulty": "Hard",
+    "question": "We should not adopt the new billing system. After all, its designer has never worked in healthcare. Which option best describes the method of reasoning?",
+    "options": [
+      "Appeal to ignorance",
+      "False analogy",
+      "Slippery slope",
+      "Ad hominem"
+    ],
+    "correctIndex": 3,
+    "explanation": "The argument attacks the designer's background rather than evaluating the billing system itself. That is an ad hominem move. It does not appeal to ignorance, draw an analogy, or claim that one step will lead to a chain of bad consequences.",
+    "hint": "Ask whether the evidence addresses the proposal or the person behind it.",
+    "tags": [
+      "critical-reasoning",
+      "method"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  }
+]

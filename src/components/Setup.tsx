@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { CATEGORY_SHORT_LABELS } from '../lib/labels'
 import { filterQuestions, topicsFor } from '../lib/questions'
 import {
   CATEGORIES,
@@ -16,6 +17,10 @@ const CATEGORY_OPTIONS: (Category | 'All')[] = ['All', ...CATEGORIES]
 const DIFFICULTY_OPTIONS: (Difficulty | 'Any')[] = ['Any', ...DIFFICULTIES]
 const YES_NO_OPTIONS: Either<YesNo>[] = ['Either', 'Yes', 'No']
 const COUNT_OPTIONS = [5, 10, 15, 20]
+
+function categoryLabel(value: Category | 'All'): string {
+  return value === 'All' ? 'All' : CATEGORY_SHORT_LABELS[value]
+}
 
 interface SetupProps {
   initialCategory: Category | 'All'
@@ -39,6 +44,7 @@ export function Setup({ initialCategory, stats, onStart, onCancel }: SetupProps)
 
   const update = (patch: Partial<Filters>) => setFilters((current) => ({ ...current, ...patch }))
 
+  const isPsychometric = filters.category === 'Psychometric Practice'
   const topics = topicsFor(filters.category)
   const pool = filterQuestions(filters, stats)
   const available = pool.length
@@ -64,8 +70,25 @@ export function Setup({ initialCategory, stats, onStart, onCancel }: SetupProps)
           label="Category"
           value={filters.category}
           options={CATEGORY_OPTIONS}
-          onChange={(category) => update({ category, topic: 'All' })}
+          formatOption={categoryLabel}
+          onChange={(category) =>
+            update({
+              category,
+              topic: 'All',
+              ...(category === 'Psychometric Practice'
+                ? { onlyIncorrect: false, paper: 'Either', calculator: 'Either' }
+                : {}),
+            })
+          }
         />
+
+        {isPsychometric && (
+          <div className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm leading-relaxed text-amber-900">
+            <span className="font-semibold">Self-awareness practice. </span>
+            Situational-judgement items have a most-effective response; behavioural preferences have no right answer
+            and are not scored. This is not a diagnosis or an official OPQ32 result.
+          </div>
+        )}
 
         <div className="grid gap-5 sm:grid-cols-2">
           <label className="block">
@@ -92,35 +115,39 @@ export function Setup({ initialCategory, stats, onStart, onCancel }: SetupProps)
           />
         </div>
 
-        <div className="grid gap-5 sm:grid-cols-2">
-          <Segmented
-            label="Paper allowed"
-            value={filters.paper}
-            options={YES_NO_OPTIONS}
-            onChange={(paper) => update({ paper })}
-          />
-          <Segmented
-            label="Calculator allowed"
-            value={filters.calculator}
-            options={YES_NO_OPTIONS}
-            onChange={(calculator) => update({ calculator })}
-          />
-        </div>
+        {!isPsychometric && (
+          <>
+            <div className="grid gap-5 sm:grid-cols-2">
+              <Segmented
+                label="Paper allowed"
+                value={filters.paper}
+                options={YES_NO_OPTIONS}
+                onChange={(paper) => update({ paper })}
+              />
+              <Segmented
+                label="Calculator allowed"
+                value={filters.calculator}
+                options={YES_NO_OPTIONS}
+                onChange={(calculator) => update({ calculator })}
+              />
+            </div>
 
-        <label className="flex cursor-pointer items-center justify-between gap-4 rounded-xl border border-stone-200 px-4 py-3">
-          <span>
-            <span className="block text-sm font-medium">Only questions I got wrong</span>
-            <span className="mt-0.5 block text-xs text-stone-500">
-              Uses your most recent answer for each question.
-            </span>
-          </span>
-          <input
-            type="checkbox"
-            checked={filters.onlyIncorrect}
-            onChange={(event) => update({ onlyIncorrect: event.target.checked })}
-            className="size-5 shrink-0 accent-indigo-600"
-          />
-        </label>
+            <label className="flex cursor-pointer items-center justify-between gap-4 rounded-xl border border-stone-200 px-4 py-3">
+              <span>
+                <span className="block text-sm font-medium">Only questions I got wrong</span>
+                <span className="mt-0.5 block text-xs text-stone-500">
+                  Uses your most recent answer for each question.
+                </span>
+              </span>
+              <input
+                type="checkbox"
+                checked={filters.onlyIncorrect}
+                onChange={(event) => update({ onlyIncorrect: event.target.checked })}
+                className="size-5 shrink-0 accent-indigo-600"
+              />
+            </label>
+          </>
+        )}
       </Card>
 
       <Card className="space-y-5 p-4 sm:p-6">

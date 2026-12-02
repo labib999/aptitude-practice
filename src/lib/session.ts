@@ -35,35 +35,48 @@ export function sessionQuestions(session: Session): Question[] {
 }
 
 export interface SessionResult {
+  /** Number of objectively scored answers (MCQ and situational judgement). */
   total: number
   correct: number
   accuracy: number
   seconds: number
+  answered: number
   incorrect: { question: Question; answer: SessionAnswer }[]
   correctList: { question: Question; answer: SessionAnswer }[]
+  /** Behavioural-preference answers. These are reflected on, not scored. */
+  reflections: { question: Question; answer: SessionAnswer }[]
 }
 
 export function getResult(session: Session): SessionResult {
   const incorrect: SessionResult['incorrect'] = []
   const correctList: SessionResult['correctList'] = []
+  const reflections: SessionResult['reflections'] = []
   let seconds = 0
 
   for (const answer of session.answers) {
     const question = questionById.get(answer.questionId)
     if (!question) continue
     seconds += answer.seconds
+
+    if (question.kind === 'preference') {
+      reflections.push({ question, answer })
+      continue
+    }
+
     if (answer.correct) correctList.push({ question, answer })
     else incorrect.push({ question, answer })
   }
 
-  const total = session.answers.length
+  const total = correctList.length + incorrect.length
   return {
     total,
     correct: correctList.length,
     accuracy: total > 0 ? Math.round((correctList.length / total) * 100) : 0,
     seconds,
+    answered: session.answers.length,
     incorrect,
     correctList,
+    reflections,
   }
 }
 

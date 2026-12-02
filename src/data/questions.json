@@ -1,7 +1,7 @@
 [
   {
     "id": "num-percent-01",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Percentages",
     "difficulty": "Easy",
     "question": "A jacket is priced at $80. It is reduced by 25% in a sale. What is the sale price?",
@@ -25,7 +25,7 @@
   },
   {
     "id": "num-average-01",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Averages",
     "difficulty": "Easy",
     "question": "The average of five numbers is 12. Four of the numbers are 8, 10, 14 and 15. What is the fifth number?",
@@ -48,7 +48,7 @@
   },
   {
     "id": "num-speed-01",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Speed & Distance",
     "difficulty": "Medium",
     "question": "A train travels 240 km in 3 hours. It then travels a further 150 km in 2 hours. What is its average speed for the whole journey?",
@@ -72,7 +72,7 @@
   },
   {
     "id": "num-profit-01",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Profit & Loss",
     "difficulty": "Medium",
     "question": "A shop buys an item for $45 and sells it for $54. What is the percentage profit?",
@@ -95,7 +95,7 @@
   },
   {
     "id": "num-ratio-01",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Ratios",
     "difficulty": "Hard",
     "question": "The ratio of men to women in a room is 3:5. If 12 men leave and 12 women join, the ratio becomes 1:3. How many people were in the room originally?",
@@ -118,7 +118,7 @@
   },
   {
     "id": "NUM-PER-001",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Percentages",
     "difficulty": "Easy",
     "question": "A company's quarterly cloud hosting bill is $400 and increases by 15% next quarter. What is the new quarterly bill?",
@@ -142,7 +142,7 @@
   },
   {
     "id": "NUM-RAT-002",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Ratios",
     "difficulty": "Easy",
     "question": "A software delivery squad of 24 engineers has a junior-to-senior ratio of 3:1. How many senior engineers are on the squad?",
@@ -166,7 +166,7 @@
   },
   {
     "id": "NUM-SEQ-003",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Number Series",
     "difficulty": "Easy",
     "question": "Average daily API latency in milliseconds over five consecutive days follows this sequence: 120, 135, 150, 165, ?. What is the fifth value?",
@@ -190,7 +190,7 @@
   },
   {
     "id": "NUM-AVG-004",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Averages",
     "difficulty": "Medium",
     "question": "A sales manager closed 5 enterprise deals averaging $40,000 each and 15 SMB deals averaging $8,000 each. What is the weighted average deal size across all 20 deals?",
@@ -214,7 +214,7 @@
   },
   {
     "id": "NUM-PLD-005",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Profit & Loss",
     "difficulty": "Medium",
     "question": "An office supply retailer buys ergonomic chairs at a cost of $80 each and sets a list price with a 25% markup. During a promotion, it applies a 10% discount to the list price. What is the profit per chair?",
@@ -238,7 +238,7 @@
   },
   {
     "id": "NUM-SCI-006",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Interest & Investments",
     "difficulty": "Medium",
     "question": "A firm places $10,000 into a corporate savings note earning 6% simple interest per year. How much total interest does the note earn in 2.5 years?",
@@ -262,7 +262,7 @@
   },
   {
     "id": "NUM-STW-007",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Speed & Distance",
     "difficulty": "Medium",
     "question": "Two data analysts working together can reconcile a ledger in 6 hours. Analyst A working alone takes 10 hours. How many hours would Analyst B take working alone?",
@@ -286,7 +286,7 @@
   },
   {
     "id": "NUM-BDC-008",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Profit & Loss",
     "difficulty": "Medium",
     "question": "A regional branch recorded revenue of $250,000 in Q1 and $300,000 in Q2. Operating expenses were 60% of revenue in Q1 and 55% of revenue in Q2. By how much did operating profit increase from Q1 to Q2?",
@@ -310,7 +310,7 @@
   },
   {
     "id": "NUM-PER-009",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Percentages",
     "difficulty": "Medium",
     "question": "After a 20% budget reduction, a marketing department's annual budget is $192,000. What was the original budget before the reduction?",
@@ -334,7 +334,7 @@
   },
   {
     "id": "NUM-RAT-010",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Ratios",
     "difficulty": "Medium",
     "question": "A distribution center divides 24,000 square feet of storage space among Electronics, Apparel, and Home Goods in the ratio 3:4:5. How many square feet are allocated to Apparel?",
@@ -358,7 +358,7 @@
   },
   {
     "id": "NUM-SEQ-011",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Weekly trial sign-ups for a new tool follow this sequence: 40, 80, 70, 140, 130, ?. What is the next number in the sequence?",
@@ -382,7 +382,7 @@
   },
   {
     "id": "NUM-SCI-012",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Interest & Investments",
     "difficulty": "Hard",
     "question": "A treasury team deposits $50,000 into an account earning 8% annual interest compounded semi-annually. What is the total value of the investment after 1 year?",
@@ -406,7 +406,7 @@
   },
   {
     "id": "NUM-STW-013",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Speed & Distance",
     "difficulty": "Hard",
     "question": "A courier van drives 120 km from a warehouse to a client site at 60 km/h and returns along the same 120 km route at 40 km/h. What is the van's average speed for the entire round trip?",
@@ -430,7 +430,7 @@
   },
   {
     "id": "NUM-AVG-014",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Averages",
     "difficulty": "Hard",
     "question": "Across 200 support tickets resolved in a week, the overall average resolution time is 12 minutes. Two senior agents resolved 40 of those tickets at an average of 7 minutes each. What is the average resolution time for the remaining 160 tickets?",
@@ -454,7 +454,7 @@
   },
   {
     "id": "NUM-BDC-015",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Percentages",
     "difficulty": "Hard",
     "question": "A subscription business starts the month with 1,000 active customers paying $50/month. During the month, 8% of existing customers cancel, and 120 new customers join at the same $50/month price. What is the net percentage change in monthly recurring revenue (MRR)?",
@@ -478,7 +478,7 @@
   },
   {
     "id": "NUM-PCT-101",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Percentages",
     "difficulty": "Easy",
     "question": "A retail company increases the price of a standard product from $80 to $96. What is the percentage increase in the product's price?",
@@ -501,7 +501,7 @@
   },
   {
     "id": "NUM-AVG-101",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Averages",
     "difficulty": "Easy",
     "question": "A sales representative closed deals worth $120,000, $150,000, $90,000, and $180,000 across four consecutive quarters. What was the average deal size per quarter?",
@@ -524,7 +524,7 @@
   },
   {
     "id": "NUM-RAT-101",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Ratios",
     "difficulty": "Easy",
     "question": "A startup allocates its marketing budget between digital advertising and influencer marketing in the ratio of 5:3. If the total marketing budget is $40,000, how much money is allocated to digital advertising?",
@@ -547,7 +547,7 @@
   },
   {
     "id": "NUM-PLD-101",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Profit & Loss",
     "difficulty": "Medium",
     "question": "A wholesaler offers a trade discount of 20% on a list price of $500, followed by a cash discount of 5% on prompt payment of the net price. What is the final price paid by a customer who pays cash?",
@@ -570,7 +570,7 @@
   },
   {
     "id": "NUM-INT-101",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Interest & Investments",
     "difficulty": "Medium",
     "question": "An investor deposits $10,000 into a fixed-deposit account earning 8% per annum compound interest, compounded annually. What is the total interest earned at the end of 2 years?",
@@ -593,7 +593,7 @@
   },
   {
     "id": "NUM-STW-101",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Speed & Distance",
     "difficulty": "Medium",
     "question": "Machine A can assemble 120 units per hour, while Machine B can assemble 180 units per hour. Working together simultaneously, how long will it take both machines to produce a total of 900 units?",
@@ -616,7 +616,7 @@
   },
   {
     "id": "NUM-SEQ-101",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "What is the next number in the following sequence: 4, 11, 25, 53, 109, ?",
@@ -639,7 +639,7 @@
   },
   {
     "id": "NUM-BUS-101",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Profit & Loss",
     "difficulty": "Medium",
     "question": "A software enterprise has fixed monthly operating costs of $45,000. Each active user subscription yields $50 in monthly revenue, with direct variable hosting costs of $10 per subscription. How many active monthly subscriptions are required to reach break-even?",
@@ -662,7 +662,7 @@
   },
   {
     "id": "NUM-AVG-102",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Averages",
     "difficulty": "Medium",
     "question": "A company employs 60 junior staff earning an average annual salary of $40,000 and 40 senior staff earning an average annual salary of $90,000. What is the overall average annual salary across all 100 employees?",
@@ -685,7 +685,7 @@
   },
   {
     "id": "NUM-PCT-102",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Percentages",
     "difficulty": "Medium",
     "question": "In a corporate office of 600 employees, 45% are remote workers. If 20% of the remote workers and 10% of the non-remote workers are independent contractors, what is the total number of independent contractors in the company?",
@@ -708,7 +708,7 @@
   },
   {
     "id": "NUM-PLD-102",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Profit & Loss",
     "difficulty": "Medium",
     "question": "A retailer sells a high-end laptop at a 15% discount off its marked price and still achieves a profit of 20% on the cost price. If the cost price of the laptop is $680, what was its marked price?",
@@ -731,7 +731,7 @@
   },
   {
     "id": "NUM-STW-102",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Speed & Distance",
     "difficulty": "Hard",
     "question": "Worker A can complete a project alone in 12 days, while Worker B can complete it alone in 15 days. A and B work together for 4 days, after which A leaves. Worker C joins B, and together B and C complete the remaining work in 3 days. How many days would Worker C take to complete the entire project working alone?",
@@ -754,7 +754,7 @@
   },
   {
     "id": "NUM-BUS-102",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Percentages",
     "difficulty": "Hard",
     "question": "A logistics firm's total fuel expenditure in Year 1 was $200,000 when the price of fuel was $4.00 per gallon. In Year 2, the price per gallon increased by 25%, but fuel consumption decreased by 10% due to route efficiency. What was the percentage change in total fuel expenditure from Year 1 to Year 2?",
@@ -777,7 +777,7 @@
   },
   {
     "id": "NUM-INT-102",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Interest & Investments",
     "difficulty": "Hard",
     "question": "An investment fund allocates $500,000 across two assets, X and Y. Asset X yields a simple interest rate of 10% per annum, while Asset Y yields a compound interest rate of 10% per annum compounded annually. If $200,000 is placed in Asset X and $300,000 in Asset Y, what is the combined total interest earned from both assets after 2 years?",
@@ -800,7 +800,7 @@
   },
   {
     "id": "NUM-RAT-102",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Ratios",
     "difficulty": "Hard",
     "question": "Partners A, B, and C invest capital in a joint business in the ratio 2:3:5. After 6 months, partner A doubles their capital investment, while B and C make no changes. If the total annual profit of $220,000 is shared in proportion to capital invested multiplied by time (in months), what is partner A's share of the profit?",
@@ -823,7 +823,7 @@
   },
   {
     "id": "NUM-PCT-201",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Percentages",
     "difficulty": "Easy",
     "question": "A retail boutique increased the selling price of a luxury handbag from $120 to $150. What was the percentage increase in price?",
@@ -846,7 +846,7 @@
   },
   {
     "id": "NUM-RAT-201",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Ratios",
     "difficulty": "Easy",
     "question": "The ratio of male to female software engineers at a technology firm is 5:3. If there are 40 male software engineers, how many female software engineers are there?",
@@ -869,7 +869,7 @@
   },
   {
     "id": "NUM-AVG-201",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Averages",
     "difficulty": "Easy",
     "question": "A business consultant recorded monthly sales revenues of $12,000, $15,000, $18,000, and $11,000 over four consecutive months. What was the average monthly revenue?",
@@ -892,7 +892,7 @@
   },
   {
     "id": "NUM-PLD-201",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Profit & Loss",
     "difficulty": "Medium",
     "question": "A wholesaler buys a laptop for $800. He marks up the price by 40% and subsequently offers a 15% discount on the marked price to corporate clients. What is his net profit per laptop?",
@@ -915,7 +915,7 @@
   },
   {
     "id": "NUM-STW-201",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Speed & Distance",
     "difficulty": "Medium",
     "question": "Worker A can complete a software audit in 12 hours, whereas Worker B can complete the same audit in 6 hours. Working together at their respective constant rates, how many hours will it take them to complete the audit?",
@@ -938,7 +938,7 @@
   },
   {
     "id": "NUM-PCT-202",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Percentages",
     "difficulty": "Medium",
     "question": "A firm's quarterly revenue decreased by 20% in Q1 relative to Q4 of the previous year, but then increased by 25% in Q2 relative to Q1. What was the net percentage change in revenue from Q4 to Q2?",
@@ -961,7 +961,7 @@
   },
   {
     "id": "NUM-RAT-202",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Ratios",
     "difficulty": "Medium",
     "question": "Three partners, X, Y, and Z, share annual company profits in the ratio 2:3:5. If partner Z receives $45,000 more than partner X, what is the total profit generated by the company?",
@@ -984,7 +984,7 @@
   },
   {
     "id": "NUM-AVG-202",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Averages",
     "difficulty": "Medium",
     "question": "The average annual salary of 15 junior analysts is $40,000. When 5 senior analysts join the team, the overall average annual salary for all 20 employees increases to $50,000. What is the average annual salary of the 5 senior analysts?",
@@ -1007,7 +1007,7 @@
   },
   {
     "id": "NUM-PLD-202",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Profit & Loss",
     "difficulty": "Medium",
     "question": "A manufacturer sells a product to a distributor at a 20% profit. The distributor then sells it to a retailer at a 10% profit. If the retailer pays $396 for the product, what was the manufacturer's original cost price?",
@@ -1030,7 +1030,7 @@
   },
   {
     "id": "NUM-SCI-202",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Interest & Investments",
     "difficulty": "Hard",
     "question": "The difference between compound interest (compounded annually) and simple interest earned on a principal sum at 10% per annum for 3 years is $186. What is the principal sum?",
@@ -1053,7 +1053,7 @@
   },
   {
     "id": "NUM-STW-202",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Speed & Distance",
     "difficulty": "Hard",
     "question": "Two delivery vans start simultaneously from City A and City B, driving toward each other along a straight highway. Van 1 drives from A to B at 60 km/h, while Van 2 drives from B to A at 40 km/h. If City A and City B are 300 km apart, and Van 1 suffers a 30-minute breakdown before the vans meet, at what distance from City A will the two vans meet?",
@@ -1076,7 +1076,7 @@
   },
   {
     "id": "NUM-SEQ-202",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Number Series",
     "difficulty": "Hard",
     "question": "Which number completes the sequence: 7, 16, 41, 90, 171, ?",
@@ -1099,7 +1099,7 @@
   },
   {
     "id": "NUM-AVG-203",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Averages",
     "difficulty": "Hard",
     "question": "In a corporate branch of 50 employees, the average age of male employees is 38 years and the average age of female employees is 32 years. If the combined average age of all 50 employees is 35.6 years, how many female employees work at this branch?",
@@ -1122,7 +1122,7 @@
   },
   {
     "id": "NUM-SEQ-201",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Number Series",
     "difficulty": "Easy",
     "question": "Identify the next number in the following sequence representing monthly customer registrations: 14, 21, 35, 56, 84, ?",
@@ -1145,7 +1145,7 @@
   },
   {
     "id": "NUM-RAT-203",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Ratios",
     "difficulty": "Easy",
     "question": "A marketing department splits a campaign budget of $48,000 between digital ads and print ads in the ratio 5:3. How much money is allocated specifically to digital ads?",
@@ -1168,7 +1168,7 @@
   },
   {
     "id": "NUM-SCI-203",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Interest & Investments",
     "difficulty": "Medium",
     "question": "A business loan of $50,000 yields $5,000 in simple interest over a 2-year term. If the same principal were invested for 2 years at the same annual interest rate compounded annually, how much additional interest would be earned?",
@@ -1191,7 +1191,7 @@
   },
   {
     "id": "NUM-SEQ-203",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the missing number in the sequence tracking operational defect counts: 120, 114, 102, 84, 60, ?",
@@ -1214,7 +1214,7 @@
   },
   {
     "id": "NUM-RAT-204",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Ratios",
     "difficulty": "Medium",
     "question": "A chemical solution weighing 200 kg contains Polymer A and Polymer B in a ratio of 7:3. How many kilograms of Polymer B must be added to alter the ratio of Polymer A to Polymer B to 7:5?",
@@ -1237,7 +1237,7 @@
   },
   {
     "id": "NUM-STW-203",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Speed & Distance",
     "difficulty": "Medium",
     "question": "Server X can process a dataset batch in 40 minutes, while Server Y takes 60 minutes for the same batch. If Server X runs alone for 15 minutes and then Server Y is added to work alongside Server X, how many total minutes will it take to complete the dataset batch?",
@@ -1260,7 +1260,7 @@
   },
   {
     "id": "NUM-AVG-204",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Averages",
     "difficulty": "Medium",
     "question": "An executive evaluation combines Strategy (weighted 40%), Execution (weighted 40%), and Leadership (weighted 20%). If a manager scores 85 in Strategy and 75 in Leadership, what minimum score must they achieve in Execution to reach an overall weighted average score of 83?",
@@ -1283,7 +1283,7 @@
   },
   {
     "id": "NUM-PCT-203",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Percentages",
     "difficulty": "Medium",
     "question": "A software provider increases its annual enterprise subscription price by 15%. Due to price sensitivity, the total number of enterprise subscribers declines by 10%. By what net percentage does the company's total subscription revenue change?",
@@ -1306,7 +1306,7 @@
   },
   {
     "id": "NUM-SCI-204",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Interest & Investments",
     "difficulty": "Hard",
     "question": "A business fund considers two $200,000 investment options for a 3-year term. Option A offers simple interest at 10% per annum. Option B offers 9% annual interest compounded annually. What is the difference in total interest earned between Option A and Option B at the end of 3 years?",
@@ -1329,7 +1329,7 @@
   },
   {
     "id": "NUM-SEQ-204",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Number Series",
     "difficulty": "Hard",
     "question": "Find the next value in the quarterly expenditure sequence: 2, 5, 14, 41, 122, ?",
@@ -1352,7 +1352,7 @@
   },
   {
     "id": "NUM-STW-204",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Speed & Distance",
     "difficulty": "Hard",
     "question": "Truck A leaves Warehouse East driving toward Warehouse West at a constant speed of 70 km/h. Exactly 30 minutes later, Truck B leaves Warehouse West driving toward Warehouse East at a constant speed of 90 km/h. If the distance between the warehouses is 355 km, how far from Warehouse East will the two trucks meet?",
@@ -1375,7 +1375,7 @@
   },
   {
     "id": "NUM-PLD-203",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Profit & Loss",
     "difficulty": "Hard",
     "question": "A manufacturer produces an industrial unit at a cost of $600. The manufacturer offers a trade discount of 25% off the catalog list price to distributors, while securing a net profit margin of 25% on the manufacturing cost. What catalog list price must be established?",
@@ -1399,7 +1399,7 @@
   },
   {
     "id": "NUM-SCI-205",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Interest & Investments",
     "difficulty": "Easy",
     "question": "An investor deposits $8,000 into a fixed-income account offering a simple interest rate of 5.5% per annum. What is the total interest accrued at the end of 4 years?",
@@ -1422,7 +1422,7 @@
   },
   {
     "id": "NUM-SCI-206",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Interest & Investments",
     "difficulty": "Medium",
     "question": "A capital sum of $20,000 is invested at an annual interest rate of 8% compounded semi-annually. What is the total compound interest earned at the end of 1.5 years?",
@@ -1445,7 +1445,7 @@
   },
   {
     "id": "NUM-SCI-207",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Interest & Investments",
     "difficulty": "Medium",
     "question": "An investment fund grows to $14,520 at the end of 2 years when compounded annually at a rate of 10% per annum. What was the initial principal amount invested?",
@@ -1468,7 +1468,7 @@
   },
   {
     "id": "NUM-SCI-208",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Interest & Investments",
     "difficulty": "Hard",
     "question": "A corporate treasury invests a total principal of $100,000 split across two financial instruments. Instrument A yields simple interest at 6% per annum, while Instrument B yields simple interest at 9% per annum. If the total annual interest earned from both instruments combined is $7,800, how much principal was invested in Instrument B?",
@@ -1492,7 +1492,7 @@
   },
   {
     "id": "NUM-SEQ-205",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Number Series",
     "difficulty": "Easy",
     "question": "What is the next number in the following sequence tracking weekly output units: 15, 23, 33, 45, 59, ?",
@@ -1515,7 +1515,7 @@
   },
   {
     "id": "NUM-SEQ-206",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Identify the missing number in the following corporate growth sequence: 3, 7, 19, 55, 163, ?",
@@ -1538,7 +1538,7 @@
   },
   {
     "id": "NUM-SEQ-208",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Number Series",
     "difficulty": "Hard",
     "question": "Which number logically completes the series: 6, 14, 36, 98, 276, ?",
@@ -1561,7 +1561,7 @@
   },
   {
     "id": "NUM-AVG-205",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Averages",
     "difficulty": "Easy",
     "question": "A software development team records weekly bug resolutions over 5 consecutive weeks: 24, 30, 18, 42, and 36. What is the average number of bugs resolved per week?",
@@ -1584,7 +1584,7 @@
   },
   {
     "id": "NUM-STW-205",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Speed & Distance",
     "difficulty": "Medium",
     "question": "A freight train traveling at a constant speed of 72 km/h completely passes a stationary cargo platform in 25 seconds. If the length of the cargo platform is 180 meters, what is the length of the freight train?",
@@ -1607,7 +1607,7 @@
   },
   {
     "id": "NUM-STW-206",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Speed & Distance",
     "difficulty": "Hard",
     "question": "Inlet Pipe A can fill a commercial water tank in 8 hours, and Inlet Pipe B can fill it in 12 hours. A drainage valve at the bottom can empty a full tank in 24 hours. If both inlet pipes and the drainage valve are left open simultaneously, how long will it take to fill an initially empty tank?",
@@ -1630,7 +1630,7 @@
   },
   {
     "id": "NUM-PLD-206",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Profit & Loss",
     "difficulty": "Hard",
     "question": "A commercial supplier sells two office printers for $1,200 each. On the first printer, the supplier makes a profit of 20%, while on the second printer, the supplier incurs a loss of 20%. What is the net financial outcome for the supplier across both transactions combined?",
@@ -1653,7 +1653,7 @@
   },
   {
     "id": "NUM-RAT-209",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Ratios",
     "difficulty": "Easy",
     "question": "In a corporate IT inventory, the ratio of desktop computers to laptops to tablets is 4 : 7 : 2. If the company owns 280 laptops, what is the total number of hardware devices in the inventory?",
@@ -1676,7 +1676,7 @@
   },
   {
     "id": "NUM-RAT-210",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Ratios",
     "difficulty": "Medium",
     "question": "Two venture capital funds, Alpha and Beta, originally held capital reserves in the ratio 3 : 5. After Fund Alpha received an additional capital injection of $40,000 and Fund Beta disbursed $20,000 for investments, the ratio of their reserves became 5 : 4. What was the initial capital reserve of Fund Alpha?",
@@ -1699,7 +1699,7 @@
   },
   {
     "id": "NUM-AVG-211",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Averages",
     "difficulty": "Hard",
     "question": "In a software test suite containing 40 individual modules, the average execution time of the first 25 modules is 18 seconds, and the average execution time of the last 20 modules is 24 seconds. If the overall average execution time for all 40 modules is 20 seconds, what is the average execution time of the 5 modules that overlap between both sets?",
@@ -1722,7 +1722,7 @@
   },
   {
     "id": "NUM-PLD-209",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Profit & Loss",
     "difficulty": "Easy",
     "question": "An office supplier bought a pre-owned industrial printer for $4,500 and paid $500 for transportation and maintenance. Due to market surplus, the supplier sold it at a loss of 12% on the total cost. What was the selling price?",
@@ -1745,7 +1745,7 @@
   },
   {
     "id": "NUM-RAT-211",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Ratios",
     "difficulty": "Medium",
     "question": "Alloy A consists of copper, zinc, and nickel in the ratio 5 : 3 : 2. Alloy B consists of copper and zinc in the ratio 4 : 1. If 20 kg of Alloy A is melted together with 10 kg of Alloy B, what is the ratio of copper to zinc in the resulting composite alloy?",
@@ -1768,7 +1768,7 @@
   },
   {
     "id": "NUM-RAT-212",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Ratios",
     "difficulty": "Hard",
     "question": "At an engineering firm, the ratio of managers to developers was initially 2 : 9. Following a corporate reorganization, 6 managers were promoted out of the department, and 12 new developers were hired. The ratio of managers to developers then became 1 : 6. How many developers were in the firm prior to the reorganization?",
@@ -1791,7 +1791,7 @@
   },
   {
     "id": "NUM-AVG-209",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Averages",
     "difficulty": "Easy",
     "question": "A logistics manager tracks the daily fuel consumption (in liters) of a delivery fleet across 5 business days: 140, 155, 135, 160, and 150. What is the mean daily fuel consumption of the fleet?",
@@ -1814,7 +1814,7 @@
   },
   {
     "id": "NUM-AVG-210",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Averages",
     "difficulty": "Medium",
     "question": "The mean evaluation score of 25 candidate portfolios was initially recorded as 72 points. During a quality audit, it was discovered that one portfolio score of 48 was incorrectly recorded as 84, and another portfolio score of 65 was misread as 56. What is the corrected mean score for the 25 portfolios?",
@@ -1837,7 +1837,7 @@
   },
   {
     "id": "NUM-PLD-210",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Profit & Loss",
     "difficulty": "Medium",
     "question": "A commercial hardware vendor sold two separate server racks for $720 each. On the first server rack, the vendor realized a profit of 20%, while on the second server rack, the vendor realized a profit of 50%. What was the vendor's total financial profit in dollars across both sales combined?",
@@ -1860,7 +1860,7 @@
   },
   {
     "id": "NUM-PLD-211",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Profit & Loss",
     "difficulty": "Hard",
     "question": "Wholesaler A offers consecutive trade discounts of 20% and 15% off the catalog list price of a generator. Wholesaler B offers a single trade discount of 30% off the exact same list price. If buying from Wholesaler A saves a contractor $500 compared to Wholesaler B, what is the catalog list price of the generator?",
@@ -1883,7 +1883,7 @@
   },
   {
     "id": "NUM-SEQ-209",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Identify the missing number in the following sequence tracking monthly operational metric thresholds: 4, 9, 25, 49, 121, 169, ?",
@@ -1906,7 +1906,7 @@
   },
   {
     "id": "NUM-SEQ-210",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Number Series",
     "difficulty": "Hard",
     "question": "Which number logically completes the following series representing quarterly customer support tickets: 5, 11, 24, 51, 106, ?",
@@ -1929,7 +1929,7 @@
   },
   {
     "id": "NUM-SCI-209",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Interest & Investments",
     "difficulty": "Medium",
     "question": "A corporate fund invests a principal sum for 2 years. In the first year, the investment yields an annual interest rate of 8% compounded annually. In the second year, the rate increases to 15% compounded annually. If total interest accrued over the 2-year period is $6,050, what was the initial principal sum invested?",
@@ -1952,7 +1952,7 @@
   },
   {
     "id": "NUM-STW-209",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Speed & Distance",
     "difficulty": "Medium",
     "question": "Senior Analyst A can complete a comprehensive risk assessment model in 15 hours, whereas Junior Analyst B takes 10 hours to complete the same model. Both analysts work together for 4 hours, after which Analyst B is reassigned. How many additional hours will Analyst A require to finish the remaining model alone?",
@@ -1975,7 +1975,7 @@
   },
   {
     "id": "NUM-PCT-209",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Percentages",
     "difficulty": "Medium",
     "question": "A production plant's monthly budget for raw material is given by unit price multiplied by quantity purchased. If unit market price increases by 25% and plant management reduces total purchase quantity by 20%, by what net percentage does total raw material expenditure change?",
@@ -1998,7 +1998,7 @@
   },
   {
     "id": "NUM-PCT-301",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Percentages",
     "difficulty": "Easy",
     "question": "A SaaS company increased its monthly recurring revenue (MRR) from $80,000 to $96,000 over one quarter. What was the percentage increase in MRR?",
@@ -2021,7 +2021,7 @@
   },
   {
     "id": "NUM-PCT-302",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Percentages",
     "difficulty": "Medium",
     "question": "An e-commerce retailer offered a 15% discount on an item during a flash sale. If a customer used an additional promo code for 10% off the discounted price and paid $306, what was the original price before any discounts?",
@@ -2044,7 +2044,7 @@
   },
   {
     "id": "NUM-PCT-303",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Percentages",
     "difficulty": "Medium",
     "question": "In a corporate division, 60% of employees are in technical roles and 40% are in non-technical roles. During a restructuring, technical roles increase by 15% while non-technical roles are reduced by 10%. What is the net percentage change in the overall headcount?",
@@ -2067,7 +2067,7 @@
   },
   {
     "id": "NUM-PCT-304",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Percentages",
     "difficulty": "Medium",
     "question": "A manufacturing plant produced 12,500 units in Q1. Output dropped by 8% in Q2 due to maintenance, but rebounded with a 12% increase in Q3 relative to Q2. How many units were produced in Q3?",
@@ -2090,7 +2090,7 @@
   },
   {
     "id": "NUM-PCT-305",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Percentages",
     "difficulty": "Hard",
     "question": "A company's original quarterly budget was split into Marketing (35%), R&D (25%), Operations (30%), and Reserve (10%). In the revised budget, Marketing increases by 20%, R&D decreases by 10%, and Operations increases by 15%. If the sum of the revised non-reserve allocations total $990,000, what was the total original overall budget (including Reserve)?",
@@ -2114,7 +2114,7 @@
   },
   {
     "id": "NUM-SEQ-301",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Number Series",
     "difficulty": "Easy",
     "question": "Identify the next number in the following operational performance metric sequence: 14, 21, 28, 35, 42, ?",
@@ -2137,7 +2137,7 @@
   },
   {
     "id": "NUM-SEQ-303",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Number Series",
     "difficulty": "Hard",
     "question": "Find the missing term in the monthly active user growth rate sequence: 3, 7, 18, 47, 123, ?",
@@ -2160,7 +2160,7 @@
   },
   {
     "id": "NUM-STW-301",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Speed & Distance",
     "difficulty": "Medium",
     "question": "Consultant A can complete a financial audit in 12 days, while Consultant B takes 18 days. Working together with an intern, all three complete the audit in 4 days. How many days would it take for the intern to complete the audit alone?",
@@ -2183,7 +2183,7 @@
   },
   {
     "id": "NUM-STW-302",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Speed & Distance",
     "difficulty": "Hard",
     "question": "A delivery truck travels from Warehouse A to Warehouse B at an average speed of 60 km/h. On the return trip along the exact same route, heavy traffic increases the travel time by 50%. What is the average speed of the truck for the entire round trip?",
@@ -2206,7 +2206,7 @@
   },
   {
     "id": "NUM-SCI-301",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Interest & Investments",
     "difficulty": "Easy",
     "question": "A company deposits $50,000 into a business savings account yielding simple interest at a rate of 6% per annum. What is the total interest earned after 3 years?",
@@ -2229,7 +2229,7 @@
   },
   {
     "id": "NUM-SCI-302",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Interest & Investments",
     "difficulty": "Medium",
     "question": "A venture firm invests $200,000 in a high-yield instrument compounding annually at a rate of 10% per annum. What will be the total value of the investment at the end of 3 years?",
@@ -2252,7 +2252,7 @@
   },
   {
     "id": "NUM-AVG-301",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Averages",
     "difficulty": "Medium",
     "question": "A retail chain has 5 stores with an average daily sales revenue of $12,000. When a 6th flagship store is opened, the overall average daily revenue across all 6 stores increases to $13,500. What is the daily sales revenue of the 6th store?",
@@ -2275,7 +2275,7 @@
   },
   {
     "id": "NUM-PLD-301",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Profit & Loss",
     "difficulty": "Hard",
     "question": "A wholesaler marks up the price of an article by 40% above cost price. During a clearance event, it is sold at a discount of 15% off the marked price. If the wholesaler makes a profit of $38 per unit, what was the original cost price?",
@@ -2299,7 +2299,7 @@
   },
   {
     "id": "NUM-RAT-301",
-    "category": "Numerical",
+    "category": "Numerical Reasoning",
     "topic": "Ratios",
     "difficulty": "Medium",
     "question": "In a tech firm, the ratio of developers to QA engineers is 5:2. After hiring 6 additional QA engineers, the ratio becomes 5:3. How many developers work at the firm?",

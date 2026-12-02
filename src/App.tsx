@@ -3,7 +3,7 @@ import { Home } from './components/Home'
 import { Quiz } from './components/Quiz'
 import { Results } from './components/Results'
 import { Setup } from './components/Setup'
-import { filterQuestions, mistakesFrom, questions } from './lib/questions'
+import { filterQuestions, mistakesFrom, questionById, questions } from './lib/questions'
 import { createSession, getResult, labelForFilters, recordAnswer } from './lib/session'
 import {
   loadHistory,
@@ -35,8 +35,9 @@ export default function App() {
   }
 
   function startQuickPractice() {
+    const coreQuestions = questions.filter((question) => question.category !== 'Psychometric Practice')
     begin(
-      createSession(questions, 10, stats, {
+      createSession(coreQuestions, 10, stats, {
         showTimer: true,
         filters: null,
         label: 'Quick practice',
@@ -82,9 +83,12 @@ export default function App() {
     setSession(updated)
     saveSession(updated)
 
-    const nextStats = recordAnswer(stats, answer.questionId, answer.correct)
-    setStats(nextStats)
-    saveStats(nextStats)
+    const question = questionById.get(answer.questionId)
+    if (question && question.kind !== 'preference') {
+      const nextStats = recordAnswer(stats, answer.questionId, answer.correct)
+      setStats(nextStats)
+      saveStats(nextStats)
+    }
   }
 
   function finishSession(target: Session, elapsedSeconds: number) {
@@ -95,6 +99,7 @@ export default function App() {
       total: result.total,
       correct: result.correct,
       label: finished.label,
+      reflections: result.reflections.length,
     }
     const nextHistory = [summary, ...history].slice(0, 20)
 

@@ -1,0 +1,6344 @@
+[
+  {
+    "id": "QNT-001",
+    "category": "Numerical Reasoning",
+    "topic": "Percentages",
+    "difficulty": "Medium",
+    "question": "A supplier offers two successive discounts of 20% and 10% on a list price. What single discount is equivalent to the two?",
+    "options": [
+      "32%",
+      "26%",
+      "28%",
+      "30%"
+    ],
+    "correctIndex": 2,
+    "explanation": "After 20% off, the price is 80% of list. The second discount takes 10% of that, leaving 0.80 x 0.90 = 0.72, or 72%. The equivalent single discount is 100% - 72% = 28%.",
+    "hint": "Multiply the two remaining fractions, then subtract from 100%.",
+    "tags": [
+      "successive_discounts",
+      "percentages"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-002",
+    "category": "Numerical Reasoning",
+    "topic": "Percentages",
+    "difficulty": "Easy",
+    "question": "A product's price is increased by 25% and then reduced by 20%. What is the net change from the original price?",
+    "options": [
+      "No change",
+      "10% increase",
+      "5% increase",
+      "5% decrease"
+    ],
+    "correctIndex": 0,
+    "explanation": "Let the original price be 100. A 25% increase gives 125. A 20% reduction gives 125 x 0.80 = 100, so the net change is zero.",
+    "hint": "Use 100 as the starting price and apply both changes in order.",
+    "tags": [
+      "successive_change",
+      "percentages"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-003",
+    "category": "Numerical Reasoning",
+    "topic": "Percentages",
+    "difficulty": "Medium",
+    "question": "A company's revenue rises by 15% while the number of units sold falls by 10%. What happens to revenue per unit?",
+    "options": [
+      "Increases by 3.5%",
+      "Increases by 5%",
+      "Decreases by about 27.8%",
+      "Increases by about 27.8%"
+    ],
+    "correctIndex": 3,
+    "explanation": "Revenue per unit = total revenue / units. The new value is 1.15 / 0.90 = 1.2778, so revenue per unit rises by about 27.8%. The 3.5% figure comes from incorrectly subtracting the percentages.",
+    "hint": "Price x quantity = revenue. Divide the revenue change by the quantity change.",
+    "tags": [
+      "percentage_change",
+      "revenue"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-004",
+    "category": "Numerical Reasoning",
+    "topic": "Percentages",
+    "difficulty": "Medium",
+    "question": "The population of a town increases by 10% in one year and then decreases by 10% the next year. What is the overall change?",
+    "options": [
+      "1% increase",
+      "2% decrease",
+      "1% decrease",
+      "No change"
+    ],
+    "correctIndex": 2,
+    "explanation": "Start at 100. After a 10% rise: 110. After a 10% fall: 110 x 0.90 = 99. The net change is a 1% decrease.",
+    "hint": "The second 10% is taken from the larger amount.",
+    "tags": [
+      "successive_change",
+      "percentages"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-005",
+    "category": "Numerical Reasoning",
+    "topic": "Percentages",
+    "difficulty": "Medium",
+    "question": "A retailer marks up an item by 60% and then offers a 25% discount on the marked price. What is the profit percentage on cost?",
+    "options": [
+      "15%",
+      "20%",
+      "25%",
+      "35%"
+    ],
+    "correctIndex": 1,
+    "explanation": "Take cost as 100. Marked price = 160. After a 25% discount, selling price = 160 x 0.75 = 120. Profit = 20 on cost 100, so 20%.",
+    "hint": "Use cost = 100 and track the marked price and selling price.",
+    "tags": [
+      "markup",
+      "discount",
+      "profit"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-006",
+    "category": "Numerical Reasoning",
+    "topic": "Percentages",
+    "difficulty": "Easy",
+    "question": "An item costs $400. It is marked up by 25% and then sold at a 10% discount on the marked price. What is the selling price?",
+    "options": [
+      "$460",
+      "$450",
+      "$440",
+      "$480"
+    ],
+    "correctIndex": 1,
+    "explanation": "Marked price = 400 x 1.25 = $500. Selling price = 500 x 0.90 = $450.",
+    "hint": "Apply the markup first, then the discount.",
+    "tags": [
+      "markup",
+      "discount"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-007",
+    "category": "Numerical Reasoning",
+    "topic": "Percentages",
+    "difficulty": "Easy",
+    "question": "After a 30% reduction, a laptop costs $210. What was its price before the reduction?",
+    "options": [
+      "$300",
+      "$273",
+      "$320",
+      "$280"
+    ],
+    "correctIndex": 0,
+    "explanation": "The sale price is 70% of the original. Original = 210 / 0.70 = $300.",
+    "hint": "The reduced price represents 70% of the original.",
+    "tags": [
+      "reverse_percentage",
+      "discount"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-008",
+    "category": "Numerical Reasoning",
+    "topic": "Percentages",
+    "difficulty": "Easy",
+    "question": "After a 15% increase, a monthly fee is $460. What was the fee before the increase?",
+    "options": [
+      "$400",
+      "$420",
+      "$410",
+      "$391"
+    ],
+    "correctIndex": 0,
+    "explanation": "The new fee is 115% of the old fee. Old fee = 460 / 1.15 = $400.",
+    "hint": "Divide by 1.15, not by 0.15.",
+    "tags": [
+      "reverse_percentage",
+      "increase"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-009",
+    "category": "Numerical Reasoning",
+    "topic": "Percentages",
+    "difficulty": "Medium",
+    "question": "Three successive discounts of 10%, 20% and 25% are applied to a list price. What is the total percentage discount?",
+    "options": [
+      "55%",
+      "50%",
+      "45%",
+      "46%"
+    ],
+    "correctIndex": 3,
+    "explanation": "The customer pays 0.90 x 0.80 x 0.75 = 0.54 of the list price. The discount is 1 - 0.54 = 0.46, or 46%.",
+    "hint": "Multiply the fractions paid, not the discounts.",
+    "tags": [
+      "successive_discounts",
+      "percentages"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-010",
+    "category": "Numerical Reasoning",
+    "topic": "Percentages",
+    "difficulty": "Medium",
+    "question": "A salary is increased by 20% and the new salary is then cut by 5%. What is the net percentage change from the original salary?",
+    "options": [
+      "10% increase",
+      "14% decrease",
+      "15% increase",
+      "14% increase"
+    ],
+    "correctIndex": 3,
+    "explanation": "Start at 100. After a 20% rise: 120. After a 5% cut: 120 x 0.95 = 114. The net change is a 14% increase.",
+    "hint": "Apply the percentage changes one after the other.",
+    "tags": [
+      "successive_change",
+      "salary"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-011",
+    "category": "Numerical Reasoning",
+    "topic": "Percentages",
+    "difficulty": "Medium",
+    "question": "A budget is cut by 25%. By what percentage must the reduced budget be increased to return to the original amount?",
+    "options": [
+      "30%",
+      "25%",
+      "33.33%",
+      "40%"
+    ],
+    "correctIndex": 2,
+    "explanation": "After a 25% cut, 75% remains. To return to 100%, the increase needed is 25/75 = 1/3 = 33.33%.",
+    "hint": "The increase is measured against the reduced amount, not the original.",
+    "tags": [
+      "reverse_percentage",
+      "budget"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-012",
+    "category": "Numerical Reasoning",
+    "topic": "Percentages",
+    "difficulty": "Medium",
+    "question": "In a company, 60% of employees are male. If 25% of male employees and 40% of female employees are engineers, what percentage of all employees are engineers?",
+    "options": [
+      "31%",
+      "29%",
+      "35%",
+      "32.5%"
+    ],
+    "correctIndex": 0,
+    "explanation": "Male engineers = 0.60 x 0.25 = 0.15. Female engineers = 0.40 x 0.40 = 0.16. Total = 0.31, or 31%.",
+    "hint": "Weight each group's engineering rate by its share of employees.",
+    "tags": [
+      "weighted_percentages",
+      "workforce"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-013",
+    "category": "Numerical Reasoning",
+    "topic": "Percentages",
+    "difficulty": "Easy",
+    "question": "A price is reduced by 20% to $640. What was the original price?",
+    "options": [
+      "$800",
+      "$850",
+      "$768",
+      "$820"
+    ],
+    "correctIndex": 0,
+    "explanation": "The reduced price is 80% of the original. Original = 640 / 0.80 = $800.",
+    "hint": "Divide the sale price by 0.80.",
+    "tags": [
+      "reverse_percentage",
+      "discount"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-014",
+    "category": "Numerical Reasoning",
+    "topic": "Percentages",
+    "difficulty": "Medium",
+    "question": "A number is increased by 10% and the result is then decreased by 10%. The final number is what percentage of the original?",
+    "options": [
+      "100%",
+      "101%",
+      "99%",
+      "98%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Start at 100. Increase by 10% gives 110. Decrease by 10% gives 99. The final value is 99% of the original.",
+    "hint": "The second percentage is applied to the increased value.",
+    "tags": [
+      "successive_change",
+      "percentages"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-015",
+    "category": "Numerical Reasoning",
+    "topic": "Percentages",
+    "difficulty": "Hard",
+    "question": "A company's profit margin was 12% of revenue last year. This year revenue grew by 8% and costs grew by 10%. What was this year's profit margin, to the nearest 0.1%?",
+    "options": [
+      "10.0%",
+      "11.2%",
+      "10.4%",
+      "12.0%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Take last year's revenue as 100. Profit was 12, so costs were 88. This year revenue = 108, costs = 88 x 1.10 = 96.8. Profit = 11.2, margin = 11.2/108 = 10.37%, about 10.4%.",
+    "hint": "Build last year's revenue and costs from the margin, then grow each.",
+    "tags": [
+      "profit_margin",
+      "percentage_change"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": true
+  },
+  {
+    "id": "QNT-016",
+    "category": "Numerical Reasoning",
+    "topic": "Profit & Loss",
+    "difficulty": "Medium",
+    "question": "A product costs $250. The seller wants a 20% margin on the selling price. What should the selling price be?",
+    "options": [
+      "$350",
+      "$300",
+      "$312.50",
+      "$325"
+    ],
+    "correctIndex": 2,
+    "explanation": "A 20% margin on selling price means cost is 80% of selling price. Selling price = 250 / 0.80 = $312.50.",
+    "hint": "Margin on selling price is not the same as markup on cost.",
+    "tags": [
+      "margin",
+      "pricing"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-017",
+    "category": "Numerical Reasoning",
+    "topic": "Profit & Loss",
+    "difficulty": "Medium",
+    "question": "An item sells for $480 and costs $384. What is the profit margin on the selling price?",
+    "options": [
+      "20%",
+      "16%",
+      "24%",
+      "25%"
+    ],
+    "correctIndex": 0,
+    "explanation": "Profit = 480 - 384 = $96. Margin on selling price = 96 / 480 = 0.20, or 20%. The markup on cost is 25%, which is a common trap.",
+    "hint": "Margin is profit divided by selling price, not cost.",
+    "tags": [
+      "margin",
+      "profit"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-018",
+    "category": "Numerical Reasoning",
+    "topic": "Profit & Loss",
+    "difficulty": "Easy",
+    "question": "A trader buys goods for $600 and wants a 15% profit on cost. What selling price should be set?",
+    "options": [
+      "$675",
+      "$690",
+      "$700",
+      "$720"
+    ],
+    "correctIndex": 1,
+    "explanation": "Profit = 15% of 600 = $90. Selling price = 600 + 90 = $690.",
+    "hint": "Profit on cost is added directly to the cost.",
+    "tags": [
+      "profit",
+      "pricing"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-019",
+    "category": "Numerical Reasoning",
+    "topic": "Profit & Loss",
+    "difficulty": "Medium",
+    "question": "A shop marks up an item by 30% and then gives a 10% discount. What is the profit percentage on cost?",
+    "options": [
+      "20%",
+      "13%",
+      "15%",
+      "17%"
+    ],
+    "correctIndex": 3,
+    "explanation": "Take cost as 100. Marked price = 130. Selling price = 130 x 0.90 = 117. Profit = 17%.",
+    "hint": "Use 100 as the cost and apply both changes.",
+    "tags": [
+      "markup",
+      "discount",
+      "profit"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-020",
+    "category": "Numerical Reasoning",
+    "topic": "Profit & Loss",
+    "difficulty": "Medium",
+    "question": "A trader marks up goods by 50% and then offers a 20% discount. What is the profit percentage on cost?",
+    "options": [
+      "30%",
+      "20%",
+      "25%",
+      "10%"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cost = 100. Marked price = 150. Selling price = 150 x 0.80 = 120. Profit = 20%.",
+    "hint": "A 50% markup followed by a 20% discount leaves 120% of cost.",
+    "tags": [
+      "markup",
+      "discount"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-021",
+    "category": "Numerical Reasoning",
+    "topic": "Profit & Loss",
+    "difficulty": "Hard",
+    "question": "Two items are each sold for $990. On one the trader gains 10%, and on the other the trader loses 10%. What is the overall result?",
+    "options": [
+      "No profit or loss",
+      "2% loss",
+      "1% profit",
+      "1% loss"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cost of the profitable item = 990/1.10 = $900. Cost of the loss item = 990/0.90 = $1,100. Total cost = $2,000 and total selling price = $1,980, so the loss is $20 on $2,000 = 1%.",
+    "hint": "Equal selling prices with equal percentage gain and loss always produce a net loss.",
+    "tags": [
+      "profit_loss",
+      "combined_transactions"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-022",
+    "category": "Numerical Reasoning",
+    "topic": "Profit & Loss",
+    "difficulty": "Medium",
+    "question": "A shopkeeper uses a 900 g weight instead of 1 kg but charges the price of 1 kg. If the goods are sold at cost price, what is the profit percentage?",
+    "options": [
+      "11.11%",
+      "15%",
+      "12.5%",
+      "10%"
+    ],
+    "correctIndex": 0,
+    "explanation": "The customer pays for 1,000 g but receives only 900 g. On a cost basis, the shopkeeper recovers the cost of 1,000 g while giving goods that cost 900 g. Profit = 100/900 = 11.11%.",
+    "hint": "Profit percentage is the extra amount divided by the actual cost of goods given.",
+    "tags": [
+      "false_weight",
+      "profit"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-023",
+    "category": "Numerical Reasoning",
+    "topic": "Profit & Loss",
+    "difficulty": "Medium",
+    "question": "A trader uses an 800 g weight for 1 kg and sells at the normal price. What is the profit percentage?",
+    "options": [
+      "20%",
+      "22.5%",
+      "25%",
+      "30%"
+    ],
+    "correctIndex": 2,
+    "explanation": "The trader gives 800 g but charges for 1,000 g. The gain is 200 g on an actual cost of 800 g, so 200/800 = 25%.",
+    "hint": "Divide the shortfall by the weight actually given.",
+    "tags": [
+      "false_weight",
+      "profit"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-024",
+    "category": "Numerical Reasoning",
+    "topic": "Profit & Loss",
+    "difficulty": "Hard",
+    "question": "A trader uses a 950 g weight for 1 kg and also adds a 5% markup on the normal price. What is the actual profit percentage?",
+    "options": [
+      "10%",
+      "10.53%",
+      "5%",
+      "15%"
+    ],
+    "correctIndex": 1,
+    "explanation": "The trader charges 1.05 times the normal price while giving 0.95 kg. The ratio of revenue to actual cost is 1.05/0.95 = 1.1053, so profit is about 10.53%.",
+    "hint": "Combine the price multiplier and the weight multiplier as a ratio.",
+    "tags": [
+      "false_weight",
+      "markup"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-025",
+    "category": "Numerical Reasoning",
+    "topic": "Profit & Loss",
+    "difficulty": "Hard",
+    "question": "A trader uses a 750 g weight for 1 kg and charges 10% above the normal price. What is the actual profit percentage?",
+    "options": [
+      "46.67%",
+      "40%",
+      "45%",
+      "50%"
+    ],
+    "correctIndex": 0,
+    "explanation": "Revenue factor = 1.10, actual goods factor = 0.75. Profit ratio = 1.10/0.75 - 1 = 1.4667 - 1 = 46.67%.",
+    "hint": "Revenue divided by the actual quantity supplied gives the cost recovery factor.",
+    "tags": [
+      "false_weight",
+      "markup"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-026",
+    "category": "Numerical Reasoning",
+    "topic": "Profit & Loss",
+    "difficulty": "Hard",
+    "question": "A trader claims to sell at cost price but gives 1.2 kg for every 1 kg charged. What is the actual result?",
+    "options": [
+      "No profit or loss",
+      "16.67% profit",
+      "16.67% loss",
+      "20% loss"
+    ],
+    "correctIndex": 2,
+    "explanation": "The trader charges for 1 kg but gives 1.2 kg, so revenue is 1 while cost is 1.2. The result is a loss of 0.2/1.2 = 16.67%.",
+    "hint": "Giving more than the stated quantity creates a loss on cost.",
+    "tags": [
+      "false_weight",
+      "loss"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-027",
+    "category": "Numerical Reasoning",
+    "topic": "Profit & Loss",
+    "difficulty": "Medium",
+    "question": "A product's marked price is 40% above cost. It is sold at a 25% discount. What is the profit percentage on cost?",
+    "options": [
+      "10%",
+      "0%",
+      "15%",
+      "5%"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cost = 100. Marked price = 140. Selling price = 140 x 0.75 = 105. Profit = 5%.",
+    "hint": "Apply the discount to the marked price, not the cost.",
+    "tags": [
+      "markup",
+      "discount"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-028",
+    "category": "Numerical Reasoning",
+    "topic": "Profit & Loss",
+    "difficulty": "Medium",
+    "question": "A bicycle costs $800. It is marked up by 25% and then sold at a 12% discount. What is the selling price?",
+    "options": [
+      "$880",
+      "$920",
+      "$900",
+      "$860"
+    ],
+    "correctIndex": 0,
+    "explanation": "Marked price = 800 x 1.25 = $1,000. Selling price = 1,000 x 0.88 = $880.",
+    "hint": "Apply the discount to the marked price.",
+    "tags": [
+      "markup",
+      "discount"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-029",
+    "category": "Numerical Reasoning",
+    "topic": "Profit & Loss",
+    "difficulty": "Hard",
+    "question": "A trader claims a 20% profit but uses a 900 g weight for 1 kg. What is the actual profit percentage?",
+    "options": [
+      "25%",
+      "33.33%",
+      "30%",
+      "20%"
+    ],
+    "correctIndex": 1,
+    "explanation": "For every 1 kg charged, the trader receives 1.20 times the cost of 1 kg but gives only 0.9 kg. Actual profit ratio = 1.20/0.90 - 1 = 33.33%.",
+    "hint": "Compare the revenue multiplier with the weight actually supplied.",
+    "tags": [
+      "false_weight",
+      "profit"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-030",
+    "category": "Numerical Reasoning",
+    "topic": "Profit & Loss",
+    "difficulty": "Medium",
+    "question": "A 25% margin on selling price is equivalent to what markup on cost?",
+    "options": [
+      "40%",
+      "33.33%",
+      "30%",
+      "25%"
+    ],
+    "correctIndex": 1,
+    "explanation": "If margin is 25% of selling price, cost is 75% of selling price. Markup on cost = 25/75 = 33.33%.",
+    "hint": "Convert the margin into a cost base before comparing.",
+    "tags": [
+      "margin",
+      "markup"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-031",
+    "category": "Numerical Reasoning",
+    "topic": "Work & Time",
+    "difficulty": "Easy",
+    "question": "A can complete a task in 12 days and B can complete it in 18 days. Working together, how long will they take?",
+    "options": [
+      "8 days",
+      "7.5 days",
+      "7.2 days",
+      "6 days"
+    ],
+    "correctIndex": 2,
+    "explanation": "Combined rate = 1/12 + 1/18 = 3/36 + 2/36 = 5/36 of the task per day. Time = 36/5 = 7.2 days.",
+    "hint": "Add the rates, then take the reciprocal.",
+    "tags": [
+      "work_rate",
+      "combined_efficiency"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-032",
+    "category": "Numerical Reasoning",
+    "topic": "Work & Time",
+    "difficulty": "Easy",
+    "question": "A and B together finish a job in 6 days. A alone takes 10 days. How long would B take alone?",
+    "options": [
+      "16 days",
+      "12 days",
+      "15 days",
+      "14 days"
+    ],
+    "correctIndex": 2,
+    "explanation": "Combined rate = 1/6. A's rate = 1/10. B's rate = 1/6 - 1/10 = 5/30 - 3/30 = 2/30 = 1/15, so B takes 15 days.",
+    "hint": "Subtract A's rate from the combined rate.",
+    "tags": [
+      "work_rate"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-033",
+    "category": "Numerical Reasoning",
+    "topic": "Work & Time",
+    "difficulty": "Medium",
+    "question": "A can finish a report in 10 days and B in 15 days. They work together for 3 days, then A leaves. How many more days does B need?",
+    "options": [
+      "7.5 days",
+      "6 days",
+      "9 days",
+      "8 days"
+    ],
+    "correctIndex": 0,
+    "explanation": "In 3 days they complete 3 x (1/10 + 1/15) = 3 x (5/30) = 1/2. Half remains. B's rate is 1/15, so B needs 15/2 = 7.5 days.",
+    "hint": "Find the fraction completed together, then divide the remainder by B's rate.",
+    "tags": [
+      "work_rate"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-034",
+    "category": "Numerical Reasoning",
+    "topic": "Work & Time",
+    "difficulty": "Medium",
+    "question": "A can do a job in 12 days and B in 15 days. They work together for 4 days, then A leaves. How many more days does B take to finish?",
+    "options": [
+      "6 days",
+      "7 days",
+      "5 days",
+      "8 days"
+    ],
+    "correctIndex": 0,
+    "explanation": "Combined rate = 1/12 + 1/15 = 5/60 + 4/60 = 9/60 = 3/20. In 4 days they complete 12/20 = 3/5. Remaining 2/5. B's rate is 1/15, so time = (2/5) x 15 = 6 days.",
+    "hint": "Calculate the completed fraction, then the remaining fraction.",
+    "tags": [
+      "work_rate"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-035",
+    "category": "Numerical Reasoning",
+    "topic": "Work & Time",
+    "difficulty": "Medium",
+    "question": "A is twice as efficient as B. Working together, they finish a job in 8 days. How long would A take alone?",
+    "options": [
+      "12 days",
+      "16 days",
+      "24 days",
+      "10 days"
+    ],
+    "correctIndex": 0,
+    "explanation": "Let B's rate be 1 unit/day; A's rate is 2. Combined = 3 units/day. The job is 24 units. A alone takes 24/2 = 12 days.",
+    "hint": "Express both rates in the same units.",
+    "tags": [
+      "efficiency",
+      "work_rate"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-036",
+    "category": "Numerical Reasoning",
+    "topic": "Work & Time",
+    "difficulty": "Medium",
+    "question": "A is three times as efficient as B. Together they finish a job in 9 days. How long would B take alone?",
+    "options": [
+      "40 days",
+      "36 days",
+      "30 days",
+      "27 days"
+    ],
+    "correctIndex": 1,
+    "explanation": "Let B's rate be 1; A's is 3. Combined = 4 units/day. Total work = 36 units. B alone takes 36 days.",
+    "hint": "Use a common unit of work.",
+    "tags": [
+      "efficiency",
+      "work_rate"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-037",
+    "category": "Numerical Reasoning",
+    "topic": "Work & Time",
+    "difficulty": "Easy",
+    "question": "Six workers can complete a project in 12 days. How long would nine workers take at the same rate?",
+    "options": [
+      "10 days",
+      "6 days",
+      "9 days",
+      "8 days"
+    ],
+    "correctIndex": 3,
+    "explanation": "Total work = 6 x 12 = 72 worker-days. At 9 workers, time = 72/9 = 8 days.",
+    "hint": "Use worker-days as the total amount of work.",
+    "tags": [
+      "work_rate",
+      "man_days"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-038",
+    "category": "Numerical Reasoning",
+    "topic": "Work & Time",
+    "difficulty": "Hard",
+    "question": "Twelve workers can finish a job in 15 days. After 5 days, 3 workers leave. How many more days are needed?",
+    "options": [
+      "12 days",
+      "14 days",
+      "15 days",
+      "13.33 days"
+    ],
+    "correctIndex": 3,
+    "explanation": "Total work = 12 x 15 = 180 worker-days. In 5 days, 12 workers complete 60 worker-days, leaving 120. With 9 workers, time = 120/9 = 13.33 days.",
+    "hint": "Track the remaining work in worker-days.",
+    "tags": [
+      "work_rate",
+      "man_days"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-039",
+    "category": "Numerical Reasoning",
+    "topic": "Work & Time",
+    "difficulty": "Medium",
+    "question": "A and B together complete a job in 12 days. B and C together take 15 days, and A and C together take 20 days. How long would A take alone?",
+    "options": [
+      "36 days",
+      "24 days",
+      "30 days",
+      "28 days"
+    ],
+    "correctIndex": 2,
+    "explanation": "Add the three pair rates: 2(1/A + 1/B + 1/C) = 1/12 + 1/15 + 1/20 = 5/60 + 4/60 + 3/60 = 12/60 = 1/5. So the three-person rate is 1/10. A's rate = 1/10 - 1/15 = 3/30 - 2/30 = 1/30, so A takes 30 days.",
+    "hint": "Add the pair rates, then halve to get the three-person rate.",
+    "tags": [
+      "work_rate",
+      "simultaneous_equations"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-040",
+    "category": "Numerical Reasoning",
+    "topic": "Work & Time",
+    "difficulty": "Easy",
+    "question": "Fifteen workers can finish a job in 20 days. How many workers are needed to finish it in 12 days?",
+    "options": [
+      "20",
+      "24",
+      "30",
+      "25"
+    ],
+    "correctIndex": 3,
+    "explanation": "Total work = 15 x 20 = 300 worker-days. At 12 days, workers needed = 300/12 = 25.",
+    "hint": "Keep the total worker-days constant.",
+    "tags": [
+      "work_rate",
+      "man_days"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-041",
+    "category": "Numerical Reasoning",
+    "topic": "Work & Time",
+    "difficulty": "Hard",
+    "question": "A can finish a job in 8 days and B in 12 days. They work on alternate days, with A starting. On which day is the job finished?",
+    "options": [
+      "10th day",
+      "12th day",
+      "9th day",
+      "11th day"
+    ],
+    "correctIndex": 0,
+    "explanation": "In each two-day cycle they complete 1/8 + 1/12 = 3/24 + 2/24 = 5/24. After 8 days (4 cycles) they have done 20/24 = 5/6. On day 9 A does 1/8 = 3/24, reaching 23/24. On day 10 B does 1/12 = 2/24, so the job is finished on day 10.",
+    "hint": "Group the work into two-day cycles, then check the final days.",
+    "tags": [
+      "work_rate",
+      "alternating"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-042",
+    "category": "Numerical Reasoning",
+    "topic": "Work & Time",
+    "difficulty": "Medium",
+    "question": "A and B can complete a job in 12 days. A alone can do it in 20 days. How long would B take alone?",
+    "options": [
+      "32 days",
+      "30 days",
+      "24 days",
+      "28 days"
+    ],
+    "correctIndex": 1,
+    "explanation": "B's rate = 1/12 - 1/20 = 5/60 - 3/60 = 2/60 = 1/30, so B takes 30 days.",
+    "hint": "Subtract A's rate from the combined rate.",
+    "tags": [
+      "work_rate"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-043",
+    "category": "Numerical Reasoning",
+    "topic": "Work & Time",
+    "difficulty": "Medium",
+    "question": "A job can be done by 8 workers in 10 days. After 4 days, 2 workers leave. How many more days will the remaining workers need?",
+    "options": [
+      "10 days",
+      "8 days",
+      "9 days",
+      "7 days"
+    ],
+    "correctIndex": 1,
+    "explanation": "Total work = 80 worker-days. In 4 days, 8 workers do 32 worker-days, leaving 48. With 6 workers, time = 48/6 = 8 days.",
+    "hint": "Convert the job to worker-days.",
+    "tags": [
+      "work_rate",
+      "man_days"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-044",
+    "category": "Numerical Reasoning",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "Medium",
+    "question": "Pipe A fills a tank in 6 hours, pipe B fills it in 9 hours, and drain C empties it in 18 hours. If all three are open, how long will the tank take to fill?",
+    "options": [
+      "5 hours",
+      "6 hours",
+      "4.5 hours",
+      "4 hours"
+    ],
+    "correctIndex": 2,
+    "explanation": "Net rate = 1/6 + 1/9 - 1/18 = 3/18 + 2/18 - 1/18 = 4/18 = 2/9. Time = 9/2 = 4.5 hours.",
+    "hint": "Add inlet rates and subtract the drain rate.",
+    "tags": [
+      "pipes",
+      "work_rate"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-045",
+    "category": "Numerical Reasoning",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "Medium",
+    "question": "Pipe A fills a tank in 12 hours, pipe B in 18 hours, and an outlet pipe empties it in 9 hours. If all are open, how long will the tank take to fill?",
+    "options": [
+      "30 hours",
+      "40 hours",
+      "24 hours",
+      "36 hours"
+    ],
+    "correctIndex": 3,
+    "explanation": "Net rate = 1/12 + 1/18 - 1/9 = 3/36 + 2/36 - 4/36 = 1/36. Time = 36 hours.",
+    "hint": "Use a common denominator of 36.",
+    "tags": [
+      "pipes",
+      "work_rate"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-046",
+    "category": "Numerical Reasoning",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "Hard",
+    "question": "Pipe A fills a tank in 10 hours and pipe B in 15 hours. Both are opened for 4 hours, then B is closed. How long does A take to finish filling the tank?",
+    "options": [
+      "3 hours",
+      "3.33 hours",
+      "5 hours",
+      "4 hours"
+    ],
+    "correctIndex": 1,
+    "explanation": "In 4 hours the two pipes fill 4 x (1/10 + 1/15) = 4 x (5/30) = 2/3 of the tank. The remaining 1/3 is filled by A at 1/10 per hour, taking 10/3 = 3.33 hours.",
+    "hint": "Find the fraction filled before B is closed.",
+    "tags": [
+      "pipes",
+      "work_rate"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-047",
+    "category": "Numerical Reasoning",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "Medium",
+    "question": "An inlet pipe fills a tank in 8 hours, while a leak empties it in 12 hours. If both are active, how long will the tank take to fill?",
+    "options": [
+      "26 hours",
+      "22 hours",
+      "24 hours",
+      "20 hours"
+    ],
+    "correctIndex": 2,
+    "explanation": "Net rate = 1/8 - 1/12 = 3/24 - 2/24 = 1/24. Time = 24 hours.",
+    "hint": "Subtract the leak rate from the inlet rate.",
+    "tags": [
+      "pipes",
+      "leak"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-048",
+    "category": "Numerical Reasoning",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "Easy",
+    "question": "Two pipes can fill a tank in 20 hours and 30 hours respectively. Working together, how long will they take?",
+    "options": [
+      "12 hours",
+      "15 hours",
+      "10 hours",
+      "18 hours"
+    ],
+    "correctIndex": 0,
+    "explanation": "Combined rate = 1/20 + 1/30 = 3/60 + 2/60 = 5/60 = 1/12. Time = 12 hours.",
+    "hint": "Add the two rates.",
+    "tags": [
+      "pipes",
+      "work_rate"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-049",
+    "category": "Numerical Reasoning",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "Medium",
+    "question": "Pipe A fills a tank in 5 hours, pipe B in 6 hours, and pipe C empties it in 10 hours. If all three are open, how long will the tank take to fill?",
+    "options": [
+      "4.5 hours",
+      "3.5 hours",
+      "4 hours",
+      "3.75 hours"
+    ],
+    "correctIndex": 3,
+    "explanation": "Net rate = 1/5 + 1/6 - 1/10 = 6/30 + 5/30 - 3/30 = 8/30 = 4/15. Time = 15/4 = 3.75 hours.",
+    "hint": "Use a common denominator of 30.",
+    "tags": [
+      "pipes"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-050",
+    "category": "Numerical Reasoning",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "Hard",
+    "question": "A tank can be filled by pipe A in 15 hours and by pipe B in 20 hours. A is opened alone for 5 hours, then B is also opened. How long in total does it take to fill the tank?",
+    "options": [
+      "10.71 hours",
+      "11.5 hours",
+      "10 hours",
+      "9.5 hours"
+    ],
+    "correctIndex": 0,
+    "explanation": "In 5 hours A fills 5/15 = 1/3, leaving 2/3. Combined rate = 1/15 + 1/20 = 4/60 + 3/60 = 7/60. Time = (2/3) / (7/60) = 40/7 = 5.71 hours. Total = 10.71 hours.",
+    "hint": "Find the remaining fraction, then divide by the combined rate.",
+    "tags": [
+      "pipes",
+      "work_rate"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-051",
+    "category": "Numerical Reasoning",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "Easy",
+    "question": "A tank holds 600 litres. An inlet supplies 30 litres per minute and an outlet drains 10 litres per minute. How long will an empty tank take to fill with both open?",
+    "options": [
+      "25 minutes",
+      "30 minutes",
+      "20 minutes",
+      "40 minutes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Net inflow = 30 - 10 = 20 litres per minute. Time = 600/20 = 30 minutes.",
+    "hint": "Use net flow per minute.",
+    "tags": [
+      "pipes",
+      "rates"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-052",
+    "category": "Numerical Reasoning",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "Medium",
+    "question": "Pipe A fills a tank in 4 hours, pipe B in 6 hours, and a drain empties it in 12 hours. If all are open, how long will the tank take to fill?",
+    "options": [
+      "3 hours",
+      "2.5 hours",
+      "4 hours",
+      "3.5 hours"
+    ],
+    "correctIndex": 0,
+    "explanation": "Net rate = 1/4 + 1/6 - 1/12 = 3/12 + 2/12 - 1/12 = 4/12 = 1/3. Time = 3 hours.",
+    "hint": "Use 12 as a common denominator.",
+    "tags": [
+      "pipes"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-053",
+    "category": "Numerical Reasoning",
+    "topic": "Pipes & Cisterns",
+    "difficulty": "Medium",
+    "question": "Two inlet pipes fill a tank in 12 hours and 15 hours, while an outlet empties it in 20 hours. If all are open, how long will the tank take to fill?",
+    "options": [
+      "15 hours",
+      "12 hours",
+      "8 hours",
+      "10 hours"
+    ],
+    "correctIndex": 3,
+    "explanation": "Net rate = 1/12 + 1/15 - 1/20 = 5/60 + 4/60 - 3/60 = 6/60 = 1/10. Time = 10 hours.",
+    "hint": "Use 60 as a common denominator.",
+    "tags": [
+      "pipes"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-054",
+    "category": "Numerical Reasoning",
+    "topic": "Speed & Distance",
+    "difficulty": "Easy",
+    "question": "Two cars are 300 km apart and drive toward each other at 60 km/h and 40 km/h. How long will they take to meet?",
+    "options": [
+      "3.5 hours",
+      "4 hours",
+      "2.5 hours",
+      "3 hours"
+    ],
+    "correctIndex": 3,
+    "explanation": "Relative speed = 60 + 40 = 100 km/h. Time = 300/100 = 3 hours.",
+    "hint": "When moving toward each other, add the speeds.",
+    "tags": [
+      "relative_speed"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-055",
+    "category": "Numerical Reasoning",
+    "topic": "Speed & Distance",
+    "difficulty": "Medium",
+    "question": "Two cars travel in the same direction at 70 km/h and 50 km/h. If the faster car is 40 km behind, how long will it take to catch up?",
+    "options": [
+      "3 hours",
+      "2 hours",
+      "1.5 hours",
+      "2.5 hours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Relative speed = 70 - 50 = 20 km/h. Time = 40/20 = 2 hours.",
+    "hint": "Use the difference in speeds.",
+    "tags": [
+      "relative_speed"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-056",
+    "category": "Numerical Reasoning",
+    "topic": "Speed & Distance",
+    "difficulty": "Easy",
+    "question": "Two cyclists are 250 km apart and ride toward each other at 45 km/h and 55 km/h. How long until they meet?",
+    "options": [
+      "3 hours",
+      "2.5 hours",
+      "2 hours",
+      "3.5 hours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Relative speed = 45 + 55 = 100 km/h. Time = 250/100 = 2.5 hours.",
+    "hint": "Add the speeds when approaching each other.",
+    "tags": [
+      "relative_speed"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-057",
+    "category": "Numerical Reasoning",
+    "topic": "Speed & Distance",
+    "difficulty": "Medium",
+    "question": "Two runners start together on a 400 m circular track at 5 m/s and 3 m/s in the same direction. How long until the faster runner laps the slower one?",
+    "options": [
+      "200 seconds",
+      "250 seconds",
+      "100 seconds",
+      "150 seconds"
+    ],
+    "correctIndex": 0,
+    "explanation": "Relative speed = 5 - 3 = 2 m/s. To gain one full lap of 400 m, time = 400/2 = 200 seconds.",
+    "hint": "The faster runner must gain 400 m.",
+    "tags": [
+      "relative_speed",
+      "circular_track"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-058",
+    "category": "Numerical Reasoning",
+    "topic": "Speed & Distance",
+    "difficulty": "Medium",
+    "question": "Two runners start together on a 400 m circular track at 5 m/s and 3 m/s in opposite directions. How long until they meet?",
+    "options": [
+      "40 seconds",
+      "60 seconds",
+      "50 seconds",
+      "80 seconds"
+    ],
+    "correctIndex": 2,
+    "explanation": "Relative speed = 5 + 3 = 8 m/s. Time to cover 400 m together = 400/8 = 50 seconds.",
+    "hint": "Add the speeds when moving in opposite directions.",
+    "tags": [
+      "relative_speed",
+      "circular_track"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-059",
+    "category": "Numerical Reasoning",
+    "topic": "Speed & Distance",
+    "difficulty": "Hard",
+    "question": "Two trains of lengths 120 m and 180 m travel toward each other at 54 km/h and 36 km/h. How long do they take to cross each other completely?",
+    "options": [
+      "10 seconds",
+      "15 seconds",
+      "14 seconds",
+      "12 seconds"
+    ],
+    "correctIndex": 3,
+    "explanation": "Speeds in m/s: 54/3.6 = 15 and 36/3.6 = 10. Relative speed = 25 m/s. Total distance to clear = 120 + 180 = 300 m. Time = 300/25 = 12 seconds.",
+    "hint": "Convert km/h to m/s and add the train lengths.",
+    "tags": [
+      "trains",
+      "relative_speed"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-060",
+    "category": "Numerical Reasoning",
+    "topic": "Speed & Distance",
+    "difficulty": "Hard",
+    "question": "Two trains of lengths 150 m each travel in the same direction at 60 km/h and 40 km/h. How long does the faster train take to overtake the slower one completely?",
+    "options": [
+      "60 seconds",
+      "45 seconds",
+      "54 seconds",
+      "50 seconds"
+    ],
+    "correctIndex": 2,
+    "explanation": "Speeds in m/s: 60/3.6 = 16.67 and 40/3.6 = 11.11. Relative speed = 5.56 m/s. Total distance = 300 m. Time = 300/5.56 = 54 seconds.",
+    "hint": "Use the difference in speeds and the combined lengths.",
+    "tags": [
+      "trains",
+      "relative_speed"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-061",
+    "category": "Numerical Reasoning",
+    "topic": "Speed & Distance",
+    "difficulty": "Medium",
+    "question": "A train 200 m long travels at 72 km/h. How long does it take to pass a 300 m platform completely?",
+    "options": [
+      "25 seconds",
+      "20 seconds",
+      "30 seconds",
+      "22 seconds"
+    ],
+    "correctIndex": 0,
+    "explanation": "Speed = 72/3.6 = 20 m/s. Total distance = 200 + 300 = 500 m. Time = 500/20 = 25 seconds.",
+    "hint": "The train must cover its own length plus the platform.",
+    "tags": [
+      "trains",
+      "platform"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-062",
+    "category": "Numerical Reasoning",
+    "topic": "Speed & Distance",
+    "difficulty": "Medium",
+    "question": "A train 150 m long passes a pole in 9 seconds. What is its speed in km/h?",
+    "options": [
+      "66 km/h",
+      "54 km/h",
+      "72 km/h",
+      "60 km/h"
+    ],
+    "correctIndex": 3,
+    "explanation": "Speed = 150/9 = 16.67 m/s. In km/h: 16.67 x 3.6 = 60 km/h.",
+    "hint": "Multiply m/s by 3.6 to get km/h.",
+    "tags": [
+      "trains",
+      "speed_conversion"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-063",
+    "category": "Numerical Reasoning",
+    "topic": "Speed & Distance",
+    "difficulty": "Hard",
+    "question": "A train 180 m long passes a 270 m platform in 30 seconds. What is its speed in km/h?",
+    "options": [
+      "45 km/h",
+      "54 km/h",
+      "60 km/h",
+      "50 km/h"
+    ],
+    "correctIndex": 1,
+    "explanation": "Total distance = 180 + 270 = 450 m. Speed = 450/30 = 15 m/s = 15 x 3.6 = 54 km/h.",
+    "hint": "Add the train and platform lengths before dividing by time.",
+    "tags": [
+      "trains",
+      "platform"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-064",
+    "category": "Numerical Reasoning",
+    "topic": "Speed & Distance",
+    "difficulty": "Medium",
+    "question": "A car travels 120 km at 60 km/h and returns along the same road at 40 km/h. What is its average speed for the whole journey?",
+    "options": [
+      "48 km/h",
+      "50 km/h",
+      "52 km/h",
+      "45 km/h"
+    ],
+    "correctIndex": 0,
+    "explanation": "Equal distances, so average speed is the harmonic mean: 2 x 60 x 40 / (60 + 40) = 4800/100 = 48 km/h. The arithmetic mean, 50 km/h, is a trap.",
+    "hint": "For equal distances, use 2xy/(x+y).",
+    "tags": [
+      "harmonic_average",
+      "average_speed"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-065",
+    "category": "Numerical Reasoning",
+    "topic": "Speed & Distance",
+    "difficulty": "Medium",
+    "question": "A cyclist covers 60 km at 30 km/h and returns the same distance at 60 km/h. What is the average speed for the round trip?",
+    "options": [
+      "40 km/h",
+      "45 km/h",
+      "38 km/h",
+      "42 km/h"
+    ],
+    "correctIndex": 0,
+    "explanation": "Harmonic mean = 2 x 30 x 60 / (30 + 60) = 3600/90 = 40 km/h.",
+    "hint": "Use the harmonic mean for equal distances.",
+    "tags": [
+      "harmonic_average"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-066",
+    "category": "Numerical Reasoning",
+    "topic": "Speed & Distance",
+    "difficulty": "Hard",
+    "question": "A courier covers three equal distances at 30 km/h, 40 km/h and 60 km/h. What is the average speed for the whole journey?",
+    "options": [
+      "43.3 km/h",
+      "38 km/h",
+      "45 km/h",
+      "40 km/h"
+    ],
+    "correctIndex": 3,
+    "explanation": "For three equal distances, average speed = 3 / (1/30 + 1/40 + 1/60) = 3 / (4/120 + 3/120 + 2/120) = 3 / (9/120) = 40 km/h.",
+    "hint": "Use the harmonic mean for equal distances.",
+    "tags": [
+      "harmonic_average"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-067",
+    "category": "Numerical Reasoning",
+    "topic": "Speed & Distance",
+    "difficulty": "Medium",
+    "question": "A truck travels 100 km at 50 km/h and another 100 km at 25 km/h. What is its average speed?",
+    "options": [
+      "37.5 km/h",
+      "33.33 km/h",
+      "35 km/h",
+      "40 km/h"
+    ],
+    "correctIndex": 1,
+    "explanation": "Harmonic mean = 2 x 50 x 25 / (50 + 25) = 2500/75 = 33.33 km/h.",
+    "hint": "Equal distances require the harmonic mean.",
+    "tags": [
+      "harmonic_average"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-068",
+    "category": "Numerical Reasoning",
+    "topic": "Speed & Distance",
+    "difficulty": "Medium",
+    "question": "A car covers the first half of a journey at 40 km/h and the second half at 60 km/h. What is its average speed?",
+    "options": [
+      "52 km/h",
+      "48 km/h",
+      "45 km/h",
+      "50 km/h"
+    ],
+    "correctIndex": 1,
+    "explanation": "Equal distances, so average speed = 2 x 40 x 60 / (40 + 60) = 4800/100 = 48 km/h.",
+    "hint": "Use the harmonic mean, not the arithmetic mean.",
+    "tags": [
+      "harmonic_average"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-069",
+    "category": "Numerical Reasoning",
+    "topic": "Speed & Distance",
+    "difficulty": "Easy",
+    "question": "A train travels 240 km in 3 hours and then 150 km in 2 hours. What is its average speed for the whole journey?",
+    "options": [
+      "80 km/h",
+      "72 km/h",
+      "78 km/h",
+      "75 km/h"
+    ],
+    "correctIndex": 2,
+    "explanation": "Total distance = 240 + 150 = 390 km. Total time = 5 hours. Average speed = 390/5 = 78 km/h.",
+    "hint": "Use total distance divided by total time.",
+    "tags": [
+      "average_speed"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-070",
+    "category": "Numerical Reasoning",
+    "topic": "Speed & Distance",
+    "difficulty": "Easy",
+    "question": "A car travels at 90 km/h for 2.5 hours. How far does it go?",
+    "options": [
+      "240 km",
+      "225 km",
+      "250 km",
+      "200 km"
+    ],
+    "correctIndex": 1,
+    "explanation": "Distance = speed x time = 90 x 2.5 = 225 km.",
+    "hint": "Multiply speed by time.",
+    "tags": [
+      "distance"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-071",
+    "category": "Numerical Reasoning",
+    "topic": "Speed & Distance",
+    "difficulty": "Easy",
+    "question": "A vehicle covers 450 km in 5 hours. What is its average speed?",
+    "options": [
+      "95 km/h",
+      "80 km/h",
+      "85 km/h",
+      "90 km/h"
+    ],
+    "correctIndex": 3,
+    "explanation": "Average speed = 450/5 = 90 km/h.",
+    "hint": "Divide distance by time.",
+    "tags": [
+      "average_speed"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-072",
+    "category": "Numerical Reasoning",
+    "topic": "Speed & Distance",
+    "difficulty": "Easy",
+    "question": "A speed of 54 km/h is equivalent to how many metres per second?",
+    "options": [
+      "18 m/s",
+      "20 m/s",
+      "12 m/s",
+      "15 m/s"
+    ],
+    "correctIndex": 3,
+    "explanation": "To convert km/h to m/s, divide by 3.6. 54/3.6 = 15 m/s.",
+    "hint": "Divide km/h by 3.6.",
+    "tags": [
+      "speed_conversion"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-073",
+    "category": "Numerical Reasoning",
+    "topic": "Speed & Distance",
+    "difficulty": "Easy",
+    "question": "How long does a 300 m long object take to pass a point at 36 km/h?",
+    "options": [
+      "40 seconds",
+      "30 seconds",
+      "35 seconds",
+      "25 seconds"
+    ],
+    "correctIndex": 1,
+    "explanation": "36 km/h = 10 m/s. Time = 300/10 = 30 seconds.",
+    "hint": "Convert to m/s first.",
+    "tags": [
+      "trains",
+      "speed_conversion"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-074",
+    "category": "Numerical Reasoning",
+    "topic": "Mixtures",
+    "difficulty": "Medium",
+    "question": "40 litres of a mixture contain milk and water in the ratio 3:1. It is mixed with 20 litres of a mixture containing milk and water in the ratio 1:1. What is the final milk-to-water ratio?",
+    "options": [
+      "5:3",
+      "2:1",
+      "7:4",
+      "3:2"
+    ],
+    "correctIndex": 1,
+    "explanation": "First mixture: milk = 30 L, water = 10 L. Second: milk = 10 L, water = 10 L. Totals: milk = 40 L, water = 20 L, so the ratio is 2:1.",
+    "hint": "Find the actual litres of each component before combining.",
+    "tags": [
+      "mixtures",
+      "ratios"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-075",
+    "category": "Numerical Reasoning",
+    "topic": "Mixtures",
+    "difficulty": "Medium",
+    "question": "A trader mixes two varieties of rice costing $20/kg and $30/kg. The mixture is sold at $24/kg. What is the ratio of the cheaper to the dearer variety?",
+    "options": [
+      "3:2",
+      "2:3",
+      "1:1",
+      "4:1"
+    ],
+    "correctIndex": 0,
+    "explanation": "By alligation, the ratio is (30 - 24):(24 - 20) = 6:4 = 3:2.",
+    "hint": "Use the differences between each price and the mean price.",
+    "tags": [
+      "alligation",
+      "mixtures"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-076",
+    "category": "Numerical Reasoning",
+    "topic": "Mixtures",
+    "difficulty": "Medium",
+    "question": "60 litres of a solution contains 40% acid. How much water must be added to reduce the acid concentration to 25%?",
+    "options": [
+      "30 litres",
+      "24 litres",
+      "40 litres",
+      "36 litres"
+    ],
+    "correctIndex": 3,
+    "explanation": "Acid = 40% of 60 = 24 L. After adding water, 24 L is 25% of the new volume, so new volume = 96 L. Water added = 96 - 60 = 36 L.",
+    "hint": "The amount of acid stays the same; only the total volume changes.",
+    "tags": [
+      "mixtures",
+      "percentage"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-077",
+    "category": "Numerical Reasoning",
+    "topic": "Mixtures",
+    "difficulty": "Medium",
+    "question": "80 litres of a mixture contains 30% alcohol. How much pure alcohol must be added to make the mixture 44% alcohol?",
+    "options": [
+      "16 litres",
+      "18 litres",
+      "20 litres",
+      "24 litres"
+    ],
+    "correctIndex": 2,
+    "explanation": "Alcohol initially = 24 L. Let x be pure alcohol added. (24 + x)/(80 + x) = 0.44, so 24 + x = 35.2 + 0.44x, giving 0.56x = 11.2 and x = 20 L.",
+    "hint": "Set up an equation with the new total volume.",
+    "tags": [
+      "mixtures",
+      "algebra"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-078",
+    "category": "Numerical Reasoning",
+    "topic": "Mixtures",
+    "difficulty": "Medium",
+    "question": "50 litres of a salt solution is 20% salt. If 10 litres of water evaporate, what is the new salt concentration?",
+    "options": [
+      "30%",
+      "22%",
+      "25%",
+      "24%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Salt = 10 L. After evaporation the volume is 40 L, so concentration = 10/40 = 25%.",
+    "hint": "The salt remains, but the total volume falls.",
+    "tags": [
+      "mixtures",
+      "percentage"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-079",
+    "category": "Numerical Reasoning",
+    "topic": "Mixtures",
+    "difficulty": "Easy",
+    "question": "Two kilograms of tea at $10/kg are mixed with three kilograms at $15/kg. What is the average cost per kilogram of the mixture?",
+    "options": [
+      "$13",
+      "$12.50",
+      "$12",
+      "$14"
+    ],
+    "correctIndex": 0,
+    "explanation": "Total cost = 2 x 10 + 3 x 15 = 20 + 45 = $65. Total weight = 5 kg. Average = 65/5 = $13/kg.",
+    "hint": "Use total cost divided by total weight.",
+    "tags": [
+      "mixtures",
+      "weighted_average"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-080",
+    "category": "Numerical Reasoning",
+    "topic": "Mixtures",
+    "difficulty": "Medium",
+    "question": "In what ratio should two types of coffee costing $12/kg and $18/kg be mixed to obtain a mixture worth $15/kg?",
+    "options": [
+      "1:2",
+      "1:1",
+      "2:1",
+      "3:2"
+    ],
+    "correctIndex": 1,
+    "explanation": "Alligation: (18 - 15):(15 - 12) = 3:3 = 1:1.",
+    "hint": "Take the differences from the mean price.",
+    "tags": [
+      "alligation"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-081",
+    "category": "Numerical Reasoning",
+    "topic": "Mixtures",
+    "difficulty": "Hard",
+    "question": "A 30-litre container is full of milk. Six litres are removed and replaced with water. This process is repeated once more. How much milk remains?",
+    "options": [
+      "21.6 litres",
+      "19.2 litres",
+      "18 litres",
+      "20 litres"
+    ],
+    "correctIndex": 1,
+    "explanation": "After each operation, 24/30 = 0.8 of the milk remains. After two operations, milk = 30 x 0.8 x 0.8 = 19.2 litres.",
+    "hint": "Multiply the remaining fraction once per replacement.",
+    "tags": [
+      "mixtures",
+      "replacement"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-082",
+    "category": "Numerical Reasoning",
+    "topic": "Mixtures",
+    "difficulty": "Medium",
+    "question": "40 litres of a 25% acid solution has 10 litres of pure acid added. What is the new acid concentration?",
+    "options": [
+      "35%",
+      "38%",
+      "45%",
+      "40%"
+    ],
+    "correctIndex": 3,
+    "explanation": "Initial acid = 10 L. Added acid = 10 L, so total acid = 20 L. Total volume = 50 L. Concentration = 20/50 = 40%.",
+    "hint": "Add both the acid and the volume.",
+    "tags": [
+      "mixtures",
+      "percentage"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-083",
+    "category": "Numerical Reasoning",
+    "topic": "Mixtures",
+    "difficulty": "Hard",
+    "question": "Twenty kilograms of alloy A contains copper, zinc and nickel in the ratio 5:3:2. Thirty kilograms of alloy B contains copper and zinc in the ratio 4:1. What is the copper:zinc:nickel ratio in the combined alloy?",
+    "options": [
+      "16:6:3",
+      "18:5:2",
+      "15:7:2",
+      "17:6:2"
+    ],
+    "correctIndex": 3,
+    "explanation": "Alloy A: copper 10 kg, zinc 6 kg, nickel 4 kg. Alloy B: copper 24 kg, zinc 6 kg, nickel 0. Totals: copper 34, zinc 12, nickel 4, which simplifies to 17:6:2.",
+    "hint": "Convert each alloy's ratio into actual kilograms first.",
+    "tags": [
+      "mixtures",
+      "ratios"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-084",
+    "category": "Numerical Reasoning",
+    "topic": "Linear Equations",
+    "difficulty": "Easy",
+    "question": "Solve for x: 3x + 5 = 20.",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "correctIndex": 2,
+    "explanation": "Subtract 5 from both sides: 3x = 15. Divide by 3: x = 5.",
+    "hint": "Undo the addition first, then the multiplication.",
+    "tags": [
+      "linear_equations",
+      "algebra"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-085",
+    "category": "Numerical Reasoning",
+    "topic": "Linear Equations",
+    "difficulty": "Easy",
+    "question": "Solve for x: 2x - 7 = 13.",
+    "options": [
+      "8",
+      "9",
+      "11",
+      "10"
+    ],
+    "correctIndex": 3,
+    "explanation": "Add 7 to both sides: 2x = 20. Divide by 2: x = 10.",
+    "hint": "Add 7 before dividing.",
+    "tags": [
+      "linear_equations"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-086",
+    "category": "Numerical Reasoning",
+    "topic": "Linear Equations",
+    "difficulty": "Medium",
+    "question": "Solve for x: 5(x - 2) = 3x + 4.",
+    "options": [
+      "5",
+      "8",
+      "6",
+      "7"
+    ],
+    "correctIndex": 3,
+    "explanation": "Expand: 5x - 10 = 3x + 4. Subtract 3x: 2x - 10 = 4. Add 10: 2x = 14. x = 7.",
+    "hint": "Expand the bracket, then collect x terms.",
+    "tags": [
+      "linear_equations"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-087",
+    "category": "Numerical Reasoning",
+    "topic": "Linear Equations",
+    "difficulty": "Easy",
+    "question": "Solve for x: x/3 + 4 = 10.",
+    "options": [
+      "21",
+      "12",
+      "18",
+      "15"
+    ],
+    "correctIndex": 2,
+    "explanation": "Subtract 4: x/3 = 6. Multiply by 3: x = 18.",
+    "hint": "Isolate x/3 first.",
+    "tags": [
+      "linear_equations"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-088",
+    "category": "Numerical Reasoning",
+    "topic": "Linear Equations",
+    "difficulty": "Medium",
+    "question": "Solve the system: 3x + 2y = 16 and x - y = 2.",
+    "options": [
+      "x = 5, y = 3",
+      "x = 3, y = 1",
+      "x = 2, y = 4",
+      "x = 4, y = 2"
+    ],
+    "correctIndex": 3,
+    "explanation": "From x - y = 2, y = x - 2. Substitute: 3x + 2(x - 2) = 16, so 5x - 4 = 16 and x = 4. Then y = 2.",
+    "hint": "Express y in terms of x using the simpler equation.",
+    "tags": [
+      "linear_equations",
+      "systems"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-089",
+    "category": "Numerical Reasoning",
+    "topic": "Linear Equations",
+    "difficulty": "Medium",
+    "question": "Solve the system: 2x + 3y = 12 and 4x - y = 10.",
+    "options": [
+      "x = 1, y = 4",
+      "x = 2, y = 3",
+      "x = 3, y = 2",
+      "x = 4, y = 1"
+    ],
+    "correctIndex": 2,
+    "explanation": "From 4x - y = 10, y = 4x - 10. Substitute: 2x + 3(4x - 10) = 12, so 14x - 30 = 12 and x = 3. Then y = 2.",
+    "hint": "Substitute y = 4x - 10 into the first equation.",
+    "tags": [
+      "linear_equations",
+      "systems"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-090",
+    "category": "Numerical Reasoning",
+    "topic": "Linear Equations",
+    "difficulty": "Easy",
+    "question": "The sum of two numbers is 30 and their difference is 6. What is the larger number?",
+    "options": [
+      "20",
+      "16",
+      "15",
+      "18"
+    ],
+    "correctIndex": 3,
+    "explanation": "Let the numbers be x and y. x + y = 30 and x - y = 6. Adding gives 2x = 36, so x = 18.",
+    "hint": "Add the two equations to eliminate y.",
+    "tags": [
+      "linear_equations",
+      "word_problems"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-091",
+    "category": "Numerical Reasoning",
+    "topic": "Linear Equations",
+    "difficulty": "Easy",
+    "question": "A father is three times as old as his son. The sum of their ages is 48. How old is the son?",
+    "options": [
+      "14",
+      "16",
+      "12",
+      "10"
+    ],
+    "correctIndex": 2,
+    "explanation": "Let the son's age be x. Then the father is 3x. x + 3x = 48, so 4x = 48 and x = 12.",
+    "hint": "Use one variable for the son and express the father's age in terms of it.",
+    "tags": [
+      "linear_equations",
+      "ages"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-092",
+    "category": "Numerical Reasoning",
+    "topic": "Linear Equations",
+    "difficulty": "Medium",
+    "question": "Four pens and three notebooks cost $50. If each pen costs $5, how much does one notebook cost?",
+    "options": [
+      "$12",
+      "$8",
+      "$10",
+      "$9"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pens cost 4 x 5 = $20. The notebooks cost 50 - 20 = $30. Three notebooks cost $30, so each is $10.",
+    "hint": "Subtract the total pen cost first.",
+    "tags": [
+      "linear_equations",
+      "cost"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-093",
+    "category": "Numerical Reasoning",
+    "topic": "Linear Equations",
+    "difficulty": "Easy",
+    "question": "The sum of two consecutive integers is 45. What is the larger integer?",
+    "options": [
+      "21",
+      "24",
+      "22",
+      "23"
+    ],
+    "correctIndex": 3,
+    "explanation": "Let the integers be x and x + 1. Then 2x + 1 = 45, so 2x = 44 and x = 22. The larger is 23.",
+    "hint": "Represent consecutive integers as x and x + 1.",
+    "tags": [
+      "linear_equations",
+      "consecutive_integers"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-094",
+    "category": "Numerical Reasoning",
+    "topic": "Linear Equations",
+    "difficulty": "Medium",
+    "question": "A business has fixed costs of $5,000, a selling price of $25 per unit and variable costs of $15 per unit. How many units must it sell to break even?",
+    "options": [
+      "450",
+      "400",
+      "550",
+      "500"
+    ],
+    "correctIndex": 3,
+    "explanation": "Contribution per unit = 25 - 15 = $10. Break-even units = 5,000/10 = 500.",
+    "hint": "Divide fixed costs by the contribution per unit.",
+    "tags": [
+      "linear_equations",
+      "break_even"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-095",
+    "category": "Numerical Reasoning",
+    "topic": "Linear Equations",
+    "difficulty": "Easy",
+    "question": "Solve for x: 7x - 4 = 3x + 16.",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "3"
+    ],
+    "correctIndex": 1,
+    "explanation": "Subtract 3x: 4x - 4 = 16. Add 4: 4x = 20. x = 5.",
+    "hint": "Collect the x terms on one side.",
+    "tags": [
+      "linear_equations"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-096",
+    "category": "Numerical Reasoning",
+    "topic": "Quadratic Equations",
+    "difficulty": "Easy",
+    "question": "What are the roots of x^2 - 7x + 12 = 0?",
+    "options": [
+      "1 and 12",
+      "-3 and -4",
+      "3 and 4",
+      "2 and 6"
+    ],
+    "correctIndex": 2,
+    "explanation": "Factor: (x - 3)(x - 4) = 0, so x = 3 or x = 4.",
+    "hint": "Find two numbers that multiply to 12 and add to -7.",
+    "tags": [
+      "quadratic_equations",
+      "factoring"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-097",
+    "category": "Numerical Reasoning",
+    "topic": "Quadratic Equations",
+    "difficulty": "Easy",
+    "question": "What are the roots of x^2 - 5x + 6 = 0?",
+    "options": [
+      "-2 and -3",
+      "1 and 6",
+      "2 and -3",
+      "2 and 3"
+    ],
+    "correctIndex": 3,
+    "explanation": "Factor: (x - 2)(x - 3) = 0, so x = 2 or x = 3.",
+    "hint": "Look for factors of 6 that sum to 5.",
+    "tags": [
+      "quadratic_equations"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-098",
+    "category": "Numerical Reasoning",
+    "topic": "Quadratic Equations",
+    "difficulty": "Medium",
+    "question": "What are the roots of 2x^2 - 7x + 3 = 0?",
+    "options": [
+      "1/2 and 6",
+      "2 and 3",
+      "1/2 and 3",
+      "1 and 3"
+    ],
+    "correctIndex": 2,
+    "explanation": "Factor: (2x - 1)(x - 3) = 0, so x = 1/2 or x = 3.",
+    "hint": "Try factors of 2 and 3 that combine to give -7.",
+    "tags": [
+      "quadratic_equations"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-099",
+    "category": "Numerical Reasoning",
+    "topic": "Quadratic Equations",
+    "difficulty": "Easy",
+    "question": "What are the roots of x^2 - 9 = 0?",
+    "options": [
+      "3 and -3",
+      "9 and -9",
+      "0 and 3",
+      "3 only"
+    ],
+    "correctIndex": 0,
+    "explanation": "x^2 = 9, so x = 3 or x = -3.",
+    "hint": "Take the square root of both sides, remembering both signs.",
+    "tags": [
+      "quadratic_equations"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-100",
+    "category": "Numerical Reasoning",
+    "topic": "Quadratic Equations",
+    "difficulty": "Medium",
+    "question": "What is the sum of the roots of 2x^2 - 8x + 6 = 0?",
+    "options": [
+      "8",
+      "-4",
+      "4",
+      "3"
+    ],
+    "correctIndex": 2,
+    "explanation": "For ax^2 + bx + c = 0, the sum of roots is -b/a = 8/2 = 4.",
+    "hint": "Use the sum-of-roots formula.",
+    "tags": [
+      "quadratic_equations",
+      "vieta"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-101",
+    "category": "Numerical Reasoning",
+    "topic": "Quadratic Equations",
+    "difficulty": "Medium",
+    "question": "What is the product of the roots of 2x^2 - 8x + 6 = 0?",
+    "options": [
+      "8",
+      "4",
+      "3",
+      "6"
+    ],
+    "correctIndex": 2,
+    "explanation": "The product of roots is c/a = 6/2 = 3.",
+    "hint": "Use the product-of-roots formula.",
+    "tags": [
+      "quadratic_equations",
+      "vieta"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-102",
+    "category": "Numerical Reasoning",
+    "topic": "Quadratic Equations",
+    "difficulty": "Medium",
+    "question": "What is the discriminant of x^2 + 4x + 5 = 0, and what does it imply?",
+    "options": [
+      "-4, so there are two real roots",
+      "0, so there is one real root",
+      "-4, so there are no real roots",
+      "4, so there are two real roots"
+    ],
+    "correctIndex": 2,
+    "explanation": "Discriminant = b^2 - 4ac = 16 - 20 = -4. A negative discriminant means no real roots.",
+    "hint": "Compute b^2 - 4ac.",
+    "tags": [
+      "quadratic_equations",
+      "discriminant"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-103",
+    "category": "Numerical Reasoning",
+    "topic": "Quadratic Equations",
+    "difficulty": "Medium",
+    "question": "Which quadratic equation has roots 2 and 5?",
+    "options": [
+      "x^2 + 7x + 10 = 0",
+      "x^2 + 3x + 10 = 0",
+      "x^2 - 7x - 10 = 0",
+      "x^2 - 7x + 10 = 0"
+    ],
+    "correctIndex": 3,
+    "explanation": "If the roots are 2 and 5, the equation is (x - 2)(x - 5) = 0, which expands to x^2 - 7x + 10 = 0.",
+    "hint": "Build the equation from (x - root1)(x - root2) = 0.",
+    "tags": [
+      "quadratic_equations"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-104",
+    "category": "Numerical Reasoning",
+    "topic": "Quadratic Equations",
+    "difficulty": "Hard",
+    "question": "What is the minimum value of x^2 - 6x + 11?",
+    "options": [
+      "1",
+      "2",
+      "11",
+      "3"
+    ],
+    "correctIndex": 1,
+    "explanation": "Complete the square: x^2 - 6x + 11 = (x - 3)^2 + 2. The minimum is 2 when x = 3.",
+    "hint": "Complete the square to find the vertex.",
+    "tags": [
+      "quadratic_equations",
+      "minimum"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-105",
+    "category": "Numerical Reasoning",
+    "topic": "Quadratic Equations",
+    "difficulty": "Easy",
+    "question": "What are the roots of x^2 + 2x - 8 = 0?",
+    "options": [
+      "-2 and -4",
+      "2 and 4",
+      "-2 and 4",
+      "2 and -4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Factor: (x + 4)(x - 2) = 0, so x = -4 or x = 2.",
+    "hint": "Find factors of -8 that add to 2.",
+    "tags": [
+      "quadratic_equations"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-106",
+    "category": "Numerical Reasoning",
+    "topic": "Quadratic Equations",
+    "difficulty": "Hard",
+    "question": "One root of x^2 - kx + 12 = 0 is 3. What is k?",
+    "options": [
+      "5",
+      "12",
+      "7",
+      "4"
+    ],
+    "correctIndex": 2,
+    "explanation": "Substitute x = 3: 9 - 3k + 12 = 0, so 21 - 3k = 0 and k = 7.",
+    "hint": "Substitute the known root into the equation.",
+    "tags": [
+      "quadratic_equations"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-107",
+    "category": "Numerical Reasoning",
+    "topic": "Quadratic Equations",
+    "difficulty": "Easy",
+    "question": "What are the roots of 3x^2 - 12 = 0?",
+    "options": [
+      "2 only",
+      "0 and 2",
+      "2 and -2",
+      "4 and -4"
+    ],
+    "correctIndex": 2,
+    "explanation": "3x^2 = 12, so x^2 = 4 and x = 2 or x = -2.",
+    "hint": "Divide by 3 before taking the square root.",
+    "tags": [
+      "quadratic_equations"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-108",
+    "category": "Numerical Reasoning",
+    "topic": "Inequalities",
+    "difficulty": "Easy",
+    "question": "Solve the inequality 2x - 3 < 7.",
+    "options": [
+      "x > 5",
+      "x < 5",
+      "x > 2",
+      "x < 2"
+    ],
+    "correctIndex": 1,
+    "explanation": "Add 3: 2x < 10. Divide by 2: x < 5.",
+    "hint": "Treat it like an equation, keeping the inequality sign.",
+    "tags": [
+      "inequalities"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-109",
+    "category": "Numerical Reasoning",
+    "topic": "Inequalities",
+    "difficulty": "Easy",
+    "question": "Solve the inequality -3x >= 12.",
+    "options": [
+      "x <= 4",
+      "x <= -4",
+      "x >= -4",
+      "x >= 4"
+    ],
+    "correctIndex": 1,
+    "explanation": "Divide by -3 and reverse the inequality: x <= -4.",
+    "hint": "Dividing by a negative number flips the inequality.",
+    "tags": [
+      "inequalities"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-110",
+    "category": "Numerical Reasoning",
+    "topic": "Inequalities",
+    "difficulty": "Medium",
+    "question": "Solve the inequality 5 - 2x > 1.",
+    "options": [
+      "x > 3",
+      "x < 3",
+      "x < 2",
+      "x > 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Subtract 5: -2x > -4. Divide by -2 and flip: x < 2.",
+    "hint": "Remember to reverse the sign when dividing by a negative.",
+    "tags": [
+      "inequalities"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-111",
+    "category": "Numerical Reasoning",
+    "topic": "Inequalities",
+    "difficulty": "Medium",
+    "question": "Solve the inequality |x - 3| < 2.",
+    "options": [
+      "x > 1",
+      "x < 5",
+      "1 < x < 5",
+      "x < 1 or x > 5"
+    ],
+    "correctIndex": 2,
+    "explanation": "The inequality means -2 < x - 3 < 2. Add 3 throughout: 1 < x < 5.",
+    "hint": "Rewrite absolute value as a compound inequality.",
+    "tags": [
+      "inequalities",
+      "absolute_value"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-112",
+    "category": "Numerical Reasoning",
+    "topic": "Inequalities",
+    "difficulty": "Medium",
+    "question": "Solve the inequality x^2 - 5x + 6 < 0.",
+    "options": [
+      "2 < x < 3",
+      "x > 2",
+      "x < 2 or x > 3",
+      "x < 3"
+    ],
+    "correctIndex": 0,
+    "explanation": "Factor: (x - 2)(x - 3) < 0. The product is negative between the roots, so 2 < x < 3.",
+    "hint": "Find the roots, then test the interval between them.",
+    "tags": [
+      "inequalities",
+      "quadratic"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-113",
+    "category": "Numerical Reasoning",
+    "topic": "Inequalities",
+    "difficulty": "Medium",
+    "question": "How many integers satisfy both x > 2 and x <= 6?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctIndex": 1,
+    "explanation": "The integers are 3, 4, 5 and 6, so there are 4.",
+    "hint": "List the integers in the overlap.",
+    "tags": [
+      "inequalities",
+      "integers"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-114",
+    "category": "Numerical Reasoning",
+    "topic": "Inequalities",
+    "difficulty": "Easy",
+    "question": "What is the largest integer x for which 3x + 4 <= 19?",
+    "options": [
+      "7",
+      "4",
+      "6",
+      "5"
+    ],
+    "correctIndex": 3,
+    "explanation": "3x <= 15, so x <= 5. The largest integer is 5.",
+    "hint": "Solve the inequality first.",
+    "tags": [
+      "inequalities",
+      "integers"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-115",
+    "category": "Numerical Reasoning",
+    "topic": "Inequalities",
+    "difficulty": "Medium",
+    "question": "Solve the inequality 2x + 1 > 3x - 5.",
+    "options": [
+      "x < 6",
+      "x > 6",
+      "x < 4",
+      "x > 4"
+    ],
+    "correctIndex": 0,
+    "explanation": "Subtract 2x: 1 > x - 5. Add 5: 6 > x, so x < 6.",
+    "hint": "Collect x terms on one side.",
+    "tags": [
+      "inequalities"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-116",
+    "category": "Numerical Reasoning",
+    "topic": "Inequalities",
+    "difficulty": "Medium",
+    "question": "Solve the inequality x^2 >= 9.",
+    "options": [
+      "x <= -3 or x >= 3",
+      "x >= 3",
+      "-3 <= x <= 3",
+      "x <= -3"
+    ],
+    "correctIndex": 0,
+    "explanation": "x^2 - 9 >= 0, so (x - 3)(x + 3) >= 0. The product is non-negative outside the roots: x <= -3 or x >= 3.",
+    "hint": "The solution lies outside the interval between the roots.",
+    "tags": [
+      "inequalities",
+      "quadratic"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-117",
+    "category": "Numerical Reasoning",
+    "topic": "Inequalities",
+    "difficulty": "Easy",
+    "question": "Solve the inequality 4x - 7 < 2x + 3.",
+    "options": [
+      "x < 5",
+      "x > 5",
+      "x < 2",
+      "x > 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Subtract 2x: 2x - 7 < 3. Add 7: 2x < 10. x < 5.",
+    "hint": "Collect x terms first.",
+    "tags": [
+      "inequalities"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-118",
+    "category": "Numerical Reasoning",
+    "topic": "Inequalities",
+    "difficulty": "Easy",
+    "question": "How many integer values of x satisfy 1 < x < 4?",
+    "options": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctIndex": 2,
+    "explanation": "The integers strictly between 1 and 4 are 2 and 3, so there are 2.",
+    "hint": "Do not include the endpoints.",
+    "tags": [
+      "inequalities",
+      "integers"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-119",
+    "category": "Numerical Reasoning",
+    "topic": "Inequalities",
+    "difficulty": "Medium",
+    "question": "Solve the inequality |2x - 1| <= 5.",
+    "options": [
+      "x >= -2",
+      "-2 <= x <= 3",
+      "-3 <= x <= 2",
+      "x <= 3"
+    ],
+    "correctIndex": 1,
+    "explanation": "The inequality means -5 <= 2x - 1 <= 5. Add 1: -4 <= 2x <= 6. Divide by 2: -2 <= x <= 3.",
+    "hint": "Rewrite as a compound inequality and isolate x.",
+    "tags": [
+      "inequalities",
+      "absolute_value"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-120",
+    "category": "Numerical Reasoning",
+    "topic": "Exponents",
+    "difficulty": "Easy",
+    "question": "Simplify 2^5 x 2^3.",
+    "options": [
+      "2^15",
+      "2^2 = 4",
+      "2^8 = 256",
+      "4^8"
+    ],
+    "correctIndex": 2,
+    "explanation": "When multiplying powers with the same base, add the exponents: 5 + 3 = 8, so 2^8 = 256.",
+    "hint": "Add exponents when multiplying like bases.",
+    "tags": [
+      "exponents"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-121",
+    "category": "Numerical Reasoning",
+    "topic": "Exponents",
+    "difficulty": "Medium",
+    "question": "Simplify (3^4)^2.",
+    "options": [
+      "3^6 = 729",
+      "3^8 = 6,561",
+      "3^2 = 9",
+      "9^2 = 81"
+    ],
+    "correctIndex": 1,
+    "explanation": "When raising a power to a power, multiply the exponents: 4 x 2 = 8, so 3^8 = 6,561. The trap 9^4 is numerically the same value, so it is not offered as a distractor.",
+    "hint": "Multiply the exponents.",
+    "tags": [
+      "exponents"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-122",
+    "category": "Numerical Reasoning",
+    "topic": "Exponents",
+    "difficulty": "Easy",
+    "question": "What is 5^0?",
+    "options": [
+      "5",
+      "1",
+      "25",
+      "0"
+    ],
+    "correctIndex": 1,
+    "explanation": "Any non-zero number raised to the power 0 equals 1.",
+    "hint": "This is a standard exponent rule.",
+    "tags": [
+      "exponents"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-123",
+    "category": "Numerical Reasoning",
+    "topic": "Exponents",
+    "difficulty": "Easy",
+    "question": "Solve for x: 2^x = 32.",
+    "options": [
+      "5",
+      "6",
+      "16",
+      "4"
+    ],
+    "correctIndex": 0,
+    "explanation": "32 = 2^5, so x = 5.",
+    "hint": "Express 32 as a power of 2.",
+    "tags": [
+      "exponents"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-124",
+    "category": "Numerical Reasoning",
+    "topic": "Exponents",
+    "difficulty": "Medium",
+    "question": "What is 27^(2/3)?",
+    "options": [
+      "18",
+      "81",
+      "9",
+      "3"
+    ],
+    "correctIndex": 2,
+    "explanation": "27^(2/3) = (27^(1/3))^2 = 3^2 = 9.",
+    "hint": "Take the cube root first, then square.",
+    "tags": [
+      "exponents",
+      "fractional_powers"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-125",
+    "category": "Numerical Reasoning",
+    "topic": "Exponents",
+    "difficulty": "Medium",
+    "question": "What is 16^(3/4)?",
+    "options": [
+      "64",
+      "4",
+      "8",
+      "12"
+    ],
+    "correctIndex": 2,
+    "explanation": "16^(3/4) = (16^(1/4))^3 = 2^3 = 8.",
+    "hint": "Take the fourth root first.",
+    "tags": [
+      "exponents"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-126",
+    "category": "Numerical Reasoning",
+    "topic": "Exponents",
+    "difficulty": "Medium",
+    "question": "Simplify (x^3 y^2) / (x y).",
+    "options": [
+      "x^3 y",
+      "x^2 y^2",
+      "x^2 y",
+      "x^4 y^3"
+    ],
+    "correctIndex": 2,
+    "explanation": "Subtract exponents for like bases: x^(3-1) y^(2-1) = x^2 y.",
+    "hint": "Subtract the exponent in the denominator from the exponent in the numerator.",
+    "tags": [
+      "exponents",
+      "algebra"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-127",
+    "category": "Numerical Reasoning",
+    "topic": "Exponents",
+    "difficulty": "Easy",
+    "question": "What is 2^-3?",
+    "options": [
+      "-8",
+      "8",
+      "-1/8",
+      "1/8"
+    ],
+    "correctIndex": 3,
+    "explanation": "A negative exponent gives the reciprocal: 2^-3 = 1/2^3 = 1/8.",
+    "hint": "Move the power to the denominator.",
+    "tags": [
+      "exponents",
+      "negative_powers"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-128",
+    "category": "Numerical Reasoning",
+    "topic": "Exponents",
+    "difficulty": "Easy",
+    "question": "Simplify 10^5 / 10^2.",
+    "options": [
+      "1,000",
+      "10,000",
+      "100",
+      "100,000"
+    ],
+    "correctIndex": 0,
+    "explanation": "Subtract exponents: 10^(5-2) = 10^3 = 1,000.",
+    "hint": "Subtract the exponents when dividing like bases.",
+    "tags": [
+      "exponents"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-129",
+    "category": "Numerical Reasoning",
+    "topic": "Exponents",
+    "difficulty": "Easy",
+    "question": "What is 4^(1/2) + 9^(1/2)?",
+    "options": [
+      "6",
+      "36",
+      "13",
+      "5"
+    ],
+    "correctIndex": 3,
+    "explanation": "4^(1/2) = 2 and 9^(1/2) = 3, so the sum is 5.",
+    "hint": "A power of 1/2 is a square root.",
+    "tags": [
+      "exponents",
+      "roots"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-130",
+    "category": "Numerical Reasoning",
+    "topic": "Exponents",
+    "difficulty": "Medium",
+    "question": "Simplify (2^3)^2 / 2^4.",
+    "options": [
+      "2",
+      "16",
+      "8",
+      "4"
+    ],
+    "correctIndex": 3,
+    "explanation": "(2^3)^2 = 2^6. Dividing by 2^4 gives 2^2 = 4.",
+    "hint": "Apply the power rule first, then subtract exponents.",
+    "tags": [
+      "exponents"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-131",
+    "category": "Numerical Reasoning",
+    "topic": "Exponents",
+    "difficulty": "Easy",
+    "question": "Simplify 3^4 x 3^-2.",
+    "options": [
+      "27",
+      "9",
+      "81",
+      "3"
+    ],
+    "correctIndex": 1,
+    "explanation": "Add exponents: 4 + (-2) = 2, so 3^2 = 9.",
+    "hint": "A negative exponent reduces the total exponent.",
+    "tags": [
+      "exponents"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-132",
+    "category": "Numerical Reasoning",
+    "topic": "Sequences & Series",
+    "difficulty": "Easy",
+    "question": "What is the 15th term of the arithmetic sequence 3, 7, 11, ...?",
+    "options": [
+      "59",
+      "63",
+      "55",
+      "57"
+    ],
+    "correctIndex": 0,
+    "explanation": "First term a = 3 and common difference d = 4. The 15th term is a + 14d = 3 + 56 = 59.",
+    "hint": "Use a + (n - 1)d.",
+    "tags": [
+      "arithmetic_sequence"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-133",
+    "category": "Numerical Reasoning",
+    "topic": "Sequences & Series",
+    "difficulty": "Medium",
+    "question": "What is the sum of the first 20 terms of 2, 5, 8, ...?",
+    "options": [
+      "610",
+      "580",
+      "600",
+      "620"
+    ],
+    "correctIndex": 0,
+    "explanation": "a = 2, d = 3, n = 20. Sum = n/2 [2a + (n - 1)d] = 10[4 + 57] = 610.",
+    "hint": "Use the arithmetic-series sum formula.",
+    "tags": [
+      "arithmetic_series"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-134",
+    "category": "Numerical Reasoning",
+    "topic": "Sequences & Series",
+    "difficulty": "Medium",
+    "question": "What is the 6th term of the geometric sequence 2, 6, 18, ...?",
+    "options": [
+      "162",
+      "486",
+      "729",
+      "324"
+    ],
+    "correctIndex": 1,
+    "explanation": "First term a = 2 and ratio r = 3. The 6th term is a r^5 = 2 x 243 = 486.",
+    "hint": "Use a r^(n - 1).",
+    "tags": [
+      "geometric_sequence"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-135",
+    "category": "Numerical Reasoning",
+    "topic": "Sequences & Series",
+    "difficulty": "Medium",
+    "question": "What is the sum of 1 + 2 + 4 + 8 + ... + 2^9?",
+    "options": [
+      "2,047",
+      "511",
+      "1,024",
+      "1,023"
+    ],
+    "correctIndex": 3,
+    "explanation": "This is a geometric series with a = 1, r = 2 and 10 terms. Sum = (2^10 - 1)/(2 - 1) = 1,023.",
+    "hint": "Use the geometric-series sum formula with 10 terms.",
+    "tags": [
+      "geometric_series"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-136",
+    "category": "Numerical Reasoning",
+    "topic": "Sequences & Series",
+    "difficulty": "Easy",
+    "question": "What is the missing term: 5, 10, 20, ?, 80?",
+    "options": [
+      "30",
+      "35",
+      "45",
+      "40"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each term doubles, so the missing term is 20 x 2 = 40.",
+    "hint": "Check the ratio between consecutive terms.",
+    "tags": [
+      "geometric_sequence"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-137",
+    "category": "Numerical Reasoning",
+    "topic": "Sequences & Series",
+    "difficulty": "Easy",
+    "question": "What is the 20th term of the arithmetic sequence 7, 12, 17, ...?",
+    "options": [
+      "97",
+      "102",
+      "107",
+      "100"
+    ],
+    "correctIndex": 1,
+    "explanation": "a = 7, d = 5. The 20th term is 7 + 19 x 5 = 102.",
+    "hint": "Use a + (n - 1)d.",
+    "tags": [
+      "arithmetic_sequence"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-138",
+    "category": "Numerical Reasoning",
+    "topic": "Sequences & Series",
+    "difficulty": "Easy",
+    "question": "What is the sum of the integers from 1 to 50?",
+    "options": [
+      "2,550",
+      "1,275",
+      "1,250",
+      "1,300"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sum = n(n + 1)/2 = 50 x 51/2 = 1,275.",
+    "hint": "Use the formula for the sum of the first n integers.",
+    "tags": [
+      "series"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-139",
+    "category": "Numerical Reasoning",
+    "topic": "Sequences & Series",
+    "difficulty": "Medium",
+    "question": "What is the sum of the first 5 terms of 3, 9, 27, ...?",
+    "options": [
+      "360",
+      "363",
+      "729",
+      "243"
+    ],
+    "correctIndex": 1,
+    "explanation": "a = 3, r = 3, n = 5. Sum = 3(3^5 - 1)/(3 - 1) = 3 x 242/2 = 363.",
+    "hint": "Use the finite geometric-series formula.",
+    "tags": [
+      "geometric_series"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-140",
+    "category": "Numerical Reasoning",
+    "topic": "Sequences & Series",
+    "difficulty": "Medium",
+    "question": "What is the next term: 2, 5, 10, 17, 26, ?",
+    "options": [
+      "37",
+      "35",
+      "36",
+      "39"
+    ],
+    "correctIndex": 0,
+    "explanation": "Differences are 3, 5, 7, 9. The next difference is 11, so 26 + 11 = 37.",
+    "hint": "Look at the differences between consecutive terms.",
+    "tags": [
+      "sequence",
+      "differences"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-141",
+    "category": "Numerical Reasoning",
+    "topic": "Sequences & Series",
+    "difficulty": "Hard",
+    "question": "An arithmetic sequence has 10th term 25 and 15th term 40. What is its 20th term?",
+    "options": [
+      "52",
+      "55",
+      "50",
+      "60"
+    ],
+    "correctIndex": 1,
+    "explanation": "The difference over 5 terms is 15, so d = 3. The 20th term is the 15th term plus 5d = 40 + 15 = 55.",
+    "hint": "Find the common difference from the gap between the two known terms.",
+    "tags": [
+      "arithmetic_sequence"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-142",
+    "category": "Numerical Reasoning",
+    "topic": "Number Theory",
+    "difficulty": "Medium",
+    "question": "How many prime numbers are there between 10 and 30?",
+    "options": [
+      "5",
+      "7",
+      "6",
+      "8"
+    ],
+    "correctIndex": 2,
+    "explanation": "The primes are 11, 13, 17, 19, 23 and 29, so there are 6.",
+    "hint": "Check divisibility by 2, 3 and 5 only.",
+    "tags": [
+      "primes",
+      "counting"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-143",
+    "category": "Numerical Reasoning",
+    "topic": "Number Theory",
+    "difficulty": "Easy",
+    "question": "What is the sum of the first five prime numbers?",
+    "options": [
+      "26",
+      "30",
+      "28",
+      "27"
+    ],
+    "correctIndex": 2,
+    "explanation": "The first five primes are 2, 3, 5, 7 and 11. Their sum is 28.",
+    "hint": "Start from 2 and list primes in order.",
+    "tags": [
+      "primes",
+      "sum"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-144",
+    "category": "Numerical Reasoning",
+    "topic": "Number Theory",
+    "difficulty": "Easy",
+    "question": "What is the largest prime factor of 84?",
+    "options": [
+      "5",
+      "3",
+      "11",
+      "7"
+    ],
+    "correctIndex": 3,
+    "explanation": "84 = 2^2 x 3 x 7, so the largest prime factor is 7.",
+    "hint": "Write 84 as a product of primes.",
+    "tags": [
+      "prime_factorization"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-145",
+    "category": "Numerical Reasoning",
+    "topic": "Number Theory",
+    "difficulty": "Easy",
+    "question": "What is the greatest common divisor of 36 and 60?",
+    "options": [
+      "6",
+      "18",
+      "24",
+      "12"
+    ],
+    "correctIndex": 3,
+    "explanation": "36 = 2^2 x 3^2 and 60 = 2^2 x 3 x 5. The common factor is 2^2 x 3 = 12.",
+    "hint": "Take the lowest power of each shared prime.",
+    "tags": [
+      "gcd"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-146",
+    "category": "Numerical Reasoning",
+    "topic": "Number Theory",
+    "difficulty": "Easy",
+    "question": "What is the least common multiple of 12 and 18?",
+    "options": [
+      "36",
+      "24",
+      "72",
+      "48"
+    ],
+    "correctIndex": 0,
+    "explanation": "12 = 2^2 x 3 and 18 = 2 x 3^2. The LCM is 2^2 x 3^2 = 36.",
+    "hint": "Take the highest power of each prime.",
+    "tags": [
+      "lcm"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-147",
+    "category": "Numerical Reasoning",
+    "topic": "Number Theory",
+    "difficulty": "Medium",
+    "question": "What is the smallest positive integer divisible by 4, 6 and 8?",
+    "options": [
+      "24",
+      "12",
+      "36",
+      "48"
+    ],
+    "correctIndex": 0,
+    "explanation": "LCM of 4, 6 and 8: 4 = 2^2, 6 = 2 x 3, 8 = 2^3. LCM = 2^3 x 3 = 24.",
+    "hint": "Find the LCM of all three numbers.",
+    "tags": [
+      "lcm"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-148",
+    "category": "Numerical Reasoning",
+    "topic": "Number Theory",
+    "difficulty": "Hard",
+    "question": "What is the remainder when 2^10 is divided by 7?",
+    "options": [
+      "2",
+      "1",
+      "4",
+      "6"
+    ],
+    "correctIndex": 0,
+    "explanation": "2^3 = 8 leaves remainder 1 modulo 7. Since 10 = 3 x 3 + 1, 2^10 = (2^3)^3 x 2, which leaves 1 x 2 = 2.",
+    "hint": "Find a small power that leaves remainder 1.",
+    "tags": [
+      "remainders",
+      "modular_arithmetic"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-149",
+    "category": "Numerical Reasoning",
+    "topic": "Number Theory",
+    "difficulty": "Medium",
+    "question": "How many positive factors does 72 have?",
+    "options": [
+      "10",
+      "12",
+      "14",
+      "11"
+    ],
+    "correctIndex": 1,
+    "explanation": "72 = 2^3 x 3^2. The number of factors is (3 + 1)(2 + 1) = 12.",
+    "hint": "Add one to each exponent and multiply.",
+    "tags": [
+      "factors",
+      "divisors"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-150",
+    "category": "Numerical Reasoning",
+    "topic": "Number Theory",
+    "difficulty": "Medium",
+    "question": "How many twin-prime pairs are there between 10 and 20?",
+    "options": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctIndex": 2,
+    "explanation": "The twin-prime pairs are (11, 13) and (17, 19), so there are 2.",
+    "hint": "Twin primes differ by 2.",
+    "tags": [
+      "primes",
+      "twin_primes"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-151",
+    "category": "Numerical Reasoning",
+    "topic": "Number Theory",
+    "difficulty": "Easy",
+    "question": "What is the smallest digit that makes 3_4 divisible by 9?",
+    "options": [
+      "4",
+      "3",
+      "1",
+      "2"
+    ],
+    "correctIndex": 3,
+    "explanation": "The digit sum is 3 + x + 4 = 7 + x. For divisibility by 9, 7 + x must be 9, so x = 2.",
+    "hint": "A number is divisible by 9 when its digit sum is divisible by 9.",
+    "tags": [
+      "divisibility"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-152",
+    "category": "Numerical Reasoning",
+    "topic": "Number Theory",
+    "difficulty": "Easy",
+    "question": "What is the greatest common divisor of 48 and 180?",
+    "options": [
+      "24",
+      "6",
+      "18",
+      "12"
+    ],
+    "correctIndex": 3,
+    "explanation": "48 = 2^4 x 3 and 180 = 2^2 x 3^2 x 5. The GCD is 2^2 x 3 = 12.",
+    "hint": "Use prime factorisation with the lowest shared powers.",
+    "tags": [
+      "gcd"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-153",
+    "category": "Numerical Reasoning",
+    "topic": "Number Theory",
+    "difficulty": "Medium",
+    "question": "How many distinct prime factors does 60 have?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctIndex": 1,
+    "explanation": "60 = 2^2 x 3 x 5, so the distinct prime factors are 2, 3 and 5: three factors.",
+    "hint": "Factorise first, then count different primes.",
+    "tags": [
+      "prime_factorization"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-154",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Triangles",
+    "difficulty": "Easy",
+    "question": "A right triangle has legs of length 3 and 4. What is the hypotenuse?",
+    "options": [
+      "5",
+      "25",
+      "6",
+      "7"
+    ],
+    "correctIndex": 0,
+    "explanation": "By Pythagoras, hypotenuse^2 = 3^2 + 4^2 = 9 + 16 = 25, so the hypotenuse is 5.",
+    "hint": "Use a^2 + b^2 = c^2.",
+    "tags": [
+      "pythagoras",
+      "triangles"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-155",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Triangles",
+    "difficulty": "Easy",
+    "question": "A right triangle has legs of length 5 and 12. What is the hypotenuse?",
+    "options": [
+      "15",
+      "17",
+      "169",
+      "13"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hypotenuse^2 = 25 + 144 = 169, so the hypotenuse is 13.",
+    "hint": "Recognise the 5-12-13 triple.",
+    "tags": [
+      "pythagoras"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-156",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Triangles",
+    "difficulty": "Easy",
+    "question": "A right triangle has legs of length 8 and 15. What is the hypotenuse?",
+    "options": [
+      "289",
+      "17",
+      "21",
+      "19"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hypotenuse^2 = 64 + 225 = 289, so the hypotenuse is 17.",
+    "hint": "Use Pythagoras.",
+    "tags": [
+      "pythagoras"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-157",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Triangles",
+    "difficulty": "Easy",
+    "question": "A right triangle has legs of length 7 and 24. What is the hypotenuse?",
+    "options": [
+      "28",
+      "31",
+      "25",
+      "26"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hypotenuse^2 = 49 + 576 = 625, so the hypotenuse is 25.",
+    "hint": "Recognise the 7-24-25 triple.",
+    "tags": [
+      "pythagoras"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-158",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Triangles",
+    "difficulty": "Medium",
+    "question": "In a 30-60-90 triangle, the side opposite 30 degrees is 5 cm. What is the hypotenuse?",
+    "options": [
+      "5√3 cm",
+      "15 cm",
+      "10 cm",
+      "5√2 cm"
+    ],
+    "correctIndex": 2,
+    "explanation": "In a 30-60-90 triangle the sides are in the ratio 1 : √3 : 2. The hypotenuse is twice the shortest side, so 10 cm.",
+    "hint": "The shortest side is opposite 30 degrees.",
+    "tags": [
+      "special_triangles"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-159",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Triangles",
+    "difficulty": "Medium",
+    "question": "In a 45-45-90 triangle, each leg is 6 cm. What is the hypotenuse?",
+    "options": [
+      "3√2 cm",
+      "6√3 cm",
+      "6√2 cm",
+      "12 cm"
+    ],
+    "correctIndex": 2,
+    "explanation": "For a 45-45-90 triangle, hypotenuse = leg x √2 = 6√2 cm.",
+    "hint": "Use the 1 : 1 : √2 ratio.",
+    "tags": [
+      "special_triangles"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-160",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Triangles",
+    "difficulty": "Medium",
+    "question": "A right triangle has legs 6 and 8. What is its area?",
+    "options": [
+      "14",
+      "28",
+      "24",
+      "48"
+    ],
+    "correctIndex": 2,
+    "explanation": "Area = (1/2) x base x height = (1/2) x 6 x 8 = 24.",
+    "hint": "The two legs are perpendicular, so they can serve as base and height.",
+    "tags": [
+      "area",
+      "triangles"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-161",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Triangles",
+    "difficulty": "Medium",
+    "question": "An isosceles triangle has equal sides of 13 cm and a base of 10 cm. What is its area?",
+    "options": [
+      "65 cm²",
+      "60 cm²",
+      "120 cm²",
+      "48 cm²"
+    ],
+    "correctIndex": 1,
+    "explanation": "Drop a perpendicular from the apex; it bisects the base into 5 cm halves. Height = √(13² - 5²) = √144 = 12 cm. Area = (1/2) x 10 x 12 = 60 cm².",
+    "hint": "Use the perpendicular height and Pythagoras.",
+    "tags": [
+      "area",
+      "isosceles"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-162",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Triangles",
+    "difficulty": "Easy",
+    "question": "A triangle has sides 4 and 7. Which is the smallest integer length the third side can have?",
+    "options": [
+      "5",
+      "3",
+      "11",
+      "4"
+    ],
+    "correctIndex": 3,
+    "explanation": "The third side must be greater than 7 - 4 = 3 and less than 7 + 4 = 11. The smallest integer greater than 3 is 4.",
+    "hint": "Apply the triangle inequality.",
+    "tags": [
+      "triangle_inequality"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-163",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Triangles",
+    "difficulty": "Medium",
+    "question": "Two similar triangles have corresponding sides in the ratio 2:3. What is the ratio of their areas?",
+    "options": [
+      "3:2",
+      "8:27",
+      "2:3",
+      "4:9"
+    ],
+    "correctIndex": 3,
+    "explanation": "Area scales with the square of the linear ratio, so (2/3)^2 = 4/9.",
+    "hint": "Square the side ratio to compare areas.",
+    "tags": [
+      "similar_triangles",
+      "area"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-164",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Triangles",
+    "difficulty": "Medium",
+    "question": "What is the area of an equilateral triangle with side 6 cm?",
+    "options": [
+      "36 cm²",
+      "18√3 cm²",
+      "9√3 cm²",
+      "12√3 cm²"
+    ],
+    "correctIndex": 2,
+    "explanation": "Area = (√3/4) x side² = (√3/4) x 36 = 9√3 cm².",
+    "hint": "Use the equilateral-triangle area formula.",
+    "tags": [
+      "area",
+      "equilateral"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-165",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Circles",
+    "difficulty": "Easy",
+    "question": "What is the circumference of a circle with radius 7 cm?",
+    "options": [
+      "14π cm",
+      "28π cm",
+      "49π cm",
+      "7π cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "Circumference = 2πr = 2π x 7 = 14π cm.",
+    "hint": "Use C = 2πr.",
+    "tags": [
+      "circles",
+      "circumference"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-166",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Circles",
+    "difficulty": "Easy",
+    "question": "What is the area of a circle with radius 10 cm?",
+    "options": [
+      "100π cm²",
+      "10π cm²",
+      "20π cm²",
+      "50π cm²"
+    ],
+    "correctIndex": 0,
+    "explanation": "Area = πr² = π x 10² = 100π cm².",
+    "hint": "Use A = πr².",
+    "tags": [
+      "circles",
+      "area"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-167",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Circles",
+    "difficulty": "Medium",
+    "question": "A circle has circumference 44π cm. What is its radius?",
+    "options": [
+      "22 cm",
+      "11 cm",
+      "7 cm",
+      "44 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "2πr = 44π, so r = 22 cm.",
+    "hint": "Divide the circumference by 2π.",
+    "tags": [
+      "circles",
+      "circumference"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-168",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Circles",
+    "difficulty": "Medium",
+    "question": "What is the length of an arc with central angle 90° in a circle of radius 8 cm?",
+    "options": [
+      "8π cm",
+      "2π cm",
+      "16π cm",
+      "4π cm"
+    ],
+    "correctIndex": 3,
+    "explanation": "Arc length = (90/360) x 2πr = (1/4) x 16π = 4π cm.",
+    "hint": "The arc is a quarter of the circumference.",
+    "tags": [
+      "circles",
+      "arc_length"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-169",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Circles",
+    "difficulty": "Medium",
+    "question": "What is the area of a sector with central angle 60° in a circle of radius 6 cm?",
+    "options": [
+      "12π cm²",
+      "6π cm²",
+      "36π cm²",
+      "3π cm²"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sector area = (60/360) x πr² = (1/6) x 36π = 6π cm².",
+    "hint": "The sector is one sixth of the circle.",
+    "tags": [
+      "circles",
+      "sector_area"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-170",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Circles",
+    "difficulty": "Medium",
+    "question": "A chord of length 16 cm is drawn in a circle of radius 10 cm. What is the distance from the centre to the chord?",
+    "options": [
+      "6 cm",
+      "10 cm",
+      "8 cm",
+      "5 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "The perpendicular from the centre bisects the chord into 8 cm halves. Distance = √(10² - 8²) = √36 = 6 cm.",
+    "hint": "Use a right triangle with the radius and half the chord.",
+    "tags": [
+      "circles",
+      "chord"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-171",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Circles",
+    "difficulty": "Medium",
+    "question": "An angle inscribed in a semicircle is:",
+    "options": [
+      "45°",
+      "60°",
+      "180°",
+      "90°"
+    ],
+    "correctIndex": 3,
+    "explanation": "An angle subtended by a diameter at the circumference is a right angle (Thales' theorem).",
+    "hint": "The diameter subtends a right angle.",
+    "tags": [
+      "circles",
+      "inscribed_angle"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-172",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Circles",
+    "difficulty": "Easy",
+    "question": "What is the area of a circle with diameter 14 cm?",
+    "options": [
+      "28π cm²",
+      "196π cm²",
+      "49π cm²",
+      "14π cm²"
+    ],
+    "correctIndex": 2,
+    "explanation": "Radius = 7 cm. Area = π x 7² = 49π cm².",
+    "hint": "Halve the diameter before using πr².",
+    "tags": [
+      "circles",
+      "area"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-173",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Circles",
+    "difficulty": "Medium",
+    "question": "A circle has area 36π cm². What is its circumference?",
+    "options": [
+      "12π cm",
+      "6π cm",
+      "36π cm",
+      "18π cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "πr² = 36π, so r = 6 cm. Circumference = 2πr = 12π cm.",
+    "hint": "Find the radius from the area first.",
+    "tags": [
+      "circles"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-174",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Circles",
+    "difficulty": "Easy",
+    "question": "Two circles have radii 5 cm and 3 cm, and their centres are 8 cm apart. What is their relationship?",
+    "options": [
+      "Separate",
+      "Externally tangent",
+      "Internally tangent",
+      "Intersecting at two points"
+    ],
+    "correctIndex": 1,
+    "explanation": "The distance between centres equals the sum of the radii (5 + 3 = 8), so the circles touch externally.",
+    "hint": "Compare the centre distance with the sum and difference of the radii.",
+    "tags": [
+      "circles",
+      "tangency"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-175",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Polygons",
+    "difficulty": "Easy",
+    "question": "What is the sum of the interior angles of a hexagon?",
+    "options": [
+      "360°",
+      "720°",
+      "900°",
+      "540°"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sum = (n - 2) x 180° = (6 - 2) x 180° = 720°.",
+    "hint": "Use (n - 2) x 180°.",
+    "tags": [
+      "polygons",
+      "interior_angles"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-176",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Polygons",
+    "difficulty": "Easy",
+    "question": "What is each interior angle of a regular pentagon?",
+    "options": [
+      "135°",
+      "120°",
+      "108°",
+      "90°"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sum of interior angles = (5 - 2) x 180° = 540°. Each angle = 540°/5 = 108°.",
+    "hint": "Find the total, then divide by 5.",
+    "tags": [
+      "polygons",
+      "regular_polygon"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-177",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Polygons",
+    "difficulty": "Medium",
+    "question": "What is each exterior angle of a regular octagon?",
+    "options": [
+      "72°",
+      "60°",
+      "45°",
+      "40°"
+    ],
+    "correctIndex": 2,
+    "explanation": "Exterior angles of a polygon sum to 360°. For 8 sides, each is 360°/8 = 45°.",
+    "hint": "Divide 360° by the number of sides.",
+    "tags": [
+      "polygons",
+      "exterior_angles"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-178",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Polygons",
+    "difficulty": "Medium",
+    "question": "How many diagonals does a decagon have?",
+    "options": [
+      "35",
+      "30",
+      "40",
+      "45"
+    ],
+    "correctIndex": 0,
+    "explanation": "Diagonals = n(n - 3)/2 = 10 x 7/2 = 35.",
+    "hint": "Use n(n - 3)/2.",
+    "tags": [
+      "polygons",
+      "diagonals"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-179",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Polygons",
+    "difficulty": "Medium",
+    "question": "What is the sum of the interior angles of a 12-sided polygon?",
+    "options": [
+      "2,160°",
+      "1,800°",
+      "1,620°",
+      "1,440°"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sum = (12 - 2) x 180° = 10 x 180° = 1,800°.",
+    "hint": "Use (n - 2) x 180°.",
+    "tags": [
+      "polygons"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-180",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Polygons",
+    "difficulty": "Hard",
+    "question": "A regular polygon has an interior angle of 150°. How many sides does it have?",
+    "options": [
+      "10",
+      "12",
+      "18",
+      "15"
+    ],
+    "correctIndex": 1,
+    "explanation": "Exterior angle = 180° - 150° = 30°. Number of sides = 360°/30° = 12.",
+    "hint": "Use the exterior angle to find the number of sides.",
+    "tags": [
+      "polygons",
+      "regular_polygon"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-181",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Polygons",
+    "difficulty": "Medium",
+    "question": "A regular polygon has an exterior angle of 24°. How many sides does it have?",
+    "options": [
+      "15",
+      "12",
+      "14",
+      "16"
+    ],
+    "correctIndex": 0,
+    "explanation": "Number of sides = 360°/24° = 15.",
+    "hint": "Divide 360° by the exterior angle.",
+    "tags": [
+      "polygons"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-182",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Polygons",
+    "difficulty": "Easy",
+    "question": "How many diagonals does a hexagon have?",
+    "options": [
+      "12",
+      "9",
+      "15",
+      "6"
+    ],
+    "correctIndex": 1,
+    "explanation": "Diagonals = 6 x (6 - 3)/2 = 9.",
+    "hint": "Use n(n - 3)/2.",
+    "tags": [
+      "polygons",
+      "diagonals"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-183",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Polygons",
+    "difficulty": "Easy",
+    "question": "What is each interior angle of a regular hexagon?",
+    "options": [
+      "135°",
+      "108°",
+      "120°",
+      "144°"
+    ],
+    "correctIndex": 2,
+    "explanation": "For a hexagon, interior sum = 720°, so each angle is 720°/6 = 120°.",
+    "hint": "Divide the interior sum by 6.",
+    "tags": [
+      "polygons"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-184",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Polygons",
+    "difficulty": "Easy",
+    "question": "What is the sum of the exterior angles of any convex polygon?",
+    "options": [
+      "180°",
+      "540°",
+      "It depends on the number of sides",
+      "360°"
+    ],
+    "correctIndex": 3,
+    "explanation": "The exterior angles of any convex polygon always sum to 360°.",
+    "hint": "This is independent of the number of sides.",
+    "tags": [
+      "polygons",
+      "exterior_angles"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-185",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Polygons",
+    "difficulty": "Medium",
+    "question": "A polygon has interior angles summing to 1,260°. How many sides does it have?",
+    "options": [
+      "11",
+      "9",
+      "8",
+      "10"
+    ],
+    "correctIndex": 1,
+    "explanation": "(n - 2) x 180° = 1,260°, so n - 2 = 7 and n = 9.",
+    "hint": "Divide the sum by 180°, then add 2.",
+    "tags": [
+      "polygons"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-186",
+    "category": "Numerical Reasoning",
+    "topic": "Geometry - Polygons",
+    "difficulty": "Medium",
+    "question": "What is each interior angle of a regular 20-sided polygon?",
+    "options": [
+      "168°",
+      "160°",
+      "164°",
+      "162°"
+    ],
+    "correctIndex": 3,
+    "explanation": "Exterior angle = 360°/20 = 18°. Interior angle = 180° - 18° = 162°.",
+    "hint": "Find the exterior angle first.",
+    "tags": [
+      "polygons"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-187",
+    "category": "Numerical Reasoning",
+    "topic": "Area & Perimeter",
+    "difficulty": "Easy",
+    "question": "What is the area of a rectangle 12 cm by 8 cm?",
+    "options": [
+      "40 cm²",
+      "104 cm²",
+      "96 cm²",
+      "80 cm²"
+    ],
+    "correctIndex": 2,
+    "explanation": "Area = length x width = 12 x 8 = 96 cm².",
+    "hint": "Multiply the two side lengths.",
+    "tags": [
+      "area",
+      "rectangle"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-188",
+    "category": "Numerical Reasoning",
+    "topic": "Area & Perimeter",
+    "difficulty": "Easy",
+    "question": "A square has perimeter 36 cm. What is its area?",
+    "options": [
+      "81 cm²",
+      "144 cm²",
+      "36 cm²",
+      "72 cm²"
+    ],
+    "correctIndex": 0,
+    "explanation": "Side = 36/4 = 9 cm. Area = 9² = 81 cm².",
+    "hint": "Find the side length first.",
+    "tags": [
+      "area",
+      "square"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-189",
+    "category": "Numerical Reasoning",
+    "topic": "Area & Perimeter",
+    "difficulty": "Easy",
+    "question": "What is the area of a triangle with base 10 cm and height 6 cm?",
+    "options": [
+      "30 cm²",
+      "36 cm²",
+      "60 cm²",
+      "16 cm²"
+    ],
+    "correctIndex": 0,
+    "explanation": "Area = (1/2) x base x height = (1/2) x 10 x 6 = 30 cm².",
+    "hint": "Use half base times height.",
+    "tags": [
+      "area",
+      "triangle"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-190",
+    "category": "Numerical Reasoning",
+    "topic": "Area & Perimeter",
+    "difficulty": "Easy",
+    "question": "A circle has area 49π cm². What is its circumference?",
+    "options": [
+      "7π cm",
+      "28π cm",
+      "49π cm",
+      "14π cm"
+    ],
+    "correctIndex": 3,
+    "explanation": "πr² = 49π, so r = 7 cm. Circumference = 2πr = 14π cm.",
+    "hint": "Find the radius from the area.",
+    "tags": [
+      "area",
+      "circles"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-191",
+    "category": "Numerical Reasoning",
+    "topic": "Area & Perimeter",
+    "difficulty": "Medium",
+    "question": "A rectangular field is 20 m by 15 m. Fencing costs $8 per metre. What is the total fencing cost?",
+    "options": [
+      "$640",
+      "$480",
+      "$560",
+      "$600"
+    ],
+    "correctIndex": 2,
+    "explanation": "Perimeter = 2(20 + 15) = 70 m. Cost = 70 x 8 = $560.",
+    "hint": "Find the perimeter before multiplying by the cost.",
+    "tags": [
+      "perimeter",
+      "cost"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-192",
+    "category": "Numerical Reasoning",
+    "topic": "Area & Perimeter",
+    "difficulty": "Easy",
+    "question": "A square has area 64 cm². What is its perimeter?",
+    "options": [
+      "32 cm",
+      "64 cm",
+      "24 cm",
+      "16 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "Side = √64 = 8 cm. Perimeter = 4 x 8 = 32 cm.",
+    "hint": "Find the side length from the area.",
+    "tags": [
+      "perimeter",
+      "square"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-193",
+    "category": "Numerical Reasoning",
+    "topic": "Area & Perimeter",
+    "difficulty": "Medium",
+    "question": "A rectangle has perimeter 40 cm. What is its maximum possible area?",
+    "options": [
+      "120 cm²",
+      "160 cm²",
+      "100 cm²",
+      "80 cm²"
+    ],
+    "correctIndex": 2,
+    "explanation": "For a fixed perimeter, the rectangle with maximum area is a square. Side = 40/4 = 10 cm, area = 100 cm².",
+    "hint": "The maximum-area rectangle with a given perimeter is a square.",
+    "tags": [
+      "area",
+      "optimisation"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-194",
+    "category": "Numerical Reasoning",
+    "topic": "Area & Perimeter",
+    "difficulty": "Hard",
+    "question": "A 2 m wide path surrounds a 20 m by 15 m garden. What is the area of the path?",
+    "options": [
+      "156 m²",
+      "120 m²",
+      "140 m²",
+      "176 m²"
+    ],
+    "correctIndex": 0,
+    "explanation": "The outer rectangle is 24 m by 19 m, with area 456 m². The garden is 300 m². Path area = 456 - 300 = 156 m².",
+    "hint": "Find the outer dimensions by adding the path width on both sides.",
+    "tags": [
+      "area",
+      "path"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-195",
+    "category": "Numerical Reasoning",
+    "topic": "Area & Perimeter",
+    "difficulty": "Medium",
+    "question": "What is the area of a trapezium with parallel sides 12 cm and 8 cm and height 5 cm?",
+    "options": [
+      "60 cm²",
+      "40 cm²",
+      "100 cm²",
+      "50 cm²"
+    ],
+    "correctIndex": 3,
+    "explanation": "Area = (1/2)(a + b)h = (1/2)(12 + 8)(5) = 50 cm².",
+    "hint": "Average the parallel sides, then multiply by the height.",
+    "tags": [
+      "area",
+      "trapezium"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-196",
+    "category": "Numerical Reasoning",
+    "topic": "Area & Perimeter",
+    "difficulty": "Easy",
+    "question": "What is the area of a parallelogram with base 14 cm and height 9 cm?",
+    "options": [
+      "23 cm²",
+      "126 cm²",
+      "252 cm²",
+      "63 cm²"
+    ],
+    "correctIndex": 1,
+    "explanation": "Area = base x height = 14 x 9 = 126 cm².",
+    "hint": "Use base times perpendicular height.",
+    "tags": [
+      "area",
+      "parallelogram"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-197",
+    "category": "Numerical Reasoning",
+    "topic": "Coordinate Geometry",
+    "difficulty": "Easy",
+    "question": "What is the distance from (3, 4) to the origin?",
+    "options": [
+      "1",
+      "25",
+      "7",
+      "5"
+    ],
+    "correctIndex": 3,
+    "explanation": "Distance = √(3² + 4²) = √25 = 5.",
+    "hint": "Use the distance formula.",
+    "tags": [
+      "coordinate_geometry",
+      "distance"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-198",
+    "category": "Numerical Reasoning",
+    "topic": "Coordinate Geometry",
+    "difficulty": "Easy",
+    "question": "What is the distance between (1, 2) and (4, 6)?",
+    "options": [
+      "5",
+      "7",
+      "3",
+      "4"
+    ],
+    "correctIndex": 0,
+    "explanation": "Distance = √[(4 - 1)² + (6 - 2)²] = √(9 + 16) = 5.",
+    "hint": "Apply the distance formula.",
+    "tags": [
+      "coordinate_geometry"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-199",
+    "category": "Numerical Reasoning",
+    "topic": "Coordinate Geometry",
+    "difficulty": "Easy",
+    "question": "What is the midpoint of (2, 4) and (8, 10)?",
+    "options": [
+      "(4, 5)",
+      "(5, 7)",
+      "(10, 14)",
+      "(6, 6)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Midpoint = ((2 + 8)/2, (4 + 10)/2) = (5, 7).",
+    "hint": "Average the x-coordinates and the y-coordinates separately.",
+    "tags": [
+      "coordinate_geometry",
+      "midpoint"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-200",
+    "category": "Numerical Reasoning",
+    "topic": "Coordinate Geometry",
+    "difficulty": "Easy",
+    "question": "What is the slope of the line through (1, 2) and (4, 8)?",
+    "options": [
+      "1/2",
+      "6",
+      "3",
+      "2"
+    ],
+    "correctIndex": 3,
+    "explanation": "Slope = (8 - 2)/(4 - 1) = 6/3 = 2.",
+    "hint": "Rise over run.",
+    "tags": [
+      "coordinate_geometry",
+      "slope"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-201",
+    "category": "Numerical Reasoning",
+    "topic": "Coordinate Geometry",
+    "difficulty": "Easy",
+    "question": "What is the equation of the line with slope 3 and y-intercept 5?",
+    "options": [
+      "y = 3x + 5",
+      "y = -3x + 5",
+      "y = 5x + 3",
+      "y = 3x - 5"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slope-intercept form is y = mx + c, with m = 3 and c = 5.",
+    "hint": "Use y = mx + c.",
+    "tags": [
+      "coordinate_geometry",
+      "line_equation"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-202",
+    "category": "Numerical Reasoning",
+    "topic": "Coordinate Geometry",
+    "difficulty": "Medium",
+    "question": "What is the x-intercept of 2x + 3y = 12?",
+    "options": [
+      "6",
+      "3",
+      "4",
+      "12"
+    ],
+    "correctIndex": 0,
+    "explanation": "Set y = 0: 2x = 12, so x = 6.",
+    "hint": "The x-intercept occurs where y = 0.",
+    "tags": [
+      "coordinate_geometry",
+      "intercepts"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-203",
+    "category": "Numerical Reasoning",
+    "topic": "Coordinate Geometry",
+    "difficulty": "Medium",
+    "question": "What is the y-intercept of 3x - 2y = 8?",
+    "options": [
+      "-8/3",
+      "4",
+      "8/3",
+      "-4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Set x = 0: -2y = 8, so y = -4.",
+    "hint": "The y-intercept occurs where x = 0.",
+    "tags": [
+      "coordinate_geometry",
+      "intercepts"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-204",
+    "category": "Numerical Reasoning",
+    "topic": "Coordinate Geometry",
+    "difficulty": "Medium",
+    "question": "What is the equation of the line parallel to y = 2x + 1 that passes through (0, 4)?",
+    "options": [
+      "y = 4x + 1",
+      "y = 2x + 4",
+      "y = -2x + 4",
+      "y = 2x + 1"
+    ],
+    "correctIndex": 1,
+    "explanation": "Parallel lines have the same slope, so m = 2. With y-intercept 4, the equation is y = 2x + 4.",
+    "hint": "Parallel lines share the same slope.",
+    "tags": [
+      "coordinate_geometry",
+      "parallel"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-205",
+    "category": "Numerical Reasoning",
+    "topic": "Coordinate Geometry",
+    "difficulty": "Medium",
+    "question": "What is the slope of a line perpendicular to a line with slope 2/3?",
+    "options": [
+      "2/3",
+      "3/2",
+      "-2/3",
+      "-3/2"
+    ],
+    "correctIndex": 3,
+    "explanation": "Perpendicular slopes are negative reciprocals: -1/(2/3) = -3/2.",
+    "hint": "Flip the fraction and change the sign.",
+    "tags": [
+      "coordinate_geometry",
+      "perpendicular"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-206",
+    "category": "Numerical Reasoning",
+    "topic": "Coordinate Geometry",
+    "difficulty": "Medium",
+    "question": "What is the area of the triangle with vertices (0,0), (4,0) and (0,3)?",
+    "options": [
+      "12",
+      "5",
+      "6",
+      "7"
+    ],
+    "correctIndex": 2,
+    "explanation": "The triangle is right-angled at the origin with legs 4 and 3. Area = (1/2) x 4 x 3 = 6.",
+    "hint": "Use the two intercepts as perpendicular legs.",
+    "tags": [
+      "coordinate_geometry",
+      "area"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-207",
+    "category": "Numerical Reasoning",
+    "topic": "Permutations & Combinations",
+    "difficulty": "Easy",
+    "question": "How many ways can 5 distinct books be arranged on a shelf?",
+    "options": [
+      "120",
+      "720",
+      "25",
+      "60"
+    ],
+    "correctIndex": 0,
+    "explanation": "5! = 5 x 4 x 3 x 2 x 1 = 120.",
+    "hint": "Use the factorial of the number of items.",
+    "tags": [
+      "permutations"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-208",
+    "category": "Numerical Reasoning",
+    "topic": "Permutations & Combinations",
+    "difficulty": "Medium",
+    "question": "What is the value of 7P3?",
+    "options": [
+      "210",
+      "35",
+      "343",
+      "840"
+    ],
+    "correctIndex": 0,
+    "explanation": "7P3 = 7!/(7 - 3)! = 7 x 6 x 5 = 210.",
+    "hint": "Multiply three descending factors starting from 7.",
+    "tags": [
+      "permutations"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-209",
+    "category": "Numerical Reasoning",
+    "topic": "Permutations & Combinations",
+    "difficulty": "Medium",
+    "question": "What is the value of 7C3?",
+    "options": [
+      "210",
+      "343",
+      "21",
+      "35"
+    ],
+    "correctIndex": 3,
+    "explanation": "7C3 = 7!/(3! x 4!) = (7 x 6 x 5)/(3 x 2 x 1) = 35.",
+    "hint": "Divide 7P3 by 3!.",
+    "tags": [
+      "combinations"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-210",
+    "category": "Numerical Reasoning",
+    "topic": "Permutations & Combinations",
+    "difficulty": "Hard",
+    "question": "How many distinct arrangements are there of the letters in LEVEL?",
+    "options": [
+      "60",
+      "20",
+      "120",
+      "30"
+    ],
+    "correctIndex": 3,
+    "explanation": "LEVEL has 5 letters with L repeated twice and E repeated twice. Arrangements = 5!/(2! x 2!) = 120/4 = 30.",
+    "hint": "Divide by the factorials of repeated letters.",
+    "tags": [
+      "permutations",
+      "repeated_letters"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-211",
+    "category": "Numerical Reasoning",
+    "topic": "Permutations & Combinations",
+    "difficulty": "Easy",
+    "question": "How many ways can a committee of 3 be chosen from 8 people?",
+    "options": [
+      "24",
+      "336",
+      "512",
+      "56"
+    ],
+    "correctIndex": 3,
+    "explanation": "8C3 = 8!/(3! x 5!) = (8 x 7 x 6)/(3 x 2 x 1) = 56.",
+    "hint": "Order does not matter, so use combinations.",
+    "tags": [
+      "combinations"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-212",
+    "category": "Numerical Reasoning",
+    "topic": "Permutations & Combinations",
+    "difficulty": "Easy",
+    "question": "If 10 people each shake hands once with every other person, how many handshakes occur?",
+    "options": [
+      "90",
+      "20",
+      "45",
+      "100"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each handshake is a pair: 10C2 = 45.",
+    "hint": "Choose 2 people from 10.",
+    "tags": [
+      "combinations"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-213",
+    "category": "Numerical Reasoning",
+    "topic": "Permutations & Combinations",
+    "difficulty": "Easy",
+    "question": "How many 4-digit PINs are possible if digits may repeat?",
+    "options": [
+      "1,000",
+      "10,000",
+      "5,040",
+      "40"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each of the 4 positions has 10 choices: 10^4 = 10,000.",
+    "hint": "Use the multiplication principle.",
+    "tags": [
+      "permutations",
+      "repetition"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-214",
+    "category": "Numerical Reasoning",
+    "topic": "Permutations & Combinations",
+    "difficulty": "Medium",
+    "question": "In how many ways can 5 people be seated around a circular table?",
+    "options": [
+      "24",
+      "12",
+      "120",
+      "60"
+    ],
+    "correctIndex": 0,
+    "explanation": "Circular arrangements of n people = (n - 1)! = 4! = 24.",
+    "hint": "Fix one person to remove rotational duplicates.",
+    "tags": [
+      "circular_permutations"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-215",
+    "category": "Numerical Reasoning",
+    "topic": "Permutations & Combinations",
+    "difficulty": "Hard",
+    "question": "How many ways can 2 boys be chosen from 5 and 2 girls from 4?",
+    "options": [
+      "20",
+      "35",
+      "120",
+      "60"
+    ],
+    "correctIndex": 3,
+    "explanation": "Choose the boys in 5C2 = 10 ways and the girls in 4C2 = 6 ways. Total = 10 x 6 = 60.",
+    "hint": "Multiply the independent choices.",
+    "tags": [
+      "combinations"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-216",
+    "category": "Numerical Reasoning",
+    "topic": "Permutations & Combinations",
+    "difficulty": "Medium",
+    "question": "How many distinct arrangements are there of the letters in APPLE?",
+    "options": [
+      "60",
+      "24",
+      "20",
+      "120"
+    ],
+    "correctIndex": 0,
+    "explanation": "APPLE has 5 letters with P repeated twice. Arrangements = 5!/2! = 60.",
+    "hint": "Divide by 2! for the repeated P.",
+    "tags": [
+      "permutations"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-217",
+    "category": "Numerical Reasoning",
+    "topic": "Probability",
+    "difficulty": "Easy",
+    "question": "What is the probability of rolling a sum of 7 with two fair dice?",
+    "options": [
+      "1/9",
+      "1/3",
+      "1/6",
+      "1/12"
+    ],
+    "correctIndex": 2,
+    "explanation": "There are 36 equally likely outcomes. Six give a sum of 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1). Probability = 6/36 = 1/6.",
+    "hint": "Count the favourable pairs out of 36.",
+    "tags": [
+      "probability",
+      "dice"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-218",
+    "category": "Numerical Reasoning",
+    "topic": "Probability",
+    "difficulty": "Easy",
+    "question": "What is the probability of getting three heads in three fair coin tosses?",
+    "options": [
+      "3/8",
+      "1/2",
+      "1/4",
+      "1/8"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each toss has probability 1/2 of heads. For three independent tosses: (1/2)^3 = 1/8.",
+    "hint": "Multiply the probabilities of independent events.",
+    "tags": [
+      "probability",
+      "coins"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-219",
+    "category": "Numerical Reasoning",
+    "topic": "Probability",
+    "difficulty": "Easy",
+    "question": "What is the probability of drawing a heart from a standard 52-card deck?",
+    "options": [
+      "1/13",
+      "1/4",
+      "1/2",
+      "4/13"
+    ],
+    "correctIndex": 1,
+    "explanation": "There are 13 hearts in 52 cards, so the probability is 13/52 = 1/4.",
+    "hint": "Count the hearts and divide by 52.",
+    "tags": [
+      "probability",
+      "cards"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-220",
+    "category": "Numerical Reasoning",
+    "topic": "Probability",
+    "difficulty": "Medium",
+    "question": "What is the probability that the sum of two fair dice is greater than 9?",
+    "options": [
+      "1/3",
+      "1/12",
+      "1/9",
+      "1/6"
+    ],
+    "correctIndex": 3,
+    "explanation": "Favourable outcomes: (4,6), (5,5), (5,6), (6,4), (6,5), (6,6) = 6. Probability = 6/36 = 1/6.",
+    "hint": "List the pairs with sums 10, 11 or 12.",
+    "tags": [
+      "probability",
+      "dice"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-221",
+    "category": "Numerical Reasoning",
+    "topic": "Probability",
+    "difficulty": "Easy",
+    "question": "Two fair coins are tossed. What is the probability of at least one head?",
+    "options": [
+      "1/2",
+      "3/4",
+      "1/3",
+      "1/4"
+    ],
+    "correctIndex": 1,
+    "explanation": "The only outcome without a head is TT, with probability 1/4. So P(at least one head) = 1 - 1/4 = 3/4.",
+    "hint": "Use the complement: no heads.",
+    "tags": [
+      "probability",
+      "complement"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-222",
+    "category": "Numerical Reasoning",
+    "topic": "Probability",
+    "difficulty": "Easy",
+    "question": "A bag has 5 red and 3 blue balls. What is the probability of drawing a red ball?",
+    "options": [
+      "5/8",
+      "3/8",
+      "5/3",
+      "1/2"
+    ],
+    "correctIndex": 0,
+    "explanation": "There are 8 balls in total and 5 are red, so the probability is 5/8.",
+    "hint": "Divide the number of red balls by the total.",
+    "tags": [
+      "probability"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-223",
+    "category": "Numerical Reasoning",
+    "topic": "Probability",
+    "difficulty": "Medium",
+    "question": "Two balls are drawn without replacement from a bag of 5 red and 3 blue. What is the probability both are red?",
+    "options": [
+      "25/64",
+      "5/8",
+      "1/4",
+      "5/14"
+    ],
+    "correctIndex": 3,
+    "explanation": "P(first red) = 5/8. With one red removed, P(second red) = 4/7. Product = 20/56 = 5/14.",
+    "hint": "The second draw has a smaller total and one fewer red.",
+    "tags": [
+      "probability",
+      "dependent_events"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-224",
+    "category": "Numerical Reasoning",
+    "topic": "Probability",
+    "difficulty": "Easy",
+    "question": "If P(A) = 0.4 and P(B) = 0.5 and the events are independent, what is P(A and B)?",
+    "options": [
+      "0.1",
+      "0.45",
+      "0.9",
+      "0.2"
+    ],
+    "correctIndex": 3,
+    "explanation": "For independent events, P(A and B) = P(A) x P(B) = 0.4 x 0.5 = 0.2.",
+    "hint": "Multiply the probabilities.",
+    "tags": [
+      "probability",
+      "independent_events"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-225",
+    "category": "Numerical Reasoning",
+    "topic": "Probability",
+    "difficulty": "Medium",
+    "question": "If P(A) = 0.4 and P(B) = 0.5 and the events are independent, what is P(A or B)?",
+    "options": [
+      "0.7",
+      "0.2",
+      "0.9",
+      "0.1"
+    ],
+    "correctIndex": 0,
+    "explanation": "P(A or B) = P(A) + P(B) - P(A and B) = 0.4 + 0.5 - 0.2 = 0.7.",
+    "hint": "Subtract the overlap once.",
+    "tags": [
+      "probability",
+      "union"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-226",
+    "category": "Numerical Reasoning",
+    "topic": "Probability",
+    "difficulty": "Medium",
+    "question": "If P(A and B) = 0.2 and P(B) = 0.5, what is P(A | B)?",
+    "options": [
+      "0.7",
+      "0.1",
+      "0.25",
+      "0.4"
+    ],
+    "correctIndex": 3,
+    "explanation": "P(A | B) = P(A and B)/P(B) = 0.2/0.5 = 0.4.",
+    "hint": "Use the conditional-probability formula.",
+    "tags": [
+      "probability",
+      "conditional"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-227",
+    "category": "Numerical Reasoning",
+    "topic": "Probability",
+    "difficulty": "Medium",
+    "question": "A die is rolled once. What is the probability of getting an even number or a number greater than 3?",
+    "options": [
+      "5/6",
+      "2/3",
+      "1/2",
+      "1/3"
+    ],
+    "correctIndex": 1,
+    "explanation": "Evens: {2, 4, 6}. Greater than 3: {4, 5, 6}. Union: {2, 4, 5, 6} = 4 outcomes. Probability = 4/6 = 2/3.",
+    "hint": "Use inclusion-exclusion on the two sets.",
+    "tags": [
+      "probability",
+      "union"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-228",
+    "category": "Numerical Reasoning",
+    "topic": "Probability",
+    "difficulty": "Hard",
+    "question": "Three independent components each work with probability 0.9. What is the probability all three work?",
+    "options": [
+      "0.9",
+      "0.81",
+      "0.27",
+      "0.729"
+    ],
+    "correctIndex": 3,
+    "explanation": "For independent components, multiply: 0.9 x 0.9 x 0.9 = 0.729.",
+    "hint": "Multiply the three probabilities.",
+    "tags": [
+      "probability",
+      "independent_events"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-229",
+    "category": "Numerical Reasoning",
+    "topic": "Sets & Venn Diagrams",
+    "difficulty": "Easy",
+    "question": "If |A| = 20, |B| = 15 and |A ∩ B| = 5, what is |A ∪ B|?",
+    "options": [
+      "40",
+      "30",
+      "35",
+      "25"
+    ],
+    "correctIndex": 1,
+    "explanation": "|A ∪ B| = |A| + |B| - |A ∩ B| = 20 + 15 - 5 = 30.",
+    "hint": "Subtract the overlap once.",
+    "tags": [
+      "sets",
+      "union"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-230",
+    "category": "Numerical Reasoning",
+    "topic": "Sets & Venn Diagrams",
+    "difficulty": "Medium",
+    "question": "In a survey of 100 people, 60 drink tea, 50 drink coffee and 30 drink both. How many drink neither?",
+    "options": [
+      "10",
+      "40",
+      "20",
+      "30"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tea or coffee = 60 + 50 - 30 = 80. Neither = 100 - 80 = 20.",
+    "hint": "Find the union first.",
+    "tags": [
+      "sets",
+      "venn"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-231",
+    "category": "Numerical Reasoning",
+    "topic": "Sets & Venn Diagrams",
+    "difficulty": "Easy",
+    "question": "In a class of 40 students, 25 study maths, 20 study physics and 10 study both. How many study only maths?",
+    "options": [
+      "25",
+      "10",
+      "20",
+      "15"
+    ],
+    "correctIndex": 3,
+    "explanation": "Only maths = 25 - 10 = 15.",
+    "hint": "Subtract the overlap from the maths total.",
+    "tags": [
+      "sets",
+      "venn"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-232",
+    "category": "Numerical Reasoning",
+    "topic": "Sets & Venn Diagrams",
+    "difficulty": "Hard",
+    "question": "Three sets have sizes 20, 15 and 10. Each pair intersects in 5, and all three intersect in 2. What is the size of their union?",
+    "options": [
+      "45",
+      "35",
+      "30",
+      "32"
+    ],
+    "correctIndex": 3,
+    "explanation": "Union = 20 + 15 + 10 - 5 - 5 - 5 + 2 = 32.",
+    "hint": "Use inclusion-exclusion for three sets.",
+    "tags": [
+      "sets",
+      "inclusion_exclusion"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-233",
+    "category": "Numerical Reasoning",
+    "topic": "Sets & Venn Diagrams",
+    "difficulty": "Easy",
+    "question": "In a group of 50 people, 30 read newspaper A, 25 read newspaper B and 10 read both. How many read only B?",
+    "options": [
+      "15",
+      "10",
+      "25",
+      "20"
+    ],
+    "correctIndex": 0,
+    "explanation": "Only B = 25 - 10 = 15.",
+    "hint": "Subtract the overlap from B.",
+    "tags": [
+      "sets",
+      "venn"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-234",
+    "category": "Numerical Reasoning",
+    "topic": "Sets & Venn Diagrams",
+    "difficulty": "Medium",
+    "question": "In a company, 70% like tea, 60% like coffee and 40% like both. What percentage like neither?",
+    "options": [
+      "10%",
+      "20%",
+      "0%",
+      "30%"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tea or coffee = 70 + 60 - 40 = 90%. Neither = 100 - 90 = 10%.",
+    "hint": "Use inclusion-exclusion on the percentages.",
+    "tags": [
+      "sets",
+      "percentage"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-235",
+    "category": "Numerical Reasoning",
+    "topic": "Sets & Venn Diagrams",
+    "difficulty": "Easy",
+    "question": "If |A ∪ B| = 45, |A| = 30 and |B| = 25, what is |A ∩ B|?",
+    "options": [
+      "10",
+      "5",
+      "20",
+      "15"
+    ],
+    "correctIndex": 0,
+    "explanation": "|A ∩ B| = |A| + |B| - |A ∪ B| = 30 + 25 - 45 = 10.",
+    "hint": "Rearrange the union formula.",
+    "tags": [
+      "sets"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-236",
+    "category": "Numerical Reasoning",
+    "topic": "Sets & Venn Diagrams",
+    "difficulty": "Medium",
+    "question": "Of 100 employees, 55 speak English, 40 speak French and 15 speak both. How many speak exactly one of the two languages?",
+    "options": [
+      "70",
+      "80",
+      "65",
+      "50"
+    ],
+    "correctIndex": 2,
+    "explanation": "Exactly one = (55 - 15) + (40 - 15) = 40 + 25 = 65.",
+    "hint": "Subtract the overlap from each group, then add.",
+    "tags": [
+      "sets",
+      "venn"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-237",
+    "category": "Numerical Reasoning",
+    "topic": "Sets & Venn Diagrams",
+    "difficulty": "Medium",
+    "question": "In a class of 30 students, 18 play football, 15 play cricket and 6 play neither. How many play both?",
+    "options": [
+      "6",
+      "3",
+      "9",
+      "12"
+    ],
+    "correctIndex": 2,
+    "explanation": "Students playing at least one sport = 30 - 6 = 24. Both = 18 + 15 - 24 = 9.",
+    "hint": "First find how many play at least one sport.",
+    "tags": [
+      "sets",
+      "venn"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-238",
+    "category": "Numerical Reasoning",
+    "topic": "Sets & Venn Diagrams",
+    "difficulty": "Easy",
+    "question": "How many subsets does a set with 5 elements have?",
+    "options": [
+      "25",
+      "32",
+      "64",
+      "10"
+    ],
+    "correctIndex": 1,
+    "explanation": "A set with n elements has 2^n subsets. 2^5 = 32.",
+    "hint": "Each element is either included or excluded.",
+    "tags": [
+      "sets",
+      "subsets"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-239",
+    "category": "Numerical Reasoning",
+    "topic": "Mean, Median & Mode",
+    "difficulty": "Easy",
+    "question": "What is the mean of 4, 8, 6, 10 and 12?",
+    "options": [
+      "7",
+      "10",
+      "8",
+      "9"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sum = 40, and there are 5 numbers, so the mean is 40/5 = 8.",
+    "hint": "Add the values and divide by the count.",
+    "tags": [
+      "mean"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-240",
+    "category": "Numerical Reasoning",
+    "topic": "Mean, Median & Mode",
+    "difficulty": "Easy",
+    "question": "What is the median of 3, 7, 9, 11 and 15?",
+    "options": [
+      "7",
+      "9",
+      "11",
+      "10"
+    ],
+    "correctIndex": 1,
+    "explanation": "The values are already ordered. The middle value is 9.",
+    "hint": "The median is the middle value in an ordered list.",
+    "tags": [
+      "median"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-241",
+    "category": "Numerical Reasoning",
+    "topic": "Mean, Median & Mode",
+    "difficulty": "Easy",
+    "question": "What is the median of 4, 8, 10 and 12?",
+    "options": [
+      "10",
+      "11",
+      "9",
+      "8"
+    ],
+    "correctIndex": 2,
+    "explanation": "For an even count, average the two middle values: (8 + 10)/2 = 9.",
+    "hint": "Average the two middle values.",
+    "tags": [
+      "median"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-242",
+    "category": "Numerical Reasoning",
+    "topic": "Mean, Median & Mode",
+    "difficulty": "Easy",
+    "question": "What is the mode of 2, 3, 3, 5, 7 and 3?",
+    "options": [
+      "7",
+      "5",
+      "3",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "The value 3 appears three times, more than any other value.",
+    "hint": "The mode is the most frequent value.",
+    "tags": [
+      "mode"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-243",
+    "category": "Numerical Reasoning",
+    "topic": "Mean, Median & Mode",
+    "difficulty": "Easy",
+    "question": "What is the range of 12, 5, 9, 20 and 7?",
+    "options": [
+      "20",
+      "12",
+      "8",
+      "15"
+    ],
+    "correctIndex": 3,
+    "explanation": "Range = highest - lowest = 20 - 5 = 15.",
+    "hint": "Subtract the smallest value from the largest.",
+    "tags": [
+      "range"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-244",
+    "category": "Numerical Reasoning",
+    "topic": "Mean, Median & Mode",
+    "difficulty": "Medium",
+    "question": "The mean of five numbers is 20. If a sixth number, 30, is added, what is the new mean?",
+    "options": [
+      "21.67",
+      "20",
+      "22",
+      "25"
+    ],
+    "correctIndex": 0,
+    "explanation": "The original sum is 5 x 20 = 100. Adding 30 gives 130 over 6 numbers, so the new mean is 130/6 = 21.67.",
+    "hint": "Find the original total first.",
+    "tags": [
+      "mean"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-245",
+    "category": "Numerical Reasoning",
+    "topic": "Mean, Median & Mode",
+    "difficulty": "Medium",
+    "question": "The mean of 10 numbers is 15. If one number, 5, is removed, what is the new mean?",
+    "options": [
+      "17",
+      "15",
+      "16",
+      "16.11"
+    ],
+    "correctIndex": 3,
+    "explanation": "Original sum = 150. Removing 5 leaves 145 over 9 numbers, so the new mean is 145/9 = 16.11.",
+    "hint": "Subtract the removed value from the total.",
+    "tags": [
+      "mean"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-246",
+    "category": "Numerical Reasoning",
+    "topic": "Mean, Median & Mode",
+    "difficulty": "Medium",
+    "question": "What is the median of 2, 4, 4, 6, 8 and 10?",
+    "options": [
+      "8",
+      "5",
+      "4",
+      "6"
+    ],
+    "correctIndex": 1,
+    "explanation": "The two middle values are 4 and 6, so the median is (4 + 6)/2 = 5.",
+    "hint": "Average the two middle values.",
+    "tags": [
+      "median"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-247",
+    "category": "Numerical Reasoning",
+    "topic": "Mean, Median & Mode",
+    "difficulty": "Easy",
+    "question": "What is the mode of 1, 2, 2, 3, 4 and 5?",
+    "options": [
+      "4",
+      "2",
+      "1",
+      "3"
+    ],
+    "correctIndex": 1,
+    "explanation": "The value 2 appears twice, more than any other value.",
+    "hint": "Find the most frequent value.",
+    "tags": [
+      "mode"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-248",
+    "category": "Numerical Reasoning",
+    "topic": "Mean, Median & Mode",
+    "difficulty": "Easy",
+    "question": "What is the mean of the first 10 positive integers?",
+    "options": [
+      "10",
+      "5",
+      "5.5",
+      "6"
+    ],
+    "correctIndex": 2,
+    "explanation": "The sum is 55, and there are 10 numbers, so the mean is 55/10 = 5.5.",
+    "hint": "Use the sum formula or pair the numbers.",
+    "tags": [
+      "mean"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-249",
+    "category": "Numerical Reasoning",
+    "topic": "Mean, Median & Mode",
+    "difficulty": "Medium",
+    "question": "Three tests are weighted 2, 3 and 5. The scores are 80, 90 and 70 respectively. What is the weighted mean?",
+    "options": [
+      "76",
+      "78",
+      "80",
+      "82"
+    ],
+    "correctIndex": 1,
+    "explanation": "Weighted sum = 2 x 80 + 3 x 90 + 5 x 70 = 160 + 270 + 350 = 780. Total weight = 10. Weighted mean = 78.",
+    "hint": "Multiply each score by its weight, then divide by the total weight.",
+    "tags": [
+      "weighted_mean"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-250",
+    "category": "Numerical Reasoning",
+    "topic": "Mean, Median & Mode",
+    "difficulty": "Easy",
+    "question": "If 20 is added to each of five numbers whose mean is 10, what is the new mean?",
+    "options": [
+      "50",
+      "10",
+      "30",
+      "20"
+    ],
+    "correctIndex": 2,
+    "explanation": "Adding a constant to every value adds that constant to the mean. 10 + 20 = 30.",
+    "hint": "The mean shifts by the same constant.",
+    "tags": [
+      "mean",
+      "transformation"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-251",
+    "category": "Numerical Reasoning",
+    "topic": "Cryptarithms",
+    "difficulty": "Medium",
+    "question": "In the cryptarithm A3 + 4A = 87, each letter stands for a digit. What is A?",
+    "options": [
+      "5",
+      "4",
+      "3",
+      "6"
+    ],
+    "correctIndex": 1,
+    "explanation": "A3 = 10A + 3 and 4A = 40 + A. So 11A + 43 = 87, giving 11A = 44 and A = 4.",
+    "hint": "Write each two-digit number in expanded form.",
+    "tags": [
+      "cryptarithm",
+      "digits"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-252",
+    "category": "Numerical Reasoning",
+    "topic": "Cryptarithms",
+    "difficulty": "Medium",
+    "question": "In the cryptarithm 5A - A5 = 18, what is A?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "correctIndex": 1,
+    "explanation": "5A = 50 + A and A5 = 10A + 5. So 45 - 9A = 18, giving 9A = 27 and A = 3.",
+    "hint": "Expand both two-digit numbers.",
+    "tags": [
+      "cryptarithm"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-253",
+    "category": "Numerical Reasoning",
+    "topic": "Cryptarithms",
+    "difficulty": "Medium",
+    "question": "If AB + BA = 121, where A and B are digits, what is A + B?",
+    "options": [
+      "11",
+      "9",
+      "10",
+      "12"
+    ],
+    "correctIndex": 0,
+    "explanation": "AB + BA = 11A + 11B = 11(A + B). So 11(A + B) = 121 and A + B = 11.",
+    "hint": "Factor out 11.",
+    "tags": [
+      "cryptarithm"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-254",
+    "category": "Numerical Reasoning",
+    "topic": "Cryptarithms",
+    "difficulty": "Medium",
+    "question": "If AA + BB = 132, what is A + B?",
+    "options": [
+      "13",
+      "12",
+      "10",
+      "11"
+    ],
+    "correctIndex": 1,
+    "explanation": "AA = 11A and BB = 11B, so 11(A + B) = 132 and A + B = 12.",
+    "hint": "Express repeated-digit numbers as multiples of 11.",
+    "tags": [
+      "cryptarithm"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-255",
+    "category": "Numerical Reasoning",
+    "topic": "Cryptarithms",
+    "difficulty": "Hard",
+    "question": "If AB + 27 = BA, what is B - A?",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "correctIndex": 0,
+    "explanation": "AB + 27 = BA means 10A + B + 27 = 10B + A. Rearranging: 9(B - A) = 27, so B - A = 3.",
+    "hint": "Collect the A and B terms.",
+    "tags": [
+      "cryptarithm"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-256",
+    "category": "Numerical Reasoning",
+    "topic": "Cryptarithms",
+    "difficulty": "Medium",
+    "question": "If AB x 3 = 72, what is A + B?",
+    "options": [
+      "8",
+      "6",
+      "7",
+      "5"
+    ],
+    "correctIndex": 1,
+    "explanation": "AB = 72/3 = 24, so A = 2 and B = 4. A + B = 6.",
+    "hint": "Divide 72 by 3 to recover the two-digit number.",
+    "tags": [
+      "cryptarithm"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-257",
+    "category": "Numerical Reasoning",
+    "topic": "Cryptarithms",
+    "difficulty": "Medium",
+    "question": "In the cryptarithm 2A + A3 = 67, what is A?",
+    "options": [
+      "6",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctIndex": 2,
+    "explanation": "2A = 20 + A and A3 = 10A + 3. So 11A + 23 = 67, giving 11A = 44 and A = 4.",
+    "hint": "Expand both numbers and collect A terms.",
+    "tags": [
+      "cryptarithm"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-258",
+    "category": "Numerical Reasoning",
+    "topic": "Cryptarithms",
+    "difficulty": "Hard",
+    "question": "If AB - BA = 18, what is A - B?",
+    "options": [
+      "3",
+      "1",
+      "2",
+      "4"
+    ],
+    "correctIndex": 2,
+    "explanation": "AB - BA = 9(A - B). So 9(A - B) = 18 and A - B = 2.",
+    "hint": "Factor the difference of reversed two-digit numbers.",
+    "tags": [
+      "cryptarithm"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-259",
+    "category": "Numerical Reasoning",
+    "topic": "Data Interpretation",
+    "difficulty": "Easy",
+    "question": "Use the table below.\nRegion   Q1    Q2    Q3    Q4\nNorth    120   150   140   180\nSouth     90   110   130   120\nEast      80   100    90   110\nWest     100   120   110   140\nWhat was the North region's total sales across the four quarters?",
+    "options": [
+      "560",
+      "600",
+      "620",
+      "590"
+    ],
+    "correctIndex": 3,
+    "explanation": "North: 120 + 150 + 140 + 180 = 590.",
+    "hint": "Add the four North values.",
+    "tags": [
+      "data_interpretation",
+      "tables"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-260",
+    "category": "Numerical Reasoning",
+    "topic": "Data Interpretation",
+    "difficulty": "Easy",
+    "question": "Use the table below.\nRegion   Q1    Q2    Q3    Q4\nNorth    120   150   140   180\nSouth     90   110   130   120\nEast      80   100    90   110\nWest     100   120   110   140\nWhich region had the highest Q4 sales?",
+    "options": [
+      "South",
+      "North",
+      "West",
+      "East"
+    ],
+    "correctIndex": 1,
+    "explanation": "Q4 values are North 180, South 120, East 110 and West 140. North is highest.",
+    "hint": "Compare the Q4 column.",
+    "tags": [
+      "data_interpretation",
+      "tables"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-261",
+    "category": "Numerical Reasoning",
+    "topic": "Data Interpretation",
+    "difficulty": "Medium",
+    "question": "Use the table below.\nRegion   Q1    Q2    Q3    Q4\nNorth    120   150   140   180\nSouth     90   110   130   120\nEast      80   100    90   110\nWest     100   120   110   140\nWhat was the percentage increase in South sales from Q1 to Q4?",
+    "options": [
+      "33.3%",
+      "25%",
+      "30%",
+      "36%"
+    ],
+    "correctIndex": 0,
+    "explanation": "Increase = 120 - 90 = 30. Percentage increase = 30/90 = 33.3%.",
+    "hint": "Divide the increase by the Q1 value.",
+    "tags": [
+      "data_interpretation",
+      "percentage_change"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-262",
+    "category": "Numerical Reasoning",
+    "topic": "Data Interpretation",
+    "difficulty": "Easy",
+    "question": "Use the table below.\nRegion   Q1    Q2    Q3    Q4\nNorth    120   150   140   180\nSouth     90   110   130   120\nEast      80   100    90   110\nWest     100   120   110   140\nWhat was the total Q2 sales across all four regions?",
+    "options": [
+      "460",
+      "480",
+      "500",
+      "520"
+    ],
+    "correctIndex": 1,
+    "explanation": "Q2: 150 + 110 + 100 + 120 = 480.",
+    "hint": "Add the Q2 column.",
+    "tags": [
+      "data_interpretation",
+      "tables"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-263",
+    "category": "Numerical Reasoning",
+    "topic": "Data Interpretation",
+    "difficulty": "Medium",
+    "question": "Use the table below.\nRegion   Q1    Q2    Q3    Q4\nNorth    120   150   140   180\nSouth     90   110   130   120\nEast      80   100    90   110\nWest     100   120   110   140\nBy how much did East sales fall from Q2 to Q3?",
+    "options": [
+      "5",
+      "20",
+      "10",
+      "15"
+    ],
+    "correctIndex": 2,
+    "explanation": "East Q2 = 100 and Q3 = 90, so the fall is 10.",
+    "hint": "Subtract the Q3 value from the Q2 value.",
+    "tags": [
+      "data_interpretation",
+      "tables"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-264",
+    "category": "Numerical Reasoning",
+    "topic": "Data Interpretation",
+    "difficulty": "Easy",
+    "question": "Use the table below.\nProduct   Units   Cost/unit   Price/unit\nA           200          40           60\nB           150          50           80\nC           100          70          100\nWhat is the total revenue from product A?",
+    "options": [
+      "$14,000",
+      "$10,000",
+      "$12,000",
+      "$8,000"
+    ],
+    "correctIndex": 2,
+    "explanation": "Revenue = units x price per unit = 200 x 60 = $12,000.",
+    "hint": "Multiply units by price per unit.",
+    "tags": [
+      "data_interpretation",
+      "revenue"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-265",
+    "category": "Numerical Reasoning",
+    "topic": "Data Interpretation",
+    "difficulty": "Easy",
+    "question": "Use the table below.\nProduct   Units   Cost/unit   Price/unit\nA           200          40           60\nB           150          50           80\nC           100          70          100\nWhat is the profit from product B?",
+    "options": [
+      "$3,000",
+      "$4,000",
+      "$5,000",
+      "$4,500"
+    ],
+    "correctIndex": 3,
+    "explanation": "Profit per unit = 80 - 50 = $30. Total profit = 150 x 30 = $4,500.",
+    "hint": "Find the per-unit profit first.",
+    "tags": [
+      "data_interpretation",
+      "profit"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-266",
+    "category": "Numerical Reasoning",
+    "topic": "Data Interpretation",
+    "difficulty": "Medium",
+    "question": "Use the table below.\nProduct   Units   Cost/unit   Price/unit\nA           200          40           60\nB           150          50           80\nC           100          70          100\nWhat is the total profit across all three products?",
+    "options": [
+      "$10,500",
+      "$12,000",
+      "$11,500",
+      "$11,000"
+    ],
+    "correctIndex": 2,
+    "explanation": "A: 200 x (60 - 40) = $4,000. B: 150 x (80 - 50) = $4,500. C: 100 x (100 - 70) = $3,000. Total = 4,000 + 4,500 + 3,000 = $11,500.",
+    "hint": "Calculate profit for each product, then add.",
+    "tags": [
+      "data_interpretation",
+      "profit"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-267",
+    "category": "Numerical Reasoning",
+    "topic": "Data Interpretation",
+    "difficulty": "Hard",
+    "question": "Use the table below.\nProduct   Units   Cost/unit   Price/unit\nA           200          40           60\nB           150          50           80\nC           100          70          100\nWhich product has the highest profit margin as a percentage of its selling price?",
+    "options": [
+      "Product C",
+      "Product B",
+      "They are all equal",
+      "Product A"
+    ],
+    "correctIndex": 1,
+    "explanation": "A: 20/60 = 33.3%. B: 30/80 = 37.5%. C: 30/100 = 30%. Product B has the highest margin.",
+    "hint": "Divide profit per unit by price per unit for each product.",
+    "tags": [
+      "data_interpretation",
+      "margin"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-268",
+    "category": "Numerical Reasoning",
+    "topic": "Data Interpretation",
+    "difficulty": "Easy",
+    "question": "Use the table below.\nProduct   Units   Cost/unit   Price/unit\nA           200          40           60\nB           150          50           80\nC           100          70          100\nWhat is the total number of units produced across all products?",
+    "options": [
+      "500",
+      "550",
+      "450",
+      "400"
+    ],
+    "correctIndex": 2,
+    "explanation": "200 + 150 + 100 = 450 units.",
+    "hint": "Add the units column.",
+    "tags": [
+      "data_interpretation",
+      "tables"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-269",
+    "category": "Numerical Reasoning",
+    "topic": "Data Interpretation",
+    "difficulty": "Easy",
+    "question": "Use the table below.\nBranch   Satisfied   Neutral   Dissatisfied\nX              120        30             10\nY               90        40             20\nZ              150        20             10\nHow many customers responded at branch X?",
+    "options": [
+      "150",
+      "180",
+      "170",
+      "160"
+    ],
+    "correctIndex": 3,
+    "explanation": "Branch X total = 120 + 30 + 10 = 160.",
+    "hint": "Add all three response categories for X.",
+    "tags": [
+      "data_interpretation",
+      "tables"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-270",
+    "category": "Numerical Reasoning",
+    "topic": "Data Interpretation",
+    "difficulty": "Easy",
+    "question": "Use the table below.\nBranch   Satisfied   Neutral   Dissatisfied\nX              120        30             10\nY               90        40             20\nZ              150        20             10\nWhat percentage of branch Y respondents were satisfied?",
+    "options": [
+      "70%",
+      "50%",
+      "65%",
+      "60%"
+    ],
+    "correctIndex": 3,
+    "explanation": "Branch Y total = 90 + 40 + 20 = 150. Satisfied percentage = 90/150 = 60%.",
+    "hint": "Find the branch total first.",
+    "tags": [
+      "data_interpretation",
+      "percentage"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-271",
+    "category": "Numerical Reasoning",
+    "topic": "Data Interpretation",
+    "difficulty": "Medium",
+    "question": "Use the table below.\nBranch   Satisfied   Neutral   Dissatisfied\nX              120        30             10\nY               90        40             20\nZ              150        20             10\nWhich branch had the highest satisfaction rate?",
+    "options": [
+      "Branches X and Y tied",
+      "Branch Y",
+      "Branch X",
+      "Branch Z"
+    ],
+    "correctIndex": 3,
+    "explanation": "X: 120/160 = 75%. Y: 90/150 = 60%. Z: 150/180 = 83.3%. Branch Z is highest.",
+    "hint": "Divide satisfied respondents by the branch total.",
+    "tags": [
+      "data_interpretation",
+      "percentage"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-272",
+    "category": "Numerical Reasoning",
+    "topic": "Data Interpretation",
+    "difficulty": "Easy",
+    "question": "Use the table below.\nBranch   Satisfied   Neutral   Dissatisfied\nX              120        30             10\nY               90        40             20\nZ              150        20             10\nWhat is the total number of dissatisfied respondents across all branches?",
+    "options": [
+      "50",
+      "30",
+      "60",
+      "40"
+    ],
+    "correctIndex": 3,
+    "explanation": "10 + 20 + 10 = 40 dissatisfied respondents.",
+    "hint": "Add the dissatisfied column.",
+    "tags": [
+      "data_interpretation",
+      "tables"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-273",
+    "category": "Numerical Reasoning",
+    "topic": "Data Interpretation",
+    "difficulty": "Medium",
+    "question": "Use the table below.\nBranch   Satisfied   Neutral   Dissatisfied\nX              120        30             10\nY               90        40             20\nZ              150        20             10\nHow many more satisfied respondents were there at branch Z than at branch X?",
+    "options": [
+      "50",
+      "20",
+      "40",
+      "30"
+    ],
+    "correctIndex": 3,
+    "explanation": "Z has 150 satisfied and X has 120, so the difference is 30.",
+    "hint": "Subtract X from Z.",
+    "tags": [
+      "data_interpretation",
+      "tables"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-274",
+    "category": "Numerical Reasoning",
+    "topic": "Data Interpretation",
+    "difficulty": "Easy",
+    "question": "Use the table below.\nCategory      Jan    Feb    Mar\nRent        2,000  2,000  2,200\nSalaries    5,000  5,200  5,200\nMarketing   1,000    800  1,200\nUtilities     500    600    550\nWhat were the total expenses in January?",
+    "options": [
+      "$8,500",
+      "$8,000",
+      "$9,000",
+      "$9,500"
+    ],
+    "correctIndex": 0,
+    "explanation": "January total = 2,000 + 5,000 + 1,000 + 500 = $8,500.",
+    "hint": "Add the January column.",
+    "tags": [
+      "data_interpretation",
+      "tables"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-275",
+    "category": "Numerical Reasoning",
+    "topic": "Data Interpretation",
+    "difficulty": "Easy",
+    "question": "Use the table below.\nCategory      Jan    Feb    Mar\nRent        2,000  2,000  2,200\nSalaries    5,000  5,200  5,200\nMarketing   1,000    800  1,200\nUtilities     500    600    550\nWhich category had the largest increase from February to March?",
+    "options": [
+      "Rent",
+      "Utilities",
+      "Marketing",
+      "Salaries"
+    ],
+    "correctIndex": 2,
+    "explanation": "Marketing rose by 400, rent by 200, salaries by 0 and utilities fell by 50. Marketing had the largest increase.",
+    "hint": "Compare the February and March values for each category.",
+    "tags": [
+      "data_interpretation",
+      "tables"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-276",
+    "category": "Numerical Reasoning",
+    "topic": "Data Interpretation",
+    "difficulty": "Medium",
+    "question": "Use the table below.\nCategory      Jan    Feb    Mar\nRent        2,000  2,000  2,200\nSalaries    5,000  5,200  5,200\nMarketing   1,000    800  1,200\nUtilities     500    600    550\nWhat were the total expenses for the three months combined?",
+    "options": [
+      "$25,000",
+      "$26,000",
+      "$26,250",
+      "$27,000"
+    ],
+    "correctIndex": 2,
+    "explanation": "January 8,500 + February 8,600 + March 9,150 = $26,250.",
+    "hint": "Total each month, then add the three totals.",
+    "tags": [
+      "data_interpretation",
+      "tables"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-277",
+    "category": "Numerical Reasoning",
+    "topic": "Data Interpretation",
+    "difficulty": "Medium",
+    "question": "Use the table below.\nCategory      Jan    Feb    Mar\nRent        2,000  2,000  2,200\nSalaries    5,000  5,200  5,200\nMarketing   1,000    800  1,200\nUtilities     500    600    550\nMarketing was what percentage of total March expenses, to the nearest whole percent?",
+    "options": [
+      "13%",
+      "10%",
+      "15%",
+      "18%"
+    ],
+    "correctIndex": 0,
+    "explanation": "March total = 2,200 + 5,200 + 1,200 + 550 = 9,150. Marketing = 1,200/9,150 = 13.1%, about 13%.",
+    "hint": "Divide March marketing by total March expenses.",
+    "tags": [
+      "data_interpretation",
+      "percentage"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-278",
+    "category": "Numerical Reasoning",
+    "topic": "Data Interpretation",
+    "difficulty": "Medium",
+    "question": "Use the table below.\nCategory      Jan    Feb    Mar\nRent        2,000  2,000  2,200\nSalaries    5,000  5,200  5,200\nMarketing   1,000    800  1,200\nUtilities     500    600    550\nWhat was the average monthly rent over the three months?",
+    "options": [
+      "$2,100",
+      "$2,067",
+      "$2,200",
+      "$2,000"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rent total = 2,000 + 2,000 + 2,200 = 6,200. Average = 6,200/3 = $2,066.67, about $2,067.",
+    "hint": "Add the rent values and divide by 3.",
+    "tags": [
+      "data_interpretation",
+      "average"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-279",
+    "category": "Numerical Reasoning",
+    "topic": "Cryptarithms",
+    "difficulty": "Medium",
+    "question": "In the cryptarithm A3 + 3A = 77, each letter stands for a digit. What is A?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctIndex": 2,
+    "explanation": "Write the numbers by place value: A3 = 10A + 3 and 3A = 30 + A. Their sum is 11A + 33 = 77, so 11A = 44 and A = 4. Checking: 43 + 34 = 77.",
+    "hint": "Expand each two-digit number as 10 times its tens digit plus its units digit.",
+    "tags": [
+      "cryptarithm",
+      "algebra"
+    ],
+    "estimatedTimeSeconds": 70,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "QNT-280",
+    "category": "Numerical Reasoning",
+    "topic": "Cryptarithms",
+    "difficulty": "Hard",
+    "question": "If AB + BA = 143, where A and B are digits, what is A + B?",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "correctIndex": 2,
+    "explanation": "AB = 10A + B and BA = 10B + A, so AB + BA = 11(A + B). Therefore 11(A + B) = 143 and A + B = 13. One valid pair is A = 6 and B = 7, since 67 + 76 = 143.",
+    "hint": "Express both two-digit numbers in terms of A and B, then factor.",
+    "tags": [
+      "cryptarithm",
+      "algebra"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  }
+]

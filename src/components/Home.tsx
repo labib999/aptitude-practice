@@ -1,4 +1,5 @@
 import { formatDate } from '../lib/format'
+import { CATEGORY_SHORT_LABELS } from '../lib/labels'
 import { categoryProgress, mistakesFrom, overallStats, questions } from '../lib/questions'
 import { CATEGORIES, type Category, type Session, type SessionSummary, type Stats } from '../types'
 import type { PillTone } from '../lib/tone'
@@ -71,7 +72,7 @@ export function Home({ stats, history, session, onQuickStart, onSetup, onContinu
           <div>
             <h2 className="text-lg font-semibold tracking-tight">Quick practice</h2>
             <p className="mt-1 text-sm leading-relaxed text-indigo-100">
-              10 adaptive questions from across the whole bank.
+              10 adaptive questions from the core aptitude areas. Psychometric practice stays separate.
             </p>
           </div>
           <span className="shrink-0 rounded-full bg-white/15 px-2.5 py-1 text-xs font-medium">10 Qs</span>
@@ -93,7 +94,7 @@ export function Home({ stats, history, session, onQuickStart, onSetup, onContinu
       </div>
 
       <Card className="grid grid-cols-3 divide-x divide-stone-200">
-        <Stat label="Questions answered" value={overall.attempts} />
+        <Stat label="Scored answers" value={overall.attempts} />
         <Stat label="Overall accuracy" value={overall.accuracy === null ? '—' : `${overall.accuracy}%`} />
         <Stat label="Sessions finished" value={history.length} />
       </Card>
@@ -110,10 +111,13 @@ export function Home({ stats, history, session, onQuickStart, onSetup, onContinu
               <button
                 key={category}
                 type="button"
+                title={category}
                 onClick={() => onSetup(category)}
                 className="rounded-xl border border-stone-200 bg-white p-3 text-left transition-colors hover:border-indigo-300 hover:bg-indigo-50/40"
               >
-                <span className="block text-sm font-medium leading-snug">{category}</span>
+                <span className="block text-sm font-medium leading-snug">
+                  {CATEGORY_SHORT_LABELS[category]}
+                </span>
                 <span className="mt-1 block text-xs text-stone-500">
                   {progress.total} questions
                   {progress.accuracy !== null ? ` · ${progress.accuracy}%` : ''}
@@ -131,7 +135,9 @@ export function Home({ stats, history, session, onQuickStart, onSetup, onContinu
         ) : (
           <Card className="divide-y divide-stone-100">
             {history.slice(0, 5).map((entry, index) => {
-              const accuracy = entry.total > 0 ? Math.round((entry.correct / entry.total) * 100) : 0
+              const scored = entry.total > 0
+              const accuracy = scored ? Math.round((entry.correct / entry.total) * 100) : 0
+              const reflections = entry.reflections ?? 0
               return (
                 <div key={`${entry.finishedAt}-${index}`} className="flex items-center justify-between gap-4 px-4 py-3">
                   <div className="min-w-0">
@@ -140,9 +146,15 @@ export function Home({ stats, history, session, onQuickStart, onSetup, onContinu
                   </div>
                   <div className="flex shrink-0 items-center gap-3">
                     <span className="text-sm tabular-nums text-stone-600">
-                      {entry.correct}/{entry.total}
+                      {scored
+                        ? `${entry.correct}/${entry.total}`
+                        : `${reflections} reflection${reflections === 1 ? '' : 's'}`}
                     </span>
-                    <Pill tone={accuracyTone(accuracy)}>{accuracy}%</Pill>
+                    {scored ? (
+                      <Pill tone={accuracyTone(accuracy)}>{accuracy}%</Pill>
+                    ) : (
+                      <Pill tone="indigo">Reflection</Pill>
+                    )}
                   </div>
                 </div>
               )

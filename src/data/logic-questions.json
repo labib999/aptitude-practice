@@ -1,0 +1,2348 @@
+[
+  {
+    "id": "LOG-001",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Grid Puzzles",
+    "difficulty": "Easy",
+    "question": "Three friends—Asha, Bilal, and Cara—each own a different pet (cat, dog, rabbit) and live in a different city (Dhaka, Khulna, Sylhet). Clues: (1) Asha does not live in Dhaka. (2) The person who lives in Khulna owns the rabbit. (3) Bilal owns the dog. (4) Cara does not live in Sylhet. (5) Asha lives in Sylhet. Who owns the cat?",
+    "options": [
+      "Asha",
+      "Bilal",
+      "Cara",
+      "Cannot be determined"
+    ],
+    "correctIndex": 0,
+    "explanation": "Clue (5) places Asha in Sylhet. Clue (3) gives Bilal the dog. Clue (2) says the Khulna resident owns the rabbit, so Bilal cannot be in Khulna; with Dhaka and Khulna left for Bilal and Cara, Bilal must be in Dhaka and Cara in Khulna. Clue (2) then gives Cara the rabbit. The remaining pet, cat, belongs to Asha. Clues (1) and (4) are satisfied. B is wrong (Bilal has dog), C wrong (Cara has rabbit), D wrong because the mapping is unique.",
+    "hint": "Place Asha first, then use the Khulna-rabbit clue.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-002",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Grid Puzzles",
+    "difficulty": "Easy",
+    "question": "Three students—Dina, Emon, and Farin—each study a different subject (Math, Physics, Chemistry) and prefer a different drink (tea, coffee, juice). Clues: (1) Dina does not study Physics. (2) The student who studies Chemistry drinks juice. (3) Emon drinks coffee. (4) Farin does not study Math. (5) Dina drinks tea. Who studies Math?",
+    "options": [
+      "Dina",
+      "Emon",
+      "Farin",
+      "Cannot be determined"
+    ],
+    "correctIndex": 0,
+    "explanation": "Clues (3) and (5) fix Emon-coffee and Dina-tea, so Farin drinks juice. Clue (2) means Farin studies Chemistry. Remaining subjects for Dina and Emon are Math and Physics; clue (1) rules out Dina-Physics, so Dina studies Math and Emon studies Physics. Clue (4) holds because Farin studies Chemistry. Therefore Dina studies Math.",
+    "hint": "Determine drinks first, then link juice to Chemistry.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-003",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Grid Puzzles",
+    "difficulty": "Medium",
+    "question": "Four colleagues—Gita, Hasan, Imran, and Joya—each have a different role (Analyst, Designer, Engineer, Manager) and work on a different floor (1st, 2nd, 3rd, 4th). Clues: (1) Gita works on a higher floor than Hasan. (2) The Engineer works on the 1st floor. (3) Imran is not the Manager. (4) Joya works on the 3rd floor. (5) The Designer works on the 4th floor. (6) Hasan is not the Analyst. (7) Imran is the Analyst. Who is the Manager?",
+    "options": [
+      "Gita",
+      "Hasan",
+      "Imran",
+      "Joya"
+    ],
+    "correctIndex": 3,
+    "explanation": "Joya is on 3rd (4), Designer on 4th (5), Engineer on 1st (2), Imran is Analyst (7). Imran cannot be on 1st/3rd/4th, so Imran is on 2nd. Open floors 1st and 4th go to Hasan and Gita; clue (1) puts Hasan on 1st and Gita on 4th. Hasan on 1st is Engineer (2), Gita on 4th is Designer (5). The remaining role for Joya on 3rd is Manager. All clues are satisfied, so Joya is Manager.",
+    "hint": "Lock Imran's floor from his role, then place Gita above Hasan.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-004",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Grid Puzzles",
+    "difficulty": "Medium",
+    "question": "Four people—Kamal, Lina, Mina, and Nabil—each bought a different fruit (apple, banana, mango, orange) from a different shop (North, South, East, West). Clues: (1) Kamal did not buy from North or West. (2) The person who bought from South bought the banana. (3) Lina bought the mango. (4) Nabil bought from East. (5) Mina did not buy the apple. Which fruit did Kamal buy?",
+    "options": [
+      "Apple",
+      "Banana",
+      "Mango",
+      "Orange"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nabil is at East (4). Kamal cannot be at North or West (1), so Kamal is at South. Clue (2) makes the South buyer the banana buyer, so Kamal bought banana. Lina bought mango (3). Remaining fruits apple and orange go to Mina and Nabil; Mina did not buy apple (5), so Mina bought orange and Nabil bought apple. The mapping is consistent. Kamal bought banana.",
+    "hint": "Find Kamal's shop first; the shop-fruit clue gives the answer.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 75,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-005",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Grid Puzzles",
+    "difficulty": "Medium",
+    "question": "Four teachers—Omar, Priya, Rafi, and Sara—teach different subjects (Art, Biology, History, Math) in different rooms (101, 102, 103, 104). Clues: (1) Omar teaches in room 103. (2) Biology is taught in room 101. (3) Priya does not teach Biology or Art. (4) Rafi teaches in room 102. (5) Sara teaches Biology. (6) Priya teaches in room 104. (7) Omar teaches Math. Who teaches History?",
+    "options": [
+      "Omar",
+      "Priya",
+      "Rafi",
+      "Sara"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rooms from clues: Omar 103 (1), Rafi 102 (4), Priya 104 (6), so Sara is in 101. Clue (2) makes room 101 Biology, matching Sara (5). Clue (7) gives Omar Math. Remaining subjects for Priya and Rafi are Art and History. Clue (3) says Priya does not teach Art, so Priya teaches History and Rafi teaches Art. Final: Omar-Math-103, Priya-History-104, Rafi-Art-102, Sara-Biology-101.",
+    "hint": "Fill rooms first, then eliminate subjects.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 75,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-006",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Grid Puzzles",
+    "difficulty": "Medium",
+    "question": "Four engineers—Tariq, Uma, Vina, and Waleed—each use a different laptop brand (Dell, HP, Lenovo, Apple) and work in a different team (Backend, Frontend, QA, DevOps). Clues: (1) Tariq works in Backend. (2) The person in QA uses HP. (3) Uma does not use Dell or Apple. (4) Vina works in Frontend. (5) Waleed uses Apple. Which team does Uma work in?",
+    "options": [
+      "Backend",
+      "Frontend",
+      "QA",
+      "DevOps"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tariq is Backend (1), Vina Frontend (4). Teams left for Uma and Waleed are QA and DevOps. Waleed uses Apple (5). Clue (2) requires QA to use HP. If Uma were in DevOps, Waleed would be in QA and would need HP, contradicting clue (5). Therefore Uma must be in QA and uses HP, which satisfies clue (3). Waleed is in DevOps with Apple. Uma works in QA.",
+    "hint": "Test Uma against the team that forces a specific brand.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-007",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Grid Puzzles",
+    "difficulty": "Hard",
+    "question": "Four researchers—Anika, Bram, Chen, and Diya—each presented on a different day (Monday, Tuesday, Wednesday, Thursday), in a different hall (A, B, C, D), on a different topic (AI, Biology, Climate, Data). Clues: (1) Anika presented on Monday. (2) The Climate talk was in Hall C. (3) Bram did not present in Hall A or Hall C. (4) The Data talk was on Thursday. (5) Diya presented in Hall D. (6) Chen presented on Wednesday. (7) Biology was presented on Tuesday. (8) Anika did not present in Hall C. Who presented the AI talk?",
+    "options": [
+      "Anika",
+      "Bram",
+      "Chen",
+      "Diya"
+    ],
+    "correctIndex": 0,
+    "explanation": "Days/people: Anika Monday (1), Chen Wednesday (6). Topics by day: Tuesday Biology (7), Thursday Data (4), so Monday/Wednesday are AI/Climate. Halls: Diya D (5), Bram not A/C (3) so Bram B; remaining A/C for Anika/Chen. Clue (8): Anika not in Hall C, so Anika A and Chen C. Clue (2): Climate in Hall C, so Chen Wednesday is Climate. Monday remaining topic is AI, so Anika presented AI. Final: Anika-Mon-AI-A, Bram-Tue-Biology-B, Chen-Wed-Climate-C, Diya-Thu-Data-D.",
+    "hint": "Map days to topics, then use hall constraints to place Climate.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 110,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-008",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Grid Puzzles",
+    "difficulty": "Hard",
+    "question": "Four friends—Esha, Farid, Gaurav, and Hina—each ordered a different drink (coffee, juice, milk, tea) and a different snack (cake, fries, pie, sandwich). Clues: (1) Esha did not order coffee or tea. (2) The person who ordered milk ordered cake. (3) Farid ordered fries. (4) Gaurav did not order juice. (5) Hina ordered tea. (6) The person who ordered coffee ordered sandwich. (7) Esha did not order pie. What did Esha order to drink?",
+    "options": [
+      "Coffee",
+      "Juice",
+      "Milk",
+      "Tea"
+    ],
+    "correctIndex": 2,
+    "explanation": "Clue (5) gives Hina tea. Farid ordered fries (3), so he cannot have milk (which requires cake, clue 2) or coffee (which requires sandwich, clue 6); with tea already taken, Farid must drink juice. The remaining drinks for Esha and Gaurav are coffee and milk. Esha avoids coffee (1), so Esha drinks milk and Gaurav drinks coffee. This gives Esha cake (2) and Gaurav sandwich (6), leaving pie for Hina. Clue (7) is satisfied, so Esha ordered milk.",
+    "hint": "Use snack-drink pairs to force Farid's drink, then place Esha.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 110,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-009",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Grid Puzzles",
+    "difficulty": "Hard",
+    "question": "Four analysts—Ira, Joy, Kabir, and Leena—each submitted a report on a different weekday (Monday, Tuesday, Wednesday, Thursday) using a different tool (Excel, Python, R, SQL). Clues: (1) Ira did not submit on Monday. (2) The SQL report was submitted on Wednesday. (3) Joy submitted on Thursday. (4) Kabir used Python. (5) Leena did not use SQL. (6) The Excel report was submitted on Monday. Who used R?",
+    "options": [
+      "Ira",
+      "Joy",
+      "Kabir",
+      "Leena"
+    ],
+    "correctIndex": 1,
+    "explanation": "Excel is Monday (6) and SQL is Wednesday (2). Joy submitted on Thursday (3). Kabir used Python (4), which cannot be Monday or Wednesday, and Thursday belongs to Joy, so Kabir submitted on Tuesday. The only tool left for Thursday is R, so Joy used R. For completeness, Ira and Leena take Monday and Wednesday; Ira is not Monday (1), so Ira submitted Wednesday with SQL and Leena Monday with Excel, satisfying clue (5).",
+    "hint": "Assign fixed day-tool pairs, place Kabir's Python, then fill people.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 105,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-010",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Grid Puzzles",
+    "difficulty": "Easy",
+    "question": "Three siblings—Maya, Noor, and Omar—each have a different favorite color (blue, green, red) and a different hobby (drawing, reading, swimming). Clues: (1) Maya does not like red. (2) The person who likes green enjoys swimming. (3) Noor enjoys reading. (4) Omar does not like blue. (5) Omar enjoys drawing. Who likes blue?",
+    "options": [
+      "Maya",
+      "Noor",
+      "Omar",
+      "Cannot be determined"
+    ],
+    "correctIndex": 1,
+    "explanation": "Clue (3): Noor reads. Clue (5): Omar draws. Remaining hobby is swimming for Maya. Clue (2): green likes swimming, so Maya likes green. Remaining colors blue and red go to Noor and Omar. Clue (4): Omar does not like blue, so Omar likes red and Noor likes blue. Clue (1) is satisfied because Maya likes green. Therefore Noor likes blue.",
+    "hint": "Assign hobbies first; the green-swimming link fixes Maya's color.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-011",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Grid Puzzles",
+    "difficulty": "Hard",
+    "question": "Four project leads—Pia, Qasim, Rina, and Sam—each manage a different project (Atlas, Beacon, Comet, Delta) in a different city (Lahore, Karachi, Islamabad, Quetta). Clues: (1) Pia does not manage Atlas or Beacon. (2) The Comet project is managed in Karachi. (3) Qasim manages Delta. (4) Rina does not work in Islamabad. (5) Sam works in Quetta. (6) Atlas is managed in Lahore. Who manages Beacon?",
+    "options": [
+      "Pia",
+      "Qasim",
+      "Rina",
+      "Sam"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sam is in Quetta (5). Atlas is in Lahore (6) and Comet in Karachi (2). Qasim manages Delta (3), which cannot be in Lahore or Karachi, so Qasim is in Islamabad. Remaining cities for Pia and Rina are Lahore and Karachi. Projects left for Pia, Rina, Sam are Atlas, Beacon, Comet; Atlas maps to Lahore and Comet to Karachi, so Sam in Quetta must manage Beacon. Clue (1) places Pia in Karachi with Comet and Rina in Lahore with Atlas. Clue (4) is satisfied. Therefore Sam manages Beacon.",
+    "hint": "Fix the city-project pairs, then see which project is left for Quetta.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 115,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-012",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Linear Seating",
+    "difficulty": "Easy",
+    "question": "Five people—A, B, C, D, and E—sit in a row facing north (left and right are from the people's own perspective). Clues: (1) A sits at the left end. (2) B sits immediately to the right of A. (3) C sits at the right end. (4) D sits immediately to the left of C. Who sits in the middle seat (seat 3 from left)?",
+    "options": [
+      "A",
+      "B",
+      "E",
+      "D"
+    ],
+    "correctIndex": 2,
+    "explanation": "Seat 1 (left end) is A (1). Seat 2 is immediately right of A, so B (2). Seat 5 (right end) is C (3). Seat 4 is immediately left of C, so D (4). The only remaining person is E for seat 3. Therefore E sits in the middle.",
+    "hint": "Fill the ends and their immediate neighbors first.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-013",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Linear Seating",
+    "difficulty": "Easy",
+    "question": "Five students—P, Q, R, S, and T—sit in a row facing north. Clues: (1) P sits in seat 1 (leftmost). (2) Q sits in seat 5 (rightmost). (3) R sits immediately to the right of P. (4) T sits immediately to the left of Q. Who sits in seat 3?",
+    "options": [
+      "P",
+      "R",
+      "S",
+      "T"
+    ],
+    "correctIndex": 2,
+    "explanation": "From clues: seat 1=P, seat 2=R (right of P), seat 5=Q, seat 4=T (left of Q). The remaining seat 3 goes to S. So S sits in the middle.",
+    "hint": "Place the direct neighbors of the ends.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-014",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Linear Seating",
+    "difficulty": "Medium",
+    "question": "Six people—F, G, H, I, J, and K—sit in a row facing north. Clues: (1) F sits at the left end. (2) K sits at the right end. (3) G sits second from the left. (4) H sits immediately to the right of G. (5) J sits immediately to the left of K. Who sits third from the right?",
+    "options": [
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "correctIndex": 2,
+    "explanation": "Seats 1-6 from left: seat 1=F (1), seat 6=K (2), seat 2=G (3), seat 3=H (4), seat 5=J (5). Remaining seat 4 is I. Third from right is seat 4 from left, which is I.",
+    "hint": "Fill fixed positions and count from the correct side.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 75,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-015",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Linear Seating",
+    "difficulty": "Medium",
+    "question": "Five friends—L, M, N, O, and P—sit in a row facing north. Clues: (1) L is not at either end. (2) M sits immediately to the left of N. (3) O sits at the right end. (4) P sits at the left end. (5) L sits immediately to the right of P. Where does N sit (counting from left, 1-based)?",
+    "options": [
+      "Seat 2",
+      "Seat 3",
+      "Seat 4",
+      "Seat 5"
+    ],
+    "correctIndex": 2,
+    "explanation": "Seat 1=P (4). Seat 5=O (3). Clue (5): L is immediately right of P, so seat 2=L. This satisfies clue (1). Remaining seats 3,4 for M,N. Clue (2): M immediately left of N, so M is seat 3 and N is seat 4. N sits in seat 4.",
+    "hint": "Anchor the ends, then place the adjacent pair.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 75,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-016",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Linear Seating",
+    "difficulty": "Medium",
+    "question": "Six colleagues—A, B, C, D, E, and F—sit in a row facing north. Clues: (1) A sits third from the left. (2) B sits immediately to the right of A. (3) C sits at the left end. (4) F sits at the right end. (5) D sits immediately to the left of F. Who sits second from the left?",
+    "options": [
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "explanation": "Seat 1=C (3). Seat 3=A (1). Seat 4=B (2). Seat 6=F (4). Seat 5=D (5). Remaining seat 2 is E. Second from left is seat 2, which is E.",
+    "hint": "Convert 'third from left' to a seat number and fill neighbors.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 70,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-017",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Linear Seating",
+    "difficulty": "Medium",
+    "question": "Five people—R, S, T, U, and V—sit in a row facing north. Clues: (1) R sits somewhere to the left of S. (2) T sits immediately between S and U. (3) V sits at the left end. (4) U sits at the right end. Who sits in the middle seat?",
+    "options": [
+      "R",
+      "S",
+      "T",
+      "U"
+    ],
+    "correctIndex": 1,
+    "explanation": "Seat 1=V (3). Seat 5=U (4). Clue (2): T is immediately between S and U, so S,T,U occupy seats 3,4,5 in that order: S seat 3, T seat 4, U seat 5. Remaining seat 2 is R. Check clue (1): R (seat 2) is left of S (seat 3) — satisfied. Middle seat (seat 3) is S.",
+    "hint": "Place the right-end block first, then fill the left side.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-018",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Linear Seating",
+    "difficulty": "Hard",
+    "question": "Six students—M, N, O, P, Q, and R—sit in a row facing north. Clues: (1) M sits at one of the ends. (2) N sits second to the right of M. (3) O sits immediately to the left of N. (4) P sits at the right end. (5) Q is not adjacent to P. (6) R sits immediately to the right of Q. Who sits in seat 4 from the left?",
+    "options": [
+      "N",
+      "O",
+      "Q",
+      "R"
+    ],
+    "correctIndex": 2,
+    "explanation": "M must be at an end (1), but the right end is taken by P (4), so M is at seat 1. N is second to the right of M, so N is at seat 3 (2). O is immediately left of N, so O is at seat 2 (3). The remaining seats 4 and 5 go to Q and R. R is immediately right of Q (6), so Q is at seat 4 and R at seat 5. Q at seat 4 is not adjacent to P at seat 6 (5). The order is M, O, N, Q, R, P, so seat 4 is Q.",
+    "hint": "Test M at each end; only one satisfies P at the right end.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 105,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-019",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Linear Seating",
+    "difficulty": "Hard",
+    "question": "Six people—A, B, C, D, E, and F—sit in a row facing north. Clues: (1) A sits second from the right. (2) B sits immediately to the left of A. (3) C sits at the left end. (4) D is not adjacent to B. (5) E sits immediately to the right of C. (6) F is not at the right end. Who sits at the right end?",
+    "options": [
+      "A",
+      "B",
+      "D",
+      "F"
+    ],
+    "correctIndex": 2,
+    "explanation": "Seat 5 from left is A (1, second from right in 6 seats). Seat 4 is B (2). Seat 1 is C (3). Seat 2 is E (5). Seat 6 is right end. Clue (6): F is not at right end, so F must be in remaining seat 3 and seat 6 is D. Check clue (4): D in seat 6 is not adjacent to B in seat 4 — satisfied. Arrangement: C,E,F,B,A,D. Right end is D.",
+    "hint": "Convert positional clues to seat numbers, then place the restricted person.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 105,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-020",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Linear Seating",
+    "difficulty": "Hard",
+    "question": "Five applicants—J, K, L, M, and N—sit in a row facing north. Clues: (1) J sits to the left of K but not immediately left. (2) L sits at the right end. (3) M sits immediately to the right of J. (4) N sits at the left end. Who sits in seat 3 from the left?",
+    "options": [
+      "J",
+      "K",
+      "M",
+      "N"
+    ],
+    "correctIndex": 2,
+    "explanation": "Seat 1=N (4). Seat 5=L (2). Clue (3): M immediately right of J, so J,M form a pair. Clue (1): J left of K but not immediately left, meaning at least one seat between J and K. Remaining seats 2,3,4 for J,M,K. Place J,M as adjacent pair: possible (2,3) or (3,4). If J=2,M=3, then K must be 4; distance between J(2) and K(4) is one seat apart — satisfies 'not immediately left'. If J=3,M=4, K would be 2, but K would be left of J, violating clue (1). So J=2,M=3,K=4. Seat 3 is M.",
+    "hint": "Place the J,M pair and test which position satisfies the gap to K.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 100,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-021",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Linear Seating",
+    "difficulty": "Easy",
+    "question": "Six people—P, Q, R, S, T, and U—sit in a row facing north. Clues: (1) P is at the left end. (2) U is at the right end. (3) Q is immediately to the right of P. (4) T is immediately to the left of U. (5) R is immediately to the right of Q. Who sits in seat 4 from the left?",
+    "options": [
+      "R",
+      "S",
+      "T",
+      "Q"
+    ],
+    "correctIndex": 1,
+    "explanation": "Seat 1=P (1), seat 2=Q (3), seat 3=R (5), seat 6=U (2), seat 5=T (4). Remaining seat 4 is S. So seat 4 from left is S.",
+    "hint": "Chain the immediate-right clues from the left end.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-022",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Linear Seating",
+    "difficulty": "Medium",
+    "question": "Five people—V, W, X, Y, and Z—sit in a row facing north. Clues: (1) V sits in the middle seat. (2) W sits immediately to the left of V. (3) Z sits at the right end. (4) Y sits immediately to the right of V. Who sits at the left end?",
+    "options": [
+      "W",
+      "X",
+      "Y",
+      "Z"
+    ],
+    "correctIndex": 1,
+    "explanation": "Seat 3 is V (1). Seat 2 is W (2). Seat 4 is Y (4). Seat 5 is Z (3). Remaining seat 1 is X. The left end is X.",
+    "hint": "Fill the middle and its neighbors, then the end.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-023",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Circular Seating",
+    "difficulty": "Easy",
+    "question": "Six people—A, B, C, D, E, and F—sit around a circular table facing the center. Clockwise means to each person's left and anticlockwise means to each person's right. Clues: (1) A sits immediately clockwise of B. (2) C sits immediately anticlockwise of B. (3) D sits directly opposite B. (4) E sits immediately clockwise of D. Who sits immediately anticlockwise of D?",
+    "options": [
+      "A",
+      "C",
+      "E",
+      "F"
+    ],
+    "correctIndex": 3,
+    "explanation": "Place B as reference. Clue (1): A is immediately clockwise of B. Clue (2): C is immediately anticlockwise of B. Clue (3): D is directly opposite B (3 seats away in a 6-person circle). Clue (4): E is immediately clockwise of D. The 6 seats in clockwise order from B are: B, A, F, D, E, C. Therefore immediately anticlockwise of D is F. A is clockwise of B, C is anticlockwise of B, E is clockwise of D, so only F fits.",
+    "hint": "Fix B, place opposite and immediate neighbors, then fill the remaining seat.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-024",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Circular Seating",
+    "difficulty": "Easy",
+    "question": "Five people—P, Q, R, S, and T—sit around a circular table facing the center. Clockwise means to each person's left. Clues: (1) P sits immediately clockwise of Q. (2) R sits immediately anticlockwise of Q. (3) S sits immediately anticlockwise of R. Who sits immediately anticlockwise of P?",
+    "options": [
+      "Q",
+      "R",
+      "S",
+      "T"
+    ],
+    "correctIndex": 0,
+    "explanation": "Place Q as reference. Clue (1): P is immediately clockwise of Q. Clue (2): R is immediately anticlockwise of Q. Clue (3): S is immediately anticlockwise of R. In clockwise order around the table this gives: Q, P, T, S, R. Verify: clockwise of Q is P, anticlockwise of Q is R, anticlockwise of R is S, leaving T between P and S. Immediately anticlockwise of P is Q. Therefore the answer is Q.",
+    "hint": "Write the circle in clockwise order and read neighbors carefully.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-025",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Circular Seating",
+    "difficulty": "Medium",
+    "question": "Six friends—K, L, M, N, O, and P—sit around a circular table facing the center. Clockwise means to each person's left. Clues: (1) K sits directly opposite N. (2) L sits immediately clockwise of K. (3) M sits immediately anticlockwise of N. (4) O is not adjacent to K. Who sits immediately clockwise of N?",
+    "options": [
+      "L",
+      "M",
+      "O",
+      "P"
+    ],
+    "correctIndex": 2,
+    "explanation": "Put K at position 1 and N directly opposite at position 4 (1). L is immediately clockwise of K, so L is at position 2 (2). M is immediately anticlockwise of N, so M is at position 3 (3). The remaining positions 5 and 6 go to O and P. O is not adjacent to K (4); K is adjacent to positions 2 and 6, so O cannot be at position 6 and must be at position 5. Therefore P is at position 6 and the clockwise order is K, L, M, N, O, P. Immediately clockwise of N is O.",
+    "hint": "Place K opposite N, then fill neighbors using clockwise/anticlockwise carefully.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-026",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Circular Seating",
+    "difficulty": "Medium",
+    "question": "Five colleagues—A, B, C, D, and E—sit around a circular table facing the center. Clockwise means to each person's left. Clues: (1) A is not adjacent to B. (2) C sits immediately clockwise of A. (3) D sits immediately clockwise of B. (4) E sits immediately anticlockwise of A. Who sits immediately clockwise of D?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "E"
+    ],
+    "correctIndex": 3,
+    "explanation": "Clue (2): C immediately clockwise of A. Clue (4): E immediately anticlockwise of A. So A's neighbors are E (anticlockwise) and C (clockwise): sequence E,A,C in clockwise order. Clue (3): D immediately clockwise of B, so pair B,D in clockwise order. 5 seats clockwise: E,A,C,B,D,E. Check clue (1): A adjacent to E and C, not B — satisfied. Check clue (3): clockwise of B is D — yes. Immediately clockwise of D is E. Answer E, option D.",
+    "hint": "Build the A neighborhood first, then insert the B,D pair.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 75,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-027",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Circular Seating",
+    "difficulty": "Medium",
+    "question": "Six people—R, S, T, U, V, and W—sit around a circular table facing the center. Clockwise means to each person's left. Clues: (1) R sits directly opposite U. (2) S sits immediately clockwise of R. (3) T sits immediately anticlockwise of U. (4) V is not adjacent to R. (5) W sits immediately clockwise of V. Who sits immediately anticlockwise of R?",
+    "options": [
+      "S",
+      "T",
+      "V",
+      "W"
+    ],
+    "correctIndex": 3,
+    "explanation": "Put R at position 1; U is opposite at position 4 (1). S is immediately clockwise of R, so S is at position 2 (2). T is immediately anticlockwise of U, so T is at position 3 (3). The remaining positions 5 and 6 go to V and W. V is not adjacent to R (4); R is adjacent to positions 2 and 6, so V cannot be at position 6 and must be at position 5. W is then at position 6, immediately clockwise of V (5). The clockwise order is R, S, T, U, V, W, so immediately anticlockwise of R is W.",
+    "hint": "Place opposite seats, fill forced neighbors, then use adjacency restrictions.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 85,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-028",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Circular Seating",
+    "difficulty": "Hard",
+    "question": "Six delegates—D1, D2, D3, D4, D5, and D6—sit around a circular table facing the center. Clockwise means to each person's left. Clues: (1) D1 sits immediately clockwise of D2. (2) D3 sits directly opposite D2. (3) D4 is not adjacent to D2. (4) D5 sits immediately anticlockwise of D2. (5) D6 sits immediately clockwise of D3. Who sits immediately anticlockwise of D2?",
+    "options": [
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ],
+    "correctIndex": 2,
+    "explanation": "Number 6 seats clockwise as pos1-pos6 with D2 at pos1. Clue (1): D1 at pos2. Clue (2): D3 opposite D2 at pos4. Clue (5): D6 immediately clockwise of D3 at pos5. Clue (4): D5 immediately anticlockwise of D2 at pos6. The remaining seat pos3 is D4. Check clue (3): D2 is adjacent to pos2 and pos6, so D4 at pos3 is not adjacent to D2 — satisfied. Final clockwise order: D2,D1,D4,D3,D6,D5. Immediately anticlockwise of D2 is D5.",
+    "hint": "Fix the opposite pair, place forced neighbors, then use the adjacency restriction.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 100,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-029",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Circular Seating",
+    "difficulty": "Hard",
+    "question": "Five people—M, N, O, P, and Q—sit around a circular table facing the center. Clockwise means to each person's left. Clues: (1) M sits immediately clockwise of N. (2) O is not adjacent to N. (3) P sits immediately anticlockwise of Q. (4) Q is adjacent to N. Who sits immediately clockwise of O?",
+    "options": [
+      "M",
+      "N",
+      "P",
+      "Q"
+    ],
+    "correctIndex": 2,
+    "explanation": "Place N at pos1 in a 5-seat clockwise circle. Clue (1): M is immediately clockwise of N, so M at pos2. Clue (4): Q is adjacent to N, so Q at pos5 (pos2 is M). Clue (3): P is immediately anticlockwise of Q, so P at pos4. The remaining seat pos3 is O. Check clue (2): N is adjacent to pos2 and pos5, so O at pos3 is not adjacent to N — satisfied. Final clockwise order: N,M,O,P,Q. Immediately clockwise of O (pos3) is P (pos4).",
+    "hint": "Place N,M first, locate Q next to N, then place P and O.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 105,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-030",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Circular Seating",
+    "difficulty": "Hard",
+    "question": "Six people—A, B, C, D, E, and F—sit around a circular table facing the center. Clockwise means to each person's left. Clues: (1) A sits directly opposite D. (2) B sits immediately clockwise of A. (3) C is not adjacent to D. (4) E sits immediately anticlockwise of D. (5) F is adjacent to D. Who sits immediately clockwise of D?",
+    "options": [
+      "B",
+      "C",
+      "E",
+      "F"
+    ],
+    "correctIndex": 3,
+    "explanation": "Number 6 seats clockwise as pos1-pos6. Place A at pos1; opposite gives D at pos4 (clue 1). B is immediately clockwise of A at pos2 (clue 2). E is immediately anticlockwise of D at pos3 (clue 4). Remaining pos5,pos6 are for C and F. D is adjacent to pos3 and pos5; clue (5) requires F adjacent to D, so F is at pos5. Clue (3) requires C not adjacent to D, so C cannot be pos5 and must be pos6. Final clockwise order: A,B,E,D,F,C. Immediately clockwise of D (pos4) is F (pos5).",
+    "hint": "Place opposite seats and forced neighbors, then apply adjacency constraints.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 100,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-031",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "River Crossing",
+    "difficulty": "Easy",
+    "question": "A farmer must cross a river with a wolf, a goat, and a cabbage. The boat can carry the farmer and only one item at a time. If left alone together, the wolf will eat the goat, and the goat will eat the cabbage. The wolf does not eat the cabbage. What is a valid first move?",
+    "options": [
+      "Take the wolf across",
+      "Take the goat across",
+      "Take the cabbage across",
+      "Cross alone"
+    ],
+    "correctIndex": 1,
+    "explanation": "The farmer cannot leave the wolf with the goat, and cannot leave the goat with the cabbage. If the farmer takes the wolf first, the goat and cabbage are left alone and the goat eats the cabbage. If the farmer takes the cabbage first, the wolf and goat are left alone and the wolf eats the goat. Crossing alone leaves all three together but makes no progress and is not a useful first move; more importantly, the only safe item to move first is the goat. Taking the goat across leaves the wolf and cabbage together, which is safe. Therefore the valid first move is to take the goat across.",
+    "hint": "Identify which pair cannot be left alone on the starting bank.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-032",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "River Crossing",
+    "difficulty": "Medium",
+    "question": "Three missionaries and three cannibals must cross a river using a boat that holds at most two people. At no bank and in the boat at arrival may cannibals outnumber missionaries, unless there are zero missionaries on that bank. The boat cannot cross empty. What is the minimum number of one-way crossings needed to get everyone across?",
+    "options": [
+      "9",
+      "11",
+      "13",
+      "15"
+    ],
+    "correctIndex": 1,
+    "explanation": "The classic 3 missionaries and 3 cannibals puzzle has a known optimal solution of 11 one-way crossings. One valid sequence is: (1) 2 cannibals cross, (2) 1 cannibal returns, (3) 2 cannibals cross, (4) 1 cannibal returns, (5) 2 missionaries cross, (6) 1 missionary and 1 cannibal return, (7) 2 missionaries cross, (8) 1 cannibal returns, (9) 2 cannibals cross, (10) 1 cannibal returns, (11) 2 cannibals cross. At every step, cannibals never outnumber missionaries on any bank when missionaries are present. Fewer than 11 crossings cannot satisfy all constraints. Therefore the minimum is 11.",
+    "hint": "Recall or reason through the classic missionaries-and-cannibals minimum.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 90,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-033",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "River Crossing",
+    "difficulty": "Medium",
+    "question": "A man must cross a river with a fox, a chicken, and a bag of grain. The boat can carry the man and only one item. If left alone, the fox eats the chicken, and the chicken eats the grain. After taking the chicken across first, what should the man do on the return trip?",
+    "options": [
+      "Bring the chicken back",
+      "Bring the fox back",
+      "Return alone",
+      "Bring the grain back"
+    ],
+    "correctIndex": 2,
+    "explanation": "First move: man takes chicken across, leaving fox and grain safely together. Now the man is on the far bank with the chicken and the near bank has fox and grain. If he brings the chicken back, he undoes progress. He cannot bring fox or grain back because they are on the near bank. The correct action is to return alone to the near bank. Then he can take the fox (or grain) across next. Therefore he should return alone.",
+    "hint": "After the safe first delivery, check what is on each bank.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 70,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-034",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "River Crossing",
+    "difficulty": "Hard",
+    "question": "Four people need to cross a river at night with one torch. The bridge allows at most two people at a time and any crossing party must carry the torch. Person A takes 1 minute, B takes 2 minutes, C takes 7 minutes, and D takes 10 minutes to cross. When two cross together, they move at the slower person's speed. What is the minimum total time to get everyone across?",
+    "options": [
+      "17 minutes",
+      "19 minutes",
+      "21 minutes",
+      "23 minutes"
+    ],
+    "correctIndex": 0,
+    "explanation": "The optimal strategy is: (1) A and B cross = 2 min, (2) A returns = 1 min, (3) C and D cross = 10 min, (4) B returns = 2 min, (5) A and B cross = 2 min. Total = 2+1+10+2+2 = 17 minutes. The key is to send the two slowest (C,D) together so their slow times overlap, and use the two fastest (A,B) as shuttle carriers. Alternative strategies give 19 or more. Therefore the minimum is 17 minutes.",
+    "hint": "Pair the two slowest together and shuttle with the two fastest.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 120,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-035",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "River Crossing",
+    "difficulty": "Easy",
+    "question": "A parent and two children need to cross a river. The boat can carry either the parent alone or up to two children, but it cannot carry the parent together with a child. What is the minimum number of one-way crossings needed to get all three across?",
+    "options": [
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "correctIndex": 1,
+    "explanation": "Let the children be C1,C2 and parent P. Optimal: (1) C1,C2 cross to far bank. (2) C1 returns. (3) P crosses alone to far bank. (4) C2 returns. (5) C1,C2 cross to far bank. Everyone is across in 5 crossings. Trying to do it in fewer fails because the parent cannot cross with a child and the boat must return. Therefore minimum is 5.",
+    "hint": "Use the two children to shuttle the boat back and forth.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-036",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "River Crossing",
+    "difficulty": "Hard",
+    "question": "A farmer must cross a river with a tiger, a sheep, and a bundle of grass. The boat carries the farmer and at most one item. If left alone, the tiger eats the sheep, and the sheep eats the grass. The farmer can make multiple trips. How many one-way crossings are required in the minimum solution?",
+    "options": [
+      "5",
+      "7",
+      "9",
+      "11"
+    ],
+    "correctIndex": 1,
+    "explanation": "This is equivalent to the wolf-goat-cabbage puzzle. Minimum solution: (1) farmer takes sheep across, (2) farmer returns alone, (3) farmer takes tiger across, (4) farmer brings sheep back, (5) farmer takes grass across, (6) farmer returns alone, (7) farmer takes sheep across. Total 7 one-way crossings. Each step keeps unsafe pairs apart. Fewer crossings cannot move all three safely. Therefore the answer is 7.",
+    "hint": "Track which pair is unsafe on each bank after every crossing.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 115,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-037",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Categorical Syllogisms",
+    "difficulty": "Easy",
+    "question": "Premises: All roses are flowers. All flowers need water. Which conclusion must be true?",
+    "options": [
+      "All things that need water are roses",
+      "Some roses do not need water",
+      "All roses need water",
+      "No roses need water"
+    ],
+    "correctIndex": 2,
+    "explanation": "By transitive inclusion in categorical logic: if every rose is a flower and every flower needs water, then every rose needs water. Option A reverses the relation and is not necessary. Option B contradicts the premises. Option D contradicts the premises. Therefore C must be true.",
+    "hint": "Chain the two 'all' statements.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-038",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Categorical Syllogisms",
+    "difficulty": "Easy",
+    "question": "Premises: All cats are mammals. Some mammals are pets. Which conclusion must be true?",
+    "options": [
+      "Some cats are pets",
+      "All pets are cats",
+      "Some mammals are cats",
+      "No cats are pets"
+    ],
+    "correctIndex": 2,
+    "explanation": "From 'All cats are mammals', the set of cats is inside mammals, so there exist mammals that are cats (some mammals are cats). Option A does not follow because the pets among mammals may not include cats. Option B is an invalid reversal. Option D contradicts possibility but is not forced; however A is also not forced. The only necessary conclusion is C: some mammals are cats.",
+    "hint": "Convert 'All cats are mammals' to its existential implication carefully.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-039",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Categorical Syllogisms",
+    "difficulty": "Medium",
+    "question": "Premises: No reptiles are mammals. All snakes are reptiles. Which conclusion must be true?",
+    "options": [
+      "Some snakes are mammals",
+      "No snakes are mammals",
+      "All mammals are snakes",
+      "Some mammals are reptiles"
+    ],
+    "correctIndex": 1,
+    "explanation": "All snakes are reptiles, and no reptiles are mammals. Therefore no snakes are mammals. Option A directly contradicts this. Option C is invalid. Option D contradicts the first premise. The necessary conclusion is B.",
+    "hint": "Combine universal negative with universal affirmative.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 65,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-040",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Categorical Syllogisms",
+    "difficulty": "Medium",
+    "question": "Premises: Some artists are painters. All painters are creative. Which conclusion must be true?",
+    "options": [
+      "All artists are creative",
+      "Some artists are creative",
+      "No artists are creative",
+      "Some creative people are not artists"
+    ],
+    "correctIndex": 1,
+    "explanation": "Some artists are painters, and all painters are creative. The artists who are painters are therefore creative, so some artists are creative. Option A is too strong because non-painter artists may or may not be creative. Option C contradicts the derived result. Option D is not guaranteed. The necessary conclusion is B.",
+    "hint": "Follow the subset of artists that are painters.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 70,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-041",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Categorical Syllogisms",
+    "difficulty": "Medium",
+    "question": "Premises: All managers attend meetings. No one who attends meetings ignores email. Which conclusion must be true?",
+    "options": [
+      "Some managers ignore email",
+      "All managers ignore email",
+      "No managers ignore email",
+      "Some people who ignore email are managers"
+    ],
+    "correctIndex": 2,
+    "explanation": "All managers attend meetings. No meeting attendee ignores email, so no manager ignores email. Option A and B contradict this. Option D contradicts C. Therefore C must be true.",
+    "hint": "Apply the universal negative to the manager subset.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 70,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-042",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Categorical Syllogisms",
+    "difficulty": "Hard",
+    "question": "Premises: All engineers are problem solvers. No problem solvers are careless. Some careless people are interns. Which conclusion must be true?",
+    "options": [
+      "Some engineers are interns",
+      "No engineers are careless",
+      "Some interns are problem solvers",
+      "All problem solvers are engineers"
+    ],
+    "correctIndex": 1,
+    "explanation": "Premise 1: all engineers are problem solvers. Premise 2: no problem solvers are careless. Therefore no engineers are careless. Option A is not forced because interns who are careless cannot be engineers/problem solvers, but other interns might be unrelated; the premises do not guarantee any engineer is an intern. Option C is not forced because the careless interns cannot be problem solvers, and premises say nothing about other interns. Option D reverses premise 1. Only B necessarily follows.",
+    "hint": "Chain the engineer-to-problem-solver and problem-solver-to-not-careless links.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 110,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-043",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Categorical Syllogisms",
+    "difficulty": "Hard",
+    "question": "Premises: No interns are supervisors. All supervisors are employees. Some employees are interns. Which conclusion must be true?",
+    "options": [
+      "Some employees are not supervisors",
+      "All interns are employees",
+      "Some supervisors are interns",
+      "No employees are interns"
+    ],
+    "correctIndex": 0,
+    "explanation": "Premise 3 states some employees are interns. Premise 1 states no interns are supervisors. Therefore those employees who are interns are not supervisors, which means some employees are not supervisors. Option A must be true. Option B is not stated by the premises (interns might exist outside the employee set in abstract logic, but premises only say some employees are interns; B is not necessary). Option C contradicts premise 1. Option D contradicts premise 3.",
+    "hint": "Use the employees who are interns to test against supervisors.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 105,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-044",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Categorical Syllogisms",
+    "difficulty": "Medium",
+    "question": "Premises: All dolphins are mammals. No fish are mammals. Which conclusion must be true?",
+    "options": [
+      "Some dolphins are fish",
+      "No dolphins are fish",
+      "All mammals are dolphins",
+      "Some fish are dolphins"
+    ],
+    "correctIndex": 1,
+    "explanation": "All dolphins are mammals. No fish are mammals, so nothing that is a mammal can be a fish. Since dolphins are mammals, no dolphins are fish. Option A contradicts this. Option C reverses premise 1. Option D contradicts the conclusion. B must be true.",
+    "hint": "If dolphins are inside mammals and fish are outside mammals, dolphins cannot be fish.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 65,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-045",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Categorical Syllogisms",
+    "difficulty": "Easy",
+    "question": "Premises: All squares are rectangles. All rectangles have four sides. Which conclusion must be true?",
+    "options": [
+      "All four-sided shapes are squares",
+      "Some rectangles are not squares",
+      "All squares have four sides",
+      "No squares have four sides"
+    ],
+    "correctIndex": 2,
+    "explanation": "All squares are rectangles and all rectangles have four sides, so all squares have four sides. Option A reverses the chain. Option B may be true in geometry but is not logically required by these premises alone. Option D contradicts the conclusion. C must be true.",
+    "hint": "Follow the chain from squares to four sides.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-046",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Categorical Syllogisms",
+    "difficulty": "Hard",
+    "question": "Premises: All auditors are analysts. Some analysts are consultants. No consultants are trainees. Which conclusion must be true?",
+    "options": [
+      "Some auditors are consultants",
+      "No auditors are trainees",
+      "Some analysts are not trainees",
+      "All analysts are auditors"
+    ],
+    "correctIndex": 2,
+    "explanation": "Premise 2: some analysts are consultants. Premise 3: no consultants are trainees. Therefore the analysts who are consultants are not trainees, so some analysts are not trainees. This is necessary. Option A is not forced because the consultant analysts may be different from auditors. Option B is not forced because auditors could be trainees unless excluded; no premise excludes them. Option D reverses premise 1. Thus C must be true.",
+    "hint": "Find the analysts who are consultants and apply the trainee restriction.",
+    "tags": [
+      "logic"
+    ],
+    "estimatedTimeSeconds": 110,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-047",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Number & Letter Series",
+    "difficulty": "Easy",
+    "question": "What number comes next in the series: 3, 6, 11, 18, 27, ?",
+    "options": [
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
+    "correctIndex": 1,
+    "explanation": "The differences are 3, 5, 7, and 9, increasing by 2 each time. The next difference is 11, so 27 + 11 = 38.",
+    "hint": "Look at the gaps between consecutive terms.",
+    "tags": [
+      "logic",
+      "number & letter series"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-048",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Number & Letter Series",
+    "difficulty": "Easy",
+    "question": "What number comes next in the series: 1, 4, 9, 16, 25, ?",
+    "options": [
+      "30",
+      "35",
+      "36",
+      "49"
+    ],
+    "correctIndex": 2,
+    "explanation": "The terms are the squares of 1, 2, 3, 4, and 5. The next square is 6 squared, which is 36.",
+    "hint": "Compare each term with its position in the list.",
+    "tags": [
+      "logic",
+      "number & letter series"
+    ],
+    "estimatedTimeSeconds": 40,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-049",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Number & Letter Series",
+    "difficulty": "Easy",
+    "question": "What number comes next in the series: 81, 27, 9, 3, ?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each term is divided by 3. After 3, the next term is 3 / 3 = 1.",
+    "hint": "Look at how each term relates to the one before it.",
+    "tags": [
+      "logic",
+      "number & letter series"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-050",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Number & Letter Series",
+    "difficulty": "Medium",
+    "question": "What number comes next in the series: 2, 3, 5, 8, 13, ?",
+    "options": [
+      "18",
+      "20",
+      "21",
+      "23"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each term is the sum of the two previous terms: 2 + 3 = 5, 3 + 5 = 8, 5 + 8 = 13. The next term is 8 + 13 = 21.",
+    "hint": "Try adding pairs of consecutive terms.",
+    "tags": [
+      "logic",
+      "number & letter series"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-051",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Number & Letter Series",
+    "difficulty": "Medium",
+    "question": "What number comes next in the series: 1, 8, 27, 64, ?",
+    "options": [
+      "100",
+      "121",
+      "125",
+      "216"
+    ],
+    "correctIndex": 2,
+    "explanation": "The terms are 1 cubed, 2 cubed, 3 cubed, and 4 cubed. The next term is 5 cubed, which is 125.",
+    "hint": "Compare each term with a cube.",
+    "tags": [
+      "logic",
+      "number & letter series"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-052",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Number & Letter Series",
+    "difficulty": "Medium",
+    "question": "What letter comes next in the series: A, C, F, J, O, ?",
+    "options": [
+      "T",
+      "U",
+      "V",
+      "W"
+    ],
+    "correctIndex": 1,
+    "explanation": "The letter positions are 1, 3, 6, 10, and 15, with gaps of 2, 3, 4, and 5. The next gap is 6, giving position 21, which is U.",
+    "hint": "Convert the letters to their positions in the alphabet.",
+    "tags": [
+      "logic",
+      "number & letter series"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-053",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Number & Letter Series",
+    "difficulty": "Medium",
+    "question": "What number comes next in the series: 7, 14, 28, 56, ?",
+    "options": [
+      "98",
+      "102",
+      "112",
+      "124"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each term is double the previous term. After 56, the next term is 56 x 2 = 112.",
+    "hint": "Check the ratio between consecutive terms.",
+    "tags": [
+      "logic",
+      "number & letter series"
+    ],
+    "estimatedTimeSeconds": 40,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-054",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Number & Letter Series",
+    "difficulty": "Hard",
+    "question": "What number comes next in the series: 5, 11, 23, 47, ?",
+    "options": [
+      "91",
+      "93",
+      "95",
+      "97"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each term is one more than double the previous term: 5 x 2 + 1 = 11, 11 x 2 + 1 = 23, 23 x 2 + 1 = 47. The next term is 47 x 2 + 1 = 95.",
+    "hint": "Try doubling each term and then adjusting.",
+    "tags": [
+      "logic",
+      "number & letter series"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-055",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Number & Letter Series",
+    "difficulty": "Hard",
+    "question": "What comes next in the series: AZ, BY, CX, DW, ?",
+    "options": [
+      "EV",
+      "EU",
+      "DV",
+      "FW"
+    ],
+    "correctIndex": 0,
+    "explanation": "The first letter moves forward through the alphabet (A, B, C, D, E), while the second letter moves backward (Z, Y, X, W, V). The next pair is EV.",
+    "hint": "Track the two letters separately.",
+    "tags": [
+      "logic",
+      "number & letter series"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-056",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "question": "In a certain code, CAT is written as DBU. How is DOG written in the same code?",
+    "options": [
+      "EPG",
+      "DPH",
+      "EPH",
+      "FQI"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each letter moves forward by one place: C to D, A to B, T to U. Applying the same rule to DOG gives E, P, H, so DOG is written as EPH.",
+    "hint": "Compare each letter of CAT with the corresponding letter of DBU.",
+    "tags": [
+      "logic",
+      "coding-decoding"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-057",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "question": "In a certain code, PEN is written as QFO. How is BOOK written in the same code?",
+    "options": [
+      "CQPL",
+      "CPPL",
+      "BPPL",
+      "CPPM"
+    ],
+    "correctIndex": 1,
+    "explanation": "Every letter is shifted forward by one place. B becomes C, O becomes P, O becomes P, and K becomes L, giving CPPL.",
+    "hint": "Apply the same one-letter shift to every letter.",
+    "tags": [
+      "logic",
+      "coding-decoding"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-058",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "question": "In a certain code, TAP is written as PAT. How is DOG written in the same code?",
+    "options": [
+      "ODG",
+      "DGO",
+      "GDO",
+      "GOD"
+    ],
+    "correctIndex": 3,
+    "explanation": "The letters of the word are simply reversed. Reversing DOG gives GOD.",
+    "hint": "Look at the order of the letters, not their values.",
+    "tags": [
+      "logic",
+      "coding-decoding"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-059",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Coding-Decoding",
+    "difficulty": "Medium",
+    "question": "In a certain code, FRIEND is written as HTKGPF. How is CANDLE written in the same code?",
+    "options": [
+      "ECPFNG",
+      "ECPFNH",
+      "DBPFNG",
+      "ECPEMG"
+    ],
+    "correctIndex": 0,
+    "explanation": "Each letter is shifted forward by two places: F to H, R to T, I to K, and so on. Applying the rule to CANDLE gives E, C, P, F, N, G, which is ECPFNG.",
+    "hint": "Find the size of the shift between corresponding letters.",
+    "tags": [
+      "logic",
+      "coding-decoding"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-060",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Coding-Decoding",
+    "difficulty": "Medium",
+    "question": "In a certain code, MIND is written as LHMC. How is BODY written in the same code?",
+    "options": [
+      "AOCX",
+      "ANBX",
+      "ANCX",
+      "ZNCX"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each letter is shifted backward by one place: M to L, I to H, N to M, D to C. Applying the rule to BODY gives A, N, C, X, which is ANCX.",
+    "hint": "Compare the direction of the shift carefully.",
+    "tags": [
+      "logic",
+      "coding-decoding"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-061",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Coding-Decoding",
+    "difficulty": "Medium",
+    "question": "In a certain code, SUN is written as RTM. How is MOON written in the same code?",
+    "options": [
+      "LNMN",
+      "LNNM",
+      "LMMN",
+      "KNNM"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each letter is shifted backward by one place: S to R, U to T, N to M. Applying the rule to MOON gives L, N, N, M, which is LNNM.",
+    "hint": "Check the direction of the shift for each letter.",
+    "tags": [
+      "logic",
+      "coding-decoding"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-062",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Coding-Decoding",
+    "difficulty": "Medium",
+    "question": "In a certain code, each letter is replaced by the letter that is the same distance from the opposite end of the alphabet (A becomes Z, B becomes Y, and so on). How is DOG written in this code?",
+    "options": [
+      "WKT",
+      "VLT",
+      "WLT",
+      "WMT"
+    ],
+    "correctIndex": 2,
+    "explanation": "D is the 4th letter and maps to W, the 4th from the end. O maps to L, and G maps to T. Therefore DOG is written as WLT.",
+    "hint": "Pair letters from the two ends of the alphabet.",
+    "tags": [
+      "logic",
+      "coding-decoding"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-063",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Coding-Decoding",
+    "difficulty": "Hard",
+    "question": "In a certain code, CAT is written as FDW. How is DOG written in the same code?",
+    "options": [
+      "GQJ",
+      "GRJ",
+      "FRJ",
+      "GRK"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each letter is shifted forward by three places: C to F, A to D, T to W. Applying the rule to DOG gives G, R, J, which is GRJ.",
+    "hint": "Find the shift using the first and last letters.",
+    "tags": [
+      "logic",
+      "coding-decoding"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-064",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Coding-Decoding",
+    "difficulty": "Hard",
+    "question": "In a certain code, MOUSE is written as NPVTF. How is HOUSE written in the same code?",
+    "options": [
+      "IPUTF",
+      "HPUTF",
+      "IPVSF",
+      "IPVTF"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each letter is shifted forward by one place: M to N, O to P, U to V, S to T, E to F. Applying the rule to HOUSE gives I, P, V, T, F, which is IPVTF.",
+    "hint": "Apply the same shift to every letter of HOUSE.",
+    "tags": [
+      "logic",
+      "coding-decoding"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-065",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Blood Relations",
+    "difficulty": "Easy",
+    "question": "A is B's father. B is C's sister. How is A related to C?",
+    "options": [
+      "Brother",
+      "Uncle",
+      "Father",
+      "Son"
+    ],
+    "correctIndex": 2,
+    "explanation": "B and C are sisters, so they share the same father. Since A is B's father, A is also C's father.",
+    "hint": "If B and C are sisters, who is their father?",
+    "tags": [
+      "logic",
+      "blood relations"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-066",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Blood Relations",
+    "difficulty": "Easy",
+    "question": "X is the daughter of Y. Y is the son of Z. How is X related to Z?",
+    "options": [
+      "Daughter",
+      "Granddaughter",
+      "Niece",
+      "Sister"
+    ],
+    "correctIndex": 1,
+    "explanation": "Y is Z's son, so X is the daughter of Z's son. That makes X Z's granddaughter.",
+    "hint": "Work one generation at a time.",
+    "tags": [
+      "logic",
+      "blood relations"
+    ],
+    "estimatedTimeSeconds": 40,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-067",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Blood Relations",
+    "difficulty": "Easy",
+    "question": "P is the brother of Q. Q is the mother of R. How is P related to R?",
+    "options": [
+      "Father",
+      "Brother",
+      "Maternal uncle",
+      "Grandfather"
+    ],
+    "correctIndex": 2,
+    "explanation": "P is the brother of R's mother Q, so P is R's maternal uncle.",
+    "hint": "Identify Q's role relative to R first.",
+    "tags": [
+      "logic",
+      "blood relations"
+    ],
+    "estimatedTimeSeconds": 40,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-068",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Blood Relations",
+    "difficulty": "Medium",
+    "question": "M is N's wife. N is the son of O. How is M related to O?",
+    "options": [
+      "Daughter",
+      "Daughter-in-law",
+      "Sister",
+      "Mother"
+    ],
+    "correctIndex": 1,
+    "explanation": "N is O's son, and M is N's wife. The wife of someone's son is that person's daughter-in-law.",
+    "hint": "Trace the relationship through N.",
+    "tags": [
+      "logic",
+      "blood relations"
+    ],
+    "estimatedTimeSeconds": 40,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-069",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Blood Relations",
+    "difficulty": "Medium",
+    "question": "A's mother is the only daughter of B. How is B related to A?",
+    "options": [
+      "Grandfather",
+      "Grandmother",
+      "Either grandparent",
+      "Uncle"
+    ],
+    "correctIndex": 2,
+    "explanation": "A's mother is B's only daughter, so B is A's grandparent. The clue does not state B's gender, so B could be A's grandfather or grandmother.",
+    "hint": "The clue gives a role but not a gender.",
+    "tags": [
+      "logic",
+      "blood relations"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-070",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Blood Relations",
+    "difficulty": "Medium",
+    "question": "S is the son of T. T is the sister of U. How is S related to U?",
+    "options": [
+      "Son",
+      "Nephew",
+      "Niece",
+      "Cousin"
+    ],
+    "correctIndex": 1,
+    "explanation": "T is U's sister, and S is T's son. The son of someone's sister is that person's nephew.",
+    "hint": "Find U's relationship to T first.",
+    "tags": [
+      "logic",
+      "blood relations"
+    ],
+    "estimatedTimeSeconds": 40,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-071",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Blood Relations",
+    "difficulty": "Medium",
+    "question": "If P + Q means P is the father of Q, and P - Q means P is the sister of Q, then how is P related to R in P + Q - R?",
+    "options": [
+      "Father",
+      "Uncle",
+      "Brother",
+      "Grandfather"
+    ],
+    "correctIndex": 0,
+    "explanation": "P + Q means P is Q's father. Q - R means Q is R's sister. Since P is the father of both Q and R, P is R's father.",
+    "hint": "Read the expression from left to right in two steps.",
+    "tags": [
+      "logic",
+      "blood relations"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-072",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Blood Relations",
+    "difficulty": "Hard",
+    "question": "Pointing to a photograph, a man said, 'She is the daughter of my grandfather's only son.' How is the woman related to the man?",
+    "options": [
+      "Sister",
+      "Daughter",
+      "Aunt",
+      "Mother"
+    ],
+    "correctIndex": 0,
+    "explanation": "The man's grandfather's only son is the man's father. The daughter of the man's father is the man's sister.",
+    "hint": "Identify 'my grandfather's only son' first.",
+    "tags": [
+      "logic",
+      "blood relations"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-073",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Blood Relations",
+    "difficulty": "Hard",
+    "question": "K is the daughter of L. L is the son of M. N is L's sister. How is N related to K?",
+    "options": [
+      "Aunt",
+      "Mother",
+      "Sister",
+      "Cousin"
+    ],
+    "correctIndex": 0,
+    "explanation": "N is L's sister, and K is L's daughter. The sister of someone's father is that person's aunt, so N is K's aunt.",
+    "hint": "Place L between N and K in the family tree.",
+    "tags": [
+      "logic",
+      "blood relations"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-074",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Direction Sense",
+    "difficulty": "Easy",
+    "question": "A man walks 5 km north, then 3 km east, then 5 km south. How far and in which direction is he from his starting point?",
+    "options": [
+      "3 km east",
+      "5 km north",
+      "8 km east",
+      "13 km south"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 5 km north and 5 km south cancel out, leaving only the 3 km east movement. He is 3 km east of the start.",
+    "hint": "Cancel movements in opposite directions.",
+    "tags": [
+      "logic",
+      "direction sense"
+    ],
+    "estimatedTimeSeconds": 40,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-075",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Direction Sense",
+    "difficulty": "Easy",
+    "question": "A person walks 4 km south, then turns left and walks 3 km. In which direction is he from his starting point?",
+    "options": [
+      "Northeast",
+      "Southeast",
+      "Southwest",
+      "Northwest"
+    ],
+    "correctIndex": 1,
+    "explanation": "Facing south, a left turn points east. The final position is 4 km south and 3 km east of the start, which is southeast.",
+    "hint": "When facing south, left is east.",
+    "tags": [
+      "logic",
+      "direction sense"
+    ],
+    "estimatedTimeSeconds": 40,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-076",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Direction Sense",
+    "difficulty": "Easy",
+    "question": "A person facing north turns right, then right again, then left. Which direction is he facing now?",
+    "options": [
+      "North",
+      "South",
+      "East",
+      "West"
+    ],
+    "correctIndex": 2,
+    "explanation": "Starting north: a right turn faces east, another right turn faces south, and a left turn from south faces east.",
+    "hint": "Take the turns one at a time.",
+    "tags": [
+      "logic",
+      "direction sense"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-077",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Direction Sense",
+    "difficulty": "Medium",
+    "question": "A person walks 10 m north, turns right and walks 10 m, then turns right again and walks 10 m. In which direction is he from the starting point?",
+    "options": [
+      "East",
+      "West",
+      "North",
+      "South"
+    ],
+    "correctIndex": 0,
+    "explanation": "The path goes north to (0, 10), east to (10, 10), then south to (10, 0). The final point is 10 m east of the start.",
+    "hint": "Sketch the path on a grid.",
+    "tags": [
+      "logic",
+      "direction sense"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-078",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Direction Sense",
+    "difficulty": "Medium",
+    "question": "A person facing south turns 90 degrees clockwise, then 180 degrees. Which direction is he facing now?",
+    "options": [
+      "North",
+      "South",
+      "East",
+      "West"
+    ],
+    "correctIndex": 2,
+    "explanation": "Facing south, a 90-degree clockwise turn faces west. A further 180-degree turn from west faces east.",
+    "hint": "Clockwise from south is west.",
+    "tags": [
+      "logic",
+      "direction sense"
+    ],
+    "estimatedTimeSeconds": 40,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-079",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Direction Sense",
+    "difficulty": "Medium",
+    "question": "A person walks 3 km east and then 4 km north. How far is he from his starting point?",
+    "options": [
+      "5 km",
+      "7 km",
+      "12 km",
+      "25 km"
+    ],
+    "correctIndex": 0,
+    "explanation": "The two movements form a right triangle with legs 3 km and 4 km. The distance is the square root of (3 squared + 4 squared) = the square root of 25 = 5 km.",
+    "hint": "Use the Pythagorean relationship.",
+    "tags": [
+      "logic",
+      "direction sense"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-080",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Direction Sense",
+    "difficulty": "Medium",
+    "question": "Town B is 5 km east of town A. Town C is 5 km north of town B. What is the direction of town C from town A?",
+    "options": [
+      "Northeast",
+      "Southeast",
+      "Northwest",
+      "Southwest"
+    ],
+    "correctIndex": 0,
+    "explanation": "From A, C is reached by going east and then north. The combined direction is northeast.",
+    "hint": "Combine the two displacements.",
+    "tags": [
+      "logic",
+      "direction sense"
+    ],
+    "estimatedTimeSeconds": 40,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-081",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Direction Sense",
+    "difficulty": "Hard",
+    "question": "A man walks 2 km north, turns left and walks 2 km, then turns left again and walks 2 km. Where is he relative to his starting point?",
+    "options": [
+      "2 km east",
+      "2 km west",
+      "2 km north",
+      "At the starting point"
+    ],
+    "correctIndex": 1,
+    "explanation": "The path goes north to (0, 2), west to (-2, 2), then south to (-2, 0). The final point is 2 km west of the start.",
+    "hint": "Track both the north-south and east-west positions.",
+    "tags": [
+      "logic",
+      "direction sense"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-082",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Direction Sense",
+    "difficulty": "Hard",
+    "question": "A person walks 6 km south, then turns right and walks 8 km. How far is he from his starting point?",
+    "options": [
+      "10 km",
+      "14 km",
+      "48 km",
+      "2 km"
+    ],
+    "correctIndex": 0,
+    "explanation": "Facing south, a right turn points west. The movements form a right triangle with legs 6 km and 8 km, so the distance is the square root of (36 + 64) = 10 km.",
+    "hint": "Use the Pythagorean relationship on the two legs.",
+    "tags": [
+      "logic",
+      "direction sense"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-083",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Ordering & Ranking",
+    "difficulty": "Easy",
+    "question": "In a row of 40 students, A is 11th from the left. What is A's position from the right?",
+    "options": [
+      "29th",
+      "30th",
+      "31st",
+      "28th"
+    ],
+    "correctIndex": 1,
+    "explanation": "Position from the right = total - position from the left + 1 = 40 - 11 + 1 = 30. A is 30th from the right.",
+    "hint": "Use total minus position plus one.",
+    "tags": [
+      "logic",
+      "ordering & ranking"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-084",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Ordering & Ranking",
+    "difficulty": "Easy",
+    "question": "A is taller than B but shorter than C. Who is the tallest?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "Cannot be determined"
+    ],
+    "correctIndex": 2,
+    "explanation": "The order is C taller than A, and A taller than B. Therefore C is the tallest.",
+    "hint": "Write the heights in order from tallest to shortest.",
+    "tags": [
+      "logic",
+      "ordering & ranking"
+    ],
+    "estimatedTimeSeconds": 30,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-085",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Ordering & Ranking",
+    "difficulty": "Easy",
+    "question": "In a class, R ranks 7th from the top and 18th from the bottom. How many students are in the class?",
+    "options": [
+      "23",
+      "24",
+      "25",
+      "26"
+    ],
+    "correctIndex": 1,
+    "explanation": "Total students = rank from top + rank from bottom - 1 = 7 + 18 - 1 = 24.",
+    "hint": "R is counted twice, so subtract one.",
+    "tags": [
+      "logic",
+      "ordering & ranking"
+    ],
+    "estimatedTimeSeconds": 40,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-086",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Ordering & Ranking",
+    "difficulty": "Medium",
+    "question": "Five friends P, Q, R, S, and T have different heights. P is taller than Q but shorter than R. S is taller than R. T is shorter than Q. Who is the shortest?",
+    "options": [
+      "P",
+      "Q",
+      "S",
+      "T"
+    ],
+    "correctIndex": 3,
+    "explanation": "The order from tallest to shortest is S, R, P, Q, T. T is shorter than Q, and Q is shorter than everyone else except T, so T is the shortest.",
+    "hint": "Build the chain from the tallest down.",
+    "tags": [
+      "logic",
+      "ordering & ranking"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-087",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Ordering & Ranking",
+    "difficulty": "Medium",
+    "question": "In a row, A is 15th from the left and 20th from the right. How many people are in the row?",
+    "options": [
+      "33",
+      "34",
+      "35",
+      "36"
+    ],
+    "correctIndex": 1,
+    "explanation": "Total = 15 + 20 - 1 = 34. A is counted in both positions, so subtract one.",
+    "hint": "Add the two positions and subtract one.",
+    "tags": [
+      "logic",
+      "ordering & ranking"
+    ],
+    "estimatedTimeSeconds": 40,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-088",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Ordering & Ranking",
+    "difficulty": "Medium",
+    "question": "In a queue, B is 9th from the front and 12th from the back. How many people are in the queue?",
+    "options": [
+      "19",
+      "20",
+      "21",
+      "22"
+    ],
+    "correctIndex": 1,
+    "explanation": "Total = 9 + 12 - 1 = 20. B is counted twice.",
+    "hint": "Add the ranks and subtract one.",
+    "tags": [
+      "logic",
+      "ordering & ranking"
+    ],
+    "estimatedTimeSeconds": 40,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-089",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Ordering & Ranking",
+    "difficulty": "Medium",
+    "question": "Among five students, A scored more than B, C scored less than B, D scored more than A, and E scored less than C. Who scored the highest?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correctIndex": 3,
+    "explanation": "The order from highest to lowest is D, A, B, C, E. D scored more than A, and A scored more than everyone below, so D scored the highest.",
+    "hint": "Chain the comparisons into a single order.",
+    "tags": [
+      "logic",
+      "ordering & ranking"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-090",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Ordering & Ranking",
+    "difficulty": "Hard",
+    "question": "A is heavier than B. C is lighter than B. D is heavier than A. Who is the lightest?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correctIndex": 2,
+    "explanation": "The order from heaviest to lightest is D, A, B, C. C is lighter than B and B is lighter than A and D, so C is the lightest.",
+    "hint": "Arrange all four by weight.",
+    "tags": [
+      "logic",
+      "ordering & ranking"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-091",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Ordering & Ranking",
+    "difficulty": "Hard",
+    "question": "In a row of 25 people, A is 12th from the left and B is 15th from the right. How many people are between A and B?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctIndex": 0,
+    "explanation": "B's position from the left is 25 - 15 + 1 = 11. A is 12th and B is 11th, so they are adjacent and there are 0 people between them.",
+    "hint": "Convert both positions to the same side first.",
+    "tags": [
+      "logic",
+      "ordering & ranking"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-092",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Classification",
+    "difficulty": "Easy",
+    "question": "Which of these does not belong with the others: apple, banana, carrot, mango?",
+    "options": [
+      "Apple",
+      "Banana",
+      "Carrot",
+      "Mango"
+    ],
+    "correctIndex": 2,
+    "explanation": "Apple, banana, and mango are fruits, while carrot is a root vegetable. Carrot is the odd one out.",
+    "hint": "Think about which items are fruits.",
+    "tags": [
+      "logic",
+      "classification"
+    ],
+    "estimatedTimeSeconds": 30,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-093",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Classification",
+    "difficulty": "Easy",
+    "question": "Which of these shapes does not belong with the others: triangle, square, circle, rectangle?",
+    "options": [
+      "Triangle",
+      "Square",
+      "Circle",
+      "Rectangle"
+    ],
+    "correctIndex": 2,
+    "explanation": "Triangle, square, and rectangle are made of straight sides. A circle has no straight sides, so it is the odd one out.",
+    "hint": "Count the straight sides of each shape.",
+    "tags": [
+      "logic",
+      "classification"
+    ],
+    "estimatedTimeSeconds": 30,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-094",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Classification",
+    "difficulty": "Easy",
+    "question": "Which of these numbers does not belong with the others: 3, 5, 9, 11?",
+    "options": [
+      "3",
+      "5",
+      "9",
+      "11"
+    ],
+    "correctIndex": 2,
+    "explanation": "3, 5, and 11 are prime numbers. 9 is composite because it is divisible by 3, so 9 is the odd one out.",
+    "hint": "Check which numbers have factors other than 1 and themselves.",
+    "tags": [
+      "logic",
+      "classification"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-095",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Classification",
+    "difficulty": "Medium",
+    "question": "Which of these animals does not belong with the others: dog, cat, lion, cow?",
+    "options": [
+      "Dog",
+      "Cat",
+      "Lion",
+      "Cow"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dog, cat, and cow are commonly domesticated animals. A lion is wild, so it is the odd one out.",
+    "hint": "Think about where each animal is usually found.",
+    "tags": [
+      "logic",
+      "classification"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-096",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Classification",
+    "difficulty": "Medium",
+    "question": "Which of these materials does not belong with the others: copper, iron, gold, wood?",
+    "options": [
+      "Copper",
+      "Iron",
+      "Gold",
+      "Wood"
+    ],
+    "correctIndex": 3,
+    "explanation": "Copper, iron, and gold are metals. Wood is not a metal, so it is the odd one out.",
+    "hint": "Consider the material category of each item.",
+    "tags": [
+      "logic",
+      "classification"
+    ],
+    "estimatedTimeSeconds": 30,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-097",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Classification",
+    "difficulty": "Medium",
+    "question": "Which of these numbers does not belong with the others: 4, 9, 20, 25?",
+    "options": [
+      "4",
+      "9",
+      "20",
+      "25"
+    ],
+    "correctIndex": 2,
+    "explanation": "4, 9, and 25 are perfect squares (2 squared, 3 squared, and 5 squared). 20 is not a perfect square, so it is the odd one out.",
+    "hint": "Look for a number that is not a square.",
+    "tags": [
+      "logic",
+      "classification"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-098",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Classification",
+    "difficulty": "Medium",
+    "question": "Which of these does not belong with the others: Mercury, Venus, Earth, Moon?",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Earth",
+      "Moon"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mercury, Venus, and Earth are planets. The Moon is a natural satellite, so it is the odd one out.",
+    "hint": "Distinguish planets from satellites.",
+    "tags": [
+      "logic",
+      "classification"
+    ],
+    "estimatedTimeSeconds": 30,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-099",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Classification",
+    "difficulty": "Hard",
+    "question": "Which of these units does not belong with the others: kilometre, kilogram, centimetre, metre?",
+    "options": [
+      "Kilometre",
+      "Kilogram",
+      "Centimetre",
+      "Metre"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kilometre, centimetre, and metre are units of length. Kilogram is a unit of mass, so it is the odd one out.",
+    "hint": "Identify what each unit measures.",
+    "tags": [
+      "logic",
+      "classification"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-100",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "Classification",
+    "difficulty": "Hard",
+    "question": "Which of these instruments does not belong with the others: piano, guitar, violin, flute?",
+    "options": [
+      "Piano",
+      "Guitar",
+      "Violin",
+      "Flute"
+    ],
+    "correctIndex": 3,
+    "explanation": "Piano, guitar, and violin are string instruments. A flute is a wind instrument, so it is the odd one out.",
+    "hint": "Group the instruments by how sound is produced.",
+    "tags": [
+      "logic",
+      "classification"
+    ],
+    "estimatedTimeSeconds": 35,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-101",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "River Crossing",
+    "difficulty": "Medium",
+    "question": "Two adults and two children need to cross a river. The boat holds at most two people, and only an adult can row it. What is the minimum number of one-way crossings needed to get everyone across?",
+    "options": [
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "correctIndex": 1,
+    "explanation": "One valid sequence is: (1) adult and child cross, (2) the adult returns, (3) the adult and the other child cross, (4) the adult returns, (5) the two adults cross. Everyone is across in 5 one-way crossings. Fewer than 5 cannot work because the boat must be returned by an adult after carrying each child.",
+    "hint": "Use an adult to shuttle the boat back after each child crosses.",
+    "tags": [
+      "logic",
+      "river crossing"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-102",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "River Crossing",
+    "difficulty": "Easy",
+    "question": "A farmer must transport a wolf, a goat, and a cabbage across a river. The boat carries the farmer and at most one item. The farmer first takes the goat across and returns alone, then takes the wolf across. What must the farmer bring back on the return trip?",
+    "options": [
+      "The wolf",
+      "The goat",
+      "The cabbage",
+      "Nothing"
+    ],
+    "correctIndex": 1,
+    "explanation": "After the wolf crosses, the wolf and the goat are together on the far bank. If the farmer returns without the goat, the wolf will eat the goat. The farmer must therefore bring the goat back, then take the cabbage across, return alone, and finally take the goat across again.",
+    "hint": "Check which pair is unsafe if left together on the far bank.",
+    "tags": [
+      "logic",
+      "river crossing"
+    ],
+    "estimatedTimeSeconds": 40,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-103",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "River Crossing",
+    "difficulty": "Medium",
+    "question": "A man weighing 100 kg and his two sons, each weighing 50 kg, need to cross a river. The boat can carry at most 100 kg. What is the minimum number of one-way crossings needed?",
+    "options": [
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "correctIndex": 1,
+    "explanation": "The two sons cross first (1), one son returns (2), the man crosses alone (3), the other son returns (4), and the two sons cross again (5). Five one-way crossings are enough, and fewer cannot get the boat back for the man after the sons' first trip.",
+    "hint": "The boat can carry either the man alone or both sons together.",
+    "tags": [
+      "logic",
+      "river crossing"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "LOG-104",
+    "category": "Analytical Logic & Puzzles",
+    "topic": "River Crossing",
+    "difficulty": "Easy",
+    "question": "Three people—A, B, and C—need to cross a river. The boat holds at most two people, and only A can row. What is the minimum number of one-way crossings needed?",
+    "options": [
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "correctIndex": 0,
+    "explanation": "A takes B across (1), A returns alone (2), and A takes C across (3). All three are then on the far bank. Three crossings are sufficient, and fewer cannot move all three people.",
+    "hint": "A must be in the boat for every crossing.",
+    "tags": [
+      "logic",
+      "river crossing"
+    ],
+    "estimatedTimeSeconds": 40,
+    "paperAllowed": true,
+    "calculatorAllowed": false
+  }
+]

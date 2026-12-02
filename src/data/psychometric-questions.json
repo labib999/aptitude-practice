@@ -1,0 +1,1323 @@
+[
+  {
+    "id": "PSY-001",
+    "category": "Psychometric Practice",
+    "topic": "Situational Judgement",
+    "difficulty": "Easy",
+    "kind": "sj",
+    "question": "You are finalising a client report due tomorrow morning. Late in the afternoon you notice that a headline figure does not reconcile with the underlying data. The client meeting is already booked and several colleagues have contributed to the report.",
+    "options": [
+      "Submit the report as planned and mention the discrepancy in a brief covering email after sending.",
+      "Change the figure to match last month's report so the document looks consistent, then investigate later.",
+      "Tell your manager promptly about the possible delay, start tracing the source of the discrepancy, and ask a colleague to independently check the calculation while you do.",
+      "Wait until the morning deadline, then explain that the data was unclear if the client notices."
+    ],
+    "correctIndex": 2,
+    "optionFeedback": [
+      "This keeps the deadline but gives the client a document you already know may be inaccurate; a post-send note may not prevent a decision being made on the wrong number.",
+      "Smoothing the figure creates a new accuracy and integrity risk; consistency with an earlier report is not evidence that the current number is correct.",
+      "This surfaces the risk early, protects the client from a known error, and uses a second checker without hiding ownership of the fix.",
+      "Waiting preserves the appearance of progress but shifts the problem to the client and leaves little time for a proper correction."
+    ],
+    "explanation": "The strongest response is to raise the possible delay early while actively verifying the number. It balances the deadline with accuracy and keeps the manager able to make an informed call. The other options may seem to protect the deadline, but they either expose the client to a known error or delay disclosure until correction is harder.",
+    "hint": "What would you want to know if you were the client receiving this report?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-002",
+    "category": "Psychometric Practice",
+    "topic": "Situational Judgement",
+    "difficulty": "Easy",
+    "kind": "sj",
+    "question": "A long-standing customer asks you to skip a required identity check because their payment is urgent and they have been a customer for years.",
+    "options": [
+      "Skip the check this once and record the reason as customer urgency.",
+      "Say the check cannot be avoided and end the conversation.",
+      "Explain the purpose of the check, offer the fastest compliant route, and escalate through the approved exception process if the customer still needs urgent help.",
+      "Ask the customer to send the request in writing and deal with it next week."
+    ],
+    "correctIndex": 2,
+    "optionFeedback": [
+      "It resolves the immediate pressure but creates a policy and fraud risk that may fall on the customer and the business later.",
+      "It protects the control but may lose the customer's business when a compliant speed-up or escalation was possible.",
+      "It keeps the control intact while looking for a legitimate way to meet the urgency; escalation keeps the decision with the right owner.",
+      "Written detail may help, but postponing a time-sensitive request without offering a route adds delay without reducing the risk."
+    ],
+    "explanation": "The strongest response respects both the control and the customer's urgency. It explains why the check exists, looks for a faster compliant path, and uses the approved escalation route when a genuine exception is needed. The alternatives either weaken the control or create avoidable delay without addressing the underlying need.",
+    "hint": "How can you protect the control and still help the customer move quickly?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-003",
+    "category": "Psychometric Practice",
+    "topic": "Situational Judgement",
+    "difficulty": "Medium",
+    "kind": "sj",
+    "question": "Two managers send you urgent requests on the same morning. Both say their work is top priority, and you cannot complete both by the end of the day. Each request needs roughly half a day of your time.",
+    "options": [
+      "Start both and work through the evening, hoping neither manager notices the reduced quality.",
+      "Reply to both managers with a short summary of the two requests, the effort involved and the deadlines, ask them to confirm the order, and propose a sequence that meets the earliest critical commitment.",
+      "Do the request from the more senior manager first and tell the other manager afterwards.",
+      "Ask HR to decide which manager's work should take priority."
+    ],
+    "correctIndex": 1,
+    "optionFeedback": [
+      "This hides the capacity conflict and puts quality and sustainability at risk; it may also make the eventual trade-off harder to explain.",
+      "This makes the trade-off visible, uses evidence rather than guesswork, and gives the managers the chance to resolve priority with full information.",
+      "Seniority is a useful signal, but it may not reflect the actual deadline or business impact; telling the other manager later can leave them exposed.",
+      "HR may help with a repeated pattern, but it is not usually the owner of day-to-day work priorities and can slow a decision that the managers can make."
+    ],
+    "explanation": "The strongest response makes the capacity conflict explicit and asks the people who own the priorities to resolve it with the relevant facts. It also proposes a workable sequence rather than simply handing the problem upwards. The other options rely on guesswork, silence or an escalation route that may not fit the decision.",
+    "hint": "What information would help both managers make a fair priority call?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 65,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-004",
+    "category": "Psychometric Practice",
+    "topic": "Situational Judgement",
+    "difficulty": "Medium",
+    "kind": "sj",
+    "question": "Just after a shared status report is sent, you realise that a table you prepared contains an error that overstates progress on one workstream. The report has already gone to several stakeholders.",
+    "options": [
+      "Wait to see whether anyone notices, and correct it in the next scheduled report.",
+      "Quietly reissue the table with corrected numbers and do not draw attention to the change.",
+      "Tell the report owner and affected stakeholders promptly, correct the number, explain the impact and say what you will change to prevent a repeat.",
+      "Explain that the error came from a late data source and leave the correction to the report owner."
+    ],
+    "correctIndex": 2,
+    "optionFeedback": [
+      "This leaves a known inaccuracy in circulation and allows stakeholders to make decisions on it; a later correction may repair the data but not the lost time.",
+      "A silent reissue fixes the number but does not help readers understand that their earlier view has changed, which can create confusion and reduce trust.",
+      "This corrects the record quickly, gives readers the information they need to adjust, and takes responsibility without over-dramatising a fixable error.",
+      "A late data source may be part of the story, but framing it as the main cause and handing off the correction leaves the people affected without a clear owner."
+    ],
+    "explanation": "The strongest response is prompt, specific and owned. It corrects the record, explains the practical impact and reduces the chance of the same error recurring. The alternatives either leave the error active, create avoidable confusion, or spend more effort on explaining the cause than on helping the people affected.",
+    "hint": "What do the readers need in order to trust the corrected version?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-005",
+    "category": "Psychometric Practice",
+    "topic": "Situational Judgement",
+    "difficulty": "Medium",
+    "kind": "sj",
+    "question": "You are asked to lead a piece of work, but the brief is vague: the outcome, audience and deadline are unclear. The senior stakeholder who requested it is difficult to reach.",
+    "options": [
+      "Make your best guess and start building a full solution so you have something to show.",
+      "Draft a one-page summary of what you understand, the key assumptions and the decisions you need, then ask the stakeholder to confirm the most important points.",
+      "Wait until the stakeholder is available before doing any work.",
+      "Ask a colleague who has worked with the stakeholder to write the brief for you."
+    ],
+    "correctIndex": 1,
+    "optionFeedback": [
+      "Starting at full scale may produce a polished answer to the wrong question and make later changes more expensive.",
+      "This creates a concrete basis for a short conversation, exposes assumptions early and lets work begin on the parts that are already clear.",
+      "Waiting may protect you from guessing, but it can also waste available time and leave the stakeholder with no progress to react to.",
+      "A colleague's experience can be useful, but asking them to write the brief transfers ownership and may encode assumptions that still need confirmation."
+    ],
+    "explanation": "The strongest response converts a vague request into a small set of explicit assumptions and decisions, then checks the critical points with the stakeholder. It keeps momentum without pretending the uncertainty has disappeared. The other options either build too much on guesswork or wait for perfect clarity that may never arrive.",
+    "hint": "What is the smallest useful thing you can confirm before investing more time?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 65,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-006",
+    "category": "Psychometric Practice",
+    "topic": "Situational Judgement",
+    "difficulty": "Hard",
+    "kind": "sj",
+    "question": "You are helping prepare a bid. The sales lead asks you to present the most favourable possible cost figures and to leave out a material risk that could increase the client's long-term costs. The bid deadline is tomorrow.",
+    "options": [
+      "Use the favourable figures as requested and keep the risk out of the main document to stay competitive.",
+      "Refuse to work on the bid and tell the sales lead that the request is unethical.",
+      "Discuss your concern with the sales lead first, then present a clear range with assumptions and a short, plainly labelled risk section, so the client can compare bids fairly.",
+      "Include the risk in a technical appendix that most readers are unlikely to open."
+    ],
+    "correctIndex": 2,
+    "optionFeedback": [
+      "This may improve the bid's short-term appeal but withholds information the client needs; if the risk materialises, trust and commercial credibility are likely to suffer.",
+      "Refusing may protect your own position, but it does not test whether the request can be met with a more balanced presentation or give the business a chance to correct course.",
+      "This engages with the commercial pressure while keeping the bid honest; a labelled range and risk section let the client make an informed comparison and give the sales lead a workable alternative.",
+      "The information is technically present, but placing material risk where few will see it is likely to have the same practical effect as leaving it out."
+    ],
+    "explanation": "The strongest response protects the client's ability to make an informed decision while still helping the bid move forward. It uses a range and explicit assumptions rather than a single flattering number, and it raises the issue with the sales lead before the final document is locked. The other options either conceal material information or turn a solvable disagreement into a refusal.",
+    "hint": "What would a fair competitor disclose in the same bid?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 75,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-007",
+    "category": "Psychometric Practice",
+    "topic": "Leadership & Ownership",
+    "difficulty": "Easy",
+    "kind": "sj",
+    "question": "A project you lead has missed a milestone. The sponsor asks for an explanation, and one team member's part is clearly behind.",
+    "options": [
+      "Explain that the team member missed the deadline and ask the sponsor to follow up with them.",
+      "Own the overall gap, outline what you have learned about the causes, and present a revised plan with named actions and a check-in date.",
+      "Tell the sponsor the milestone is still achievable without explaining the evidence.",
+      "Work through the night to finish the missing part yourself and say nothing until the next milestone."
+    ],
+    "correctIndex": 1,
+    "optionFeedback": [
+      "This gives the sponsor a narrow explanation but does not show how the project will recover or what you will do differently as the lead.",
+      "This acknowledges the gap without hiding behind the team, shows that the causes are understood and turns the conversation toward a credible recovery plan.",
+      "Reassurance without evidence may buy a short pause but can damage credibility if the date slips again.",
+      "Personal effort may close one gap, but silent heroics do not address the cause and leave the sponsor without an accurate picture."
+    ],
+    "explanation": "The strongest response combines ownership with a concrete recovery plan. It does not ignore individual performance, but it keeps the focus on what the lead controls: understanding the cause, resetting the plan and agreeing how progress will be checked. The other options either deflect responsibility, overstate confidence or rely on unsustainable personal effort.",
+    "hint": "What would a credible recovery plan look like to the sponsor?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-008",
+    "category": "Psychometric Practice",
+    "topic": "Leadership & Ownership",
+    "difficulty": "Easy",
+    "kind": "sj",
+    "question": "You are leading a small project and have a keen but inexperienced team member who could take on a customer-facing task. You have done the task many times yourself.",
+    "options": [
+      "Hand over the whole task with the deadline and let them ask if they get stuck.",
+      "Keep the task yourself because it will be faster and safer.",
+      "Agree the scope and decision rights, provide a template and a mid-point check-in, and make clear when they should escalate.",
+      "Give the task to another team member who has more experience."
+    ],
+    "correctIndex": 2,
+    "optionFeedback": [
+      "This offers a real stretch opportunity but may set the person up to struggle if the expectations and support are left implicit.",
+      "This protects short-term delivery but keeps the task with you and does little to build the team's capability.",
+      "This provides a genuine development opportunity with enough structure to manage the risk, while keeping escalation available.",
+      "This may be safer for this task, but it passes over the less experienced person without testing what they could do with support."
+    ],
+    "explanation": "The strongest response gives the team member real ownership while making the boundaries and support explicit. It balances delivery risk with development and creates a natural point to check progress. The alternatives either under-support the person or keep the work from them entirely.",
+    "hint": "What support would make the stretch assignment fair rather than risky?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-009",
+    "category": "Psychometric Practice",
+    "topic": "Leadership & Ownership",
+    "difficulty": "Medium",
+    "kind": "sj",
+    "question": "In a team meeting, a team member challenges a decision you made, saying it will create rework. Several people are watching.",
+    "options": [
+      "Restate your decision firmly so the meeting can move on.",
+      "Thank them for raising it, ask for the specific concern, agree to review the evidence after the meeting, and set a time to respond to the team.",
+      "Agree to change the decision immediately to avoid looking inflexible.",
+      "Suggest that the team member raise it with you privately next time and continue with the agenda."
+    ],
+    "correctIndex": 1,
+    "optionFeedback": [
+      "This keeps the meeting moving but may signal that concerns are not welcome, and the rework risk remains unexamined.",
+      "This keeps the discussion constructive, tests the concern against evidence and gives the team a clear time to hear the outcome.",
+      "This may look responsive, but changing a decision immediately without examining the concern can create inconsistency and new rework.",
+      "A private route may suit some issues, but deflecting a specific challenge in the moment can make the team member feel dismissed and leave others uncertain."
+    ],
+    "explanation": "The strongest response treats the challenge as useful information rather than a threat to authority. It acknowledges the concern, asks for specifics and commits to a timely, evidence-based response. The other options either shut the conversation down, react too quickly or push the issue away without resolving it.",
+    "hint": "How can you stay open to challenge without losing the meeting's purpose?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 65,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-010",
+    "category": "Psychometric Practice",
+    "topic": "Leadership & Ownership",
+    "difficulty": "Medium",
+    "kind": "sj",
+    "question": "Your project is drifting. The sponsor asks for a quick status update and wants reassurance that the original date will hold.",
+    "options": [
+      "Say the date is still achievable and focus on the work that is going well.",
+      "Give a short, factual update: what has changed, the current forecast, the main risks, what you need, and the recovery options with their trade-offs.",
+      "Explain that the team has been difficult to manage and that the date depends on them.",
+      "Ask to postpone the update until the next formal governance meeting."
+    ],
+    "correctIndex": 1,
+    "optionFeedback": [
+      "This gives the sponsor comfort in the short term but withholds the information they need to plan and may make the eventual conversation harder.",
+      "This respects the sponsor's need for a quick answer while being honest about uncertainty, risk and the choices available.",
+      "This may contain some truth, but it frames the issue around the team's difficulty rather than the project evidence and the lead's response.",
+      "This delays a reasonable request and leaves the sponsor making decisions without the current picture."
+    ],
+    "explanation": "The strongest response is brief but complete: it gives the sponsor the current forecast, the key risks and the options, rather than either false comfort or blame. That allows a decision to be made early. The alternatives avoid the discomfort of the update at the cost of the sponsor's ability to act.",
+    "hint": "What does the sponsor need to decide, and what information supports that decision?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 65,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-011",
+    "category": "Psychometric Practice",
+    "topic": "Leadership & Ownership",
+    "difficulty": "Medium",
+    "kind": "sj",
+    "question": "A high performer on your team consistently gets strong results but often bypasses an approval step, creating extra work for others. They say the process slows them down.",
+    "options": [
+      "Leave it alone because the results justify the shortcut.",
+      "Raise it publicly in the next team meeting so everyone sees the standard applies.",
+      "Discuss the specific impact privately, acknowledge the performance concern, agree which steps are non-negotiable and which can be simplified, and review the agreement.",
+      "Remove the person from high-profile work until they follow every step."
+    ],
+    "correctIndex": 2,
+    "optionFeedback": [
+      "This preserves short-term output but lets one person's shortcut become a fairness and risk problem for the rest of the team.",
+      "A public correction may make the standard visible, but it can also create defensiveness and does not explore whether the process can be improved.",
+      "This addresses the impact, protects the necessary control and leaves room to remove genuine friction rather than treating the person as the problem.",
+      "This may enforce compliance, but it risks losing the contribution and does not distinguish between a reasonable process improvement and a control that must stay."
+    ],
+    "explanation": "The strongest response separates the performance strength from the process issue. It discusses specific impact, keeps non-negotiable controls in place and tests whether some steps can be simplified. The alternatives either ignore the spillover, embarrass the person or over-correct in a way that loses value.",
+    "hint": "Which parts of the process are controls, and which parts are just habit?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 70,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-012",
+    "category": "Psychometric Practice",
+    "topic": "Leadership & Ownership",
+    "difficulty": "Hard",
+    "kind": "sj",
+    "question": "You take over a team with low morale and missed targets. You have pressure to show improvement within a month, but the underlying issues look systemic.",
+    "options": [
+      "Announce a full reorganisation in your first week to signal change.",
+      "Focus only on the monthly metrics and review individual performance.",
+      "Listen to the team and key stakeholders, stabilise the most urgent issue, agree a small number of clear priorities, and deliver one visible improvement while you build a longer-term plan.",
+      "Ask for a transfer because the situation is unlikely to improve quickly."
+    ],
+    "correctIndex": 2,
+    "optionFeedback": [
+      "A bold restructure may signal urgency, but doing it before understanding the system can create more uncertainty and lose useful knowledge.",
+      "A metrics-only focus may produce a short-term movement, but it can miss the causes of low morale and push problems underground.",
+      "This balances the need for visible progress with the need to understand the system, and it builds credibility without pretending a complex problem can be fixed in a month.",
+      "Leaving may be a legitimate personal choice, but as a response to the scenario it avoids the opportunity to stabilise and learn before making a longer-term call."
+    ],
+    "explanation": "The strongest response recognises the tension between a quick visible win and a systemic fix. It starts with listening, stabilises the most urgent issue and chooses a small number of priorities that can show progress without overpromising. The alternatives either act too fast, narrow the problem too far or step away before testing a workable approach.",
+    "hint": "What early win would build credibility without committing you to a premature overhaul?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 75,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-013",
+    "category": "Psychometric Practice",
+    "topic": "Teamwork & Conflict",
+    "difficulty": "Easy",
+    "kind": "sj",
+    "question": "You and a colleague disagree about the best approach to a shared task. The deadline is in three days and both approaches have merit.",
+    "options": [
+      "Use your colleague's approach to avoid a longer debate.",
+      "Insist on your approach because you have more experience with the task.",
+      "Clarify the shared goal and decision criteria, compare the two approaches against them, and agree a small test or a decision owner if you still disagree.",
+      "Ask your manager to choose between the two approaches immediately."
+    ],
+    "correctIndex": 2,
+    "optionFeedback": [
+      "This keeps the peace but gives up the chance to test which approach is more likely to meet the goal, and may leave you disengaged.",
+      "Experience is relevant, but making it the deciding factor can miss a better option and weaken the working relationship.",
+      "This turns a positional disagreement into a shared decision, uses criteria rather than preference and provides a route if consensus is not reached.",
+      "Escalation may be needed eventually, but doing it immediately uses management time before the two of you have clarified the real trade-off."
+    ],
+    "explanation": "The strongest response moves the conversation from who is right to what the task needs. Agreeing criteria and testing the options makes the decision more defensible and keeps the relationship workable. The alternatives either avoid the disagreement, rely on status or escalate before the issue has been explored.",
+    "hint": "What criteria would make one approach clearly better for this task?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-014",
+    "category": "Psychometric Practice",
+    "topic": "Teamwork & Conflict",
+    "difficulty": "Easy",
+    "kind": "sj",
+    "question": "In a meeting, a colleague presents an idea that you contributed to heavily but does not mention your input. You are surprised and annoyed.",
+    "options": [
+      "Interrupt to correct the record and make clear which parts were yours.",
+      "Say nothing in the meeting, then avoid helping the colleague in future.",
+      "After the meeting, explain specifically what you contributed and ask for shared attribution in future updates or presentations.",
+      "Raise it with other colleagues so they know what happened."
+    ],
+    "correctIndex": 2,
+    "optionFeedback": [
+      "This may set the record straight, but interrupting can derail the meeting and make the issue about ownership rather than the idea.",
+      "This avoids an awkward moment but stores resentment and may reduce the collaboration the work needs.",
+      "This addresses the specific behaviour privately, gives the colleague a chance to correct the pattern and keeps the relationship usable.",
+      "This may gain sympathy, but it spreads the concern rather than resolving it with the person involved."
+    ],
+    "explanation": "The strongest response is direct, specific and proportionate. It raises the attribution issue privately and asks for a practical change in future, without turning the meeting into a contest. The other options either escalate the moment, withdraw cooperation or discuss the person instead of the behaviour.",
+    "hint": "What outcome do you want from raising this, beyond expressing annoyance?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-015",
+    "category": "Psychometric Practice",
+    "topic": "Teamwork & Conflict",
+    "difficulty": "Medium",
+    "kind": "sj",
+    "question": "A remote teammate has not responded to two messages about a deliverable you need for tomorrow. You do not know whether they are blocked, busy or away.",
+    "options": [
+      "Assume they are avoiding the work and escalate to their manager without further contact.",
+      "Send one clear message with the context, the specific decision or input needed and the deadline, try a second channel, and escalate only if the risk to the deadline remains.",
+      "Complete their part yourself without telling anyone so the deadline is protected.",
+      "Email their manager to complain about responsiveness."
+    ],
+    "correctIndex": 1,
+    "optionFeedback": [
+      "This may feel decisive, but it acts on an assumption and can damage trust if the person is away or dealing with a genuine blocker.",
+      "This reduces ambiguity, gives the teammate a fair chance to respond and keeps escalation proportionate to the actual delivery risk.",
+      "This may protect the deadline, but it hides the dependency, may duplicate work and leaves no record of why the handover changed.",
+      "A complaint focuses on responsiveness rather than the delivery need and may create a conflict before the facts are known."
+    ],
+    "explanation": "The strongest response combines clarity with proportionality. It makes the request easy to act on, tries more than one channel and keeps escalation available if the deadline is genuinely at risk. The alternatives assume the worst, absorb the problem silently or turn a delivery issue into a complaint.",
+    "hint": "What would make your request easy for a busy teammate to act on?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 65,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-016",
+    "category": "Psychometric Practice",
+    "topic": "Teamwork & Conflict",
+    "difficulty": "Medium",
+    "kind": "sj",
+    "question": "Two team members have an ongoing personal disagreement. Their work is now affecting handovers and meeting tone. Neither has asked you to mediate.",
+    "options": [
+      "Tell them to keep personal issues out of work and move on.",
+      "Move their desks and change their assignments so they do not need to interact.",
+      "Speak to each person separately, focus on the observable work impact, agree workable expectations, and facilitate a joint conversation if they are willing; involve a manager or HR if the conflict continues.",
+      "Wait for one of them to raise it formally."
+    ],
+    "correctIndex": 2,
+    "optionFeedback": [
+      "This sets a boundary but offers no route to resolve the underlying friction and may make both people feel unheard.",
+      "Separation may reduce immediate friction, but it can disrupt the work and avoids addressing the pattern that is affecting handovers.",
+      "This keeps the focus on work impact, gives each person a fair hearing and escalates only if the conflict does not improve.",
+      "Waiting leaves the team to absorb the cost and may allow the conflict to become more entrenched."
+    ],
+    "explanation": "The strongest response addresses the observable work problem without overstepping into the personal dispute. It gives each person a chance to be heard, sets workable expectations and keeps a further escalation route available. The alternatives either dismiss the issue, avoid it structurally or leave it to worsen.",
+    "hint": "What work behaviours need to change, regardless of the personal history?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 70,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-017",
+    "category": "Psychometric Practice",
+    "topic": "Teamwork & Conflict",
+    "difficulty": "Medium",
+    "kind": "sj",
+    "question": "A peer gives you feedback that your updates are too detailed and slow meetings down. You think the detail is necessary, and the comment feels unfair.",
+    "options": [
+      "Explain why the feedback is wrong and continue as before.",
+      "Accept the feedback completely and cut all detail from future updates.",
+      "Ask for specific examples, check the feedback against what others need, and agree a format that keeps essential decisions visible without unnecessary detail.",
+      "Report the peer for being unprofessional."
+    ],
+    "correctIndex": 2,
+    "optionFeedback": [
+      "This protects your current approach but closes off information that might improve how the updates land with the audience.",
+      "This responds to the feedback but may over-correct and remove detail that other stakeholders genuinely need.",
+      "This tests the feedback rather than accepting or rejecting it wholesale, and looks for a format that serves the meeting's purpose.",
+      "This treats a difference in communication preference as misconduct and is unlikely to improve the working relationship."
+    ],
+    "explanation": "The strongest response treats the feedback as data to examine, not as a verdict to accept or reject. Specific examples and a discussion of audience needs can lead to a better format. The alternatives either defend the status quo, over-correct or escalate a routine disagreement.",
+    "hint": "What does the meeting audience need from your update, and what is just extra?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 65,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-018",
+    "category": "Psychometric Practice",
+    "topic": "Teamwork & Conflict",
+    "difficulty": "Hard",
+    "kind": "sj",
+    "question": "Your team is measured on speed, while a dependent team is measured on completeness. Their checks are delaying your delivery, and both leads are under pressure.",
+    "options": [
+      "Escalate to senior management and ask them to tell the other team to move faster.",
+      "Split the difference: skip half the checks and hope the remainder catches the main issues.",
+      "Map each team's incentives and risks, propose a joint measure or a risk-based check for this delivery, and agree who owns any residual risk with the other lead.",
+      "Proceed without the checks and document that the delay was the other team's fault."
+    ],
+    "correctIndex": 2,
+    "optionFeedback": [
+      "Escalation may eventually be needed, but asking senior management to pick a winner can deepen the conflict and miss a workable design change.",
+      "A rough split may feel fair, but it is not linked to which checks actually reduce risk and may leave both teams exposed.",
+      "This addresses the system that is creating the conflict, looks for a shared measure and makes residual risk explicit rather than hiding it in the schedule.",
+      "This protects your own timeline on paper, but it passes the risk to the customer or the other team and is likely to damage the cross-team relationship."
+    ],
+    "explanation": "The strongest response works on the underlying incentive conflict rather than treating the other team as the obstacle. It maps risks, proposes a shared or risk-based approach and agrees who owns what remains. The alternatives either push the problem upwards, split the difference arbitrarily or transfer the risk without agreement.",
+    "hint": "What would a fair measure look like if both teams had to own the outcome?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 75,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-019",
+    "category": "Psychometric Practice",
+    "topic": "Risk & Decision Making",
+    "difficulty": "Easy",
+    "kind": "sj",
+    "question": "You need to choose between two ways to run a small internal process. The decision is reversible, the cost of changing later is low, and you have enough information to see which option is likely to be better.",
+    "options": [
+      "Wait until you have complete data on every possible outcome.",
+      "Run a short, low-cost trial of the likely option, set a review point and decide.",
+      "Ask a senior leader to choose so the responsibility is shared.",
+      "Choose the most expensive option because it is likely to have more features."
+    ],
+    "correctIndex": 1,
+    "optionFeedback": [
+      "This treats a reversible decision as if it were irreversible and may consume more time than the choice is worth.",
+      "This matches the level of effort to the stakes, produces useful evidence and keeps a clear point at which to change course.",
+      "This may feel safer, but it uses senior time for a decision that is within your remit and slows learning.",
+      "Cost is not a reliable proxy for fit here, and the extra features may not address the actual need."
+    ],
+    "explanation": "The strongest response is proportionate. When a decision is reversible and the cost of changing is low, a small trial is usually more useful than waiting for certainty or escalating. The other options either over-invest in analysis, avoid ownership or use a weak reason to choose.",
+    "hint": "How much certainty is really needed before you can test this safely?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-020",
+    "category": "Psychometric Practice",
+    "topic": "Risk & Decision Making",
+    "difficulty": "Easy",
+    "kind": "sj",
+    "question": "A supplier offers a new tool that could save time, but it has limited evidence and a twelve-month contract. Your team's current process works, though it is slow.",
+    "options": [
+      "Reject the tool because it has not been proven in your organisation.",
+      "Sign the twelve-month contract immediately to secure the discount.",
+      "Run a time-boxed pilot with clear success measures, a small user group and a rollback plan before committing to the contract.",
+      "Ask the supplier for customer references and decide from those alone."
+    ],
+    "correctIndex": 2,
+    "optionFeedback": [
+      "This avoids the downside but also gives up the chance to learn whether the tool would improve a process that is already slow.",
+      "This captures the discount but locks in an unproven choice and makes a poor outcome harder to reverse.",
+      "This buys evidence at a contained cost, tests the tool against your actual work and preserves the option to walk away.",
+      "References can be useful, but they are selected by the supplier and may not reflect your team's process or constraints."
+    ],
+    "explanation": "The strongest response treats the decision as a testable bet rather than a yes-or-no vote. A time-boxed pilot with success measures and a rollback plan manages the uncertainty while giving the team real evidence. The alternatives either reject learning or commit before it is available.",
+    "hint": "What would you need to see in a four-week pilot to justify the contract?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-021",
+    "category": "Psychometric Practice",
+    "topic": "Risk & Decision Making",
+    "difficulty": "Medium",
+    "kind": "sj",
+    "question": "A risk review identifies a low-probability event that would have a high impact on a key service. The event is hard to predict, and the team already has a full workload.",
+    "options": [
+      "Remove it from the risk register because the probability is low.",
+      "Fund every possible mitigation, even if it delays other work.",
+      "Estimate the exposure, agree a proportionate contingency and trigger point, assign an owner, and monitor the early warning signs.",
+      "Note that the risk belongs to another team and move on."
+    ],
+    "correctIndex": 2,
+    "optionFeedback": [
+      "This removes the visibility of a high-impact event and makes it harder to justify preparation later.",
+      "This may reduce the risk, but spending on every mitigation can create a different problem by starving other important work.",
+      "This matches preparation to the potential impact, keeps the risk visible and gives the team a clear trigger for action.",
+      "Ownership may sit elsewhere, but simply moving on does not confirm that anyone is actually managing the exposure."
+    ],
+    "explanation": "The strongest response is proportionate risk management: understand the exposure, prepare a contingency, assign ownership and define what would trigger action. It neither ignores the risk nor overreacts to it. The other options either hide the risk, over-invest or leave accountability unclear.",
+    "hint": "What early signal would tell you the low-probability event is becoming more likely?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 70,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-022",
+    "category": "Psychometric Practice",
+    "topic": "Risk & Decision Making",
+    "difficulty": "Medium",
+    "kind": "sj",
+    "question": "To hit a launch date, a team proposes skipping system testing on a feature that many customers will use. The launch has marketing commitments attached.",
+    "options": [
+      "Skip the testing so the launch date is met; test after launch if customers report problems.",
+      "Test every part of the system to the same depth, even if the launch slips.",
+      "Use risk-based testing focused on the highest-impact customer journeys, document what remains untested, and get an explicit decision on residual risk from the accountable owner.",
+      "Ask the marketing team to decide whether testing is needed."
+    ],
+    "correctIndex": 2,
+    "optionFeedback": [
+      "This protects the date but transfers the cost of unknown defects to customers and support teams after launch.",
+      "This protects quality but may over-test low-risk areas and create an avoidable delay when a targeted approach could reduce risk faster.",
+      "This focuses effort where the customer impact is greatest, makes the remaining risk visible and places the acceptance decision with the accountable owner.",
+      "Marketing owns the launch commitment, not the technical risk assessment; asking them to decide without that input may not produce a defensible choice."
+    ],
+    "explanation": "The strongest response does not pretend that testing can be skipped safely. It concentrates testing on the highest-impact journeys, records what remains untested and makes the residual risk an explicit decision. The other options either hide the risk, over-test indiscriminately or assign the decision to people without the relevant expertise.",
+    "hint": "Which customer journeys would cause the most harm if they failed at launch?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 70,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-023",
+    "category": "Psychometric Practice",
+    "topic": "Risk & Decision Making",
+    "difficulty": "Hard",
+    "kind": "sj",
+    "question": "A team proposes a novel customer feature with real potential but also a reputational risk if it is misunderstood. The organisation wants innovation but has no precedent for this kind of launch.",
+    "options": [
+      "Reject the proposal because the reputational risk is too uncertain.",
+      "Approve a full launch to learn quickly from the market.",
+      "Use a staged launch with a clear ethical and reputational review, defined success and stop criteria, and a named owner for the risk.",
+      "Outsource the feature so the reputational risk sits with a partner."
+    ],
+    "correctIndex": 2,
+    "optionFeedback": [
+      "This avoids the risk but also blocks learning and may signal that novel proposals are not welcome.",
+      "This produces fast market learning but exposes the organisation to the full reputational downside before the risks are understood.",
+      "This creates a controlled way to learn, sets explicit boundaries and keeps accountability for the risk inside the organisation.",
+      "Outsourcing may change who delivers the feature, but reputational risk usually remains attached to the organisation's brand and customer relationship."
+    ],
+    "explanation": "The strongest response treats innovation as something to test with guardrails rather than something to approve or reject wholesale. A staged launch, ethical review and stop criteria allow learning while keeping the downside bounded. The alternatives either avoid the opportunity, expose the organisation too early or assume a partner can absorb a risk that still affects the brand.",
+    "hint": "What would you need to see before widening the launch to all customers?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-024",
+    "category": "Psychometric Practice",
+    "topic": "Stress & Prioritisation",
+    "difficulty": "Easy",
+    "kind": "sj",
+    "question": "You return from two days of meetings to a full inbox, several small requests and one important deadline this week. Everything feels urgent.",
+    "options": [
+      "Work through the evening until the inbox is empty.",
+      "Triage by impact and deadline, reply briefly to time-sensitive requests, schedule the rest, and protect a block for the important deadline.",
+      "Answer every message immediately so no one is kept waiting.",
+      "Ignore the inbox until the deadline is finished."
+    ],
+    "correctIndex": 1,
+    "optionFeedback": [
+      "This may clear the inbox, but it treats all messages as equally important and relies on extra hours rather than prioritisation.",
+      "This protects the most important commitment, gives time-sensitive requests a response and creates a realistic plan for the rest.",
+      "This feels responsive, but constant switching can slow the important work and make the backlog harder to clear.",
+      "This protects focus but may create problems for people waiting on a quick answer or a simple handoff."
+    ],
+    "explanation": "The strongest response prioritises by impact and deadline rather than by volume or anxiety. It protects the important deadline, acknowledges time-sensitive requests and schedules the remainder. The alternatives either sacrifice focus, treat everything as urgent or disappear from the inbox entirely.",
+    "hint": "Which item would cause the most harm if it slipped by one day?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-025",
+    "category": "Psychometric Practice",
+    "topic": "Stress & Prioritisation",
+    "difficulty": "Easy",
+    "kind": "sj",
+    "question": "Two stakeholders ask for urgent help at the same time. One is your manager, the other is an external customer. Both say they need an answer today.",
+    "options": [
+      "Do your manager's request first because they set your priorities.",
+      "Ask each stakeholder for the decision needed, the real deadline and the impact of a short delay, then agree a sequence and keep both informed.",
+      "Do the customer's request first because external relationships are more sensitive.",
+      "Forward both requests to a colleague and ask them to sort out the order."
+    ],
+    "correctIndex": 1,
+    "optionFeedback": [
+      "This respects the reporting line but assumes the manager's request is more important without testing the actual impact.",
+      "This gets the facts needed to compare the two requests and keeps both stakeholders informed, which is more defensible than guessing from status.",
+      "This may protect the external relationship, but it makes the same assumption in the other direction and may miss a more critical internal commitment.",
+      "This moves the problem sideways and may leave both stakeholders without a clear owner."
+    ],
+    "explanation": "The strongest response replaces status-based guessing with a quick, respectful comparison of impact and deadline. It also keeps both parties informed, which reduces the cost of any short delay. The alternatives either privilege one stakeholder automatically or pass the decision to someone without the context.",
+    "hint": "What is the actual consequence if each request waits until tomorrow?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 55,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-026",
+    "category": "Psychometric Practice",
+    "topic": "Stress & Prioritisation",
+    "difficulty": "Medium",
+    "kind": "sj",
+    "question": "It is a high-pressure week with several deadlines. You notice you are more irritable than usual and are snapping at colleagues over small issues.",
+    "options": [
+      "Push through and apologise later; the work matters more than how you feel.",
+      "Take unannounced leave until the pressure passes.",
+      "Acknowledge the strain, take a short reset, re-check priorities, and ask for specific help or a deadline trade-off where it is needed.",
+      "Multitask more aggressively so everything gets some attention."
+    ],
+    "correctIndex": 2,
+    "optionFeedback": [
+      "This may protect output in the short term, but ignoring the strain can affect judgement, relationships and the quality of the work.",
+      "This creates immediate space but may leave colleagues without cover and does not address the workload that caused the pressure.",
+      "This responds early, reduces the chance of collateral damage and tests whether the workload can be adjusted before it becomes a crisis.",
+      "Doing more at once may feel productive, but switching costs and irritability can make the pressure worse."
+    ],
+    "explanation": "The strongest response treats your own reaction as useful information and takes a proportionate step: reset, reprioritise and ask for specific help. It does not require disclosing private information or pretending the pressure is absent. The alternatives either suppress the signal, disappear or intensify the overload.",
+    "hint": "What is one specific trade-off or piece of help that would make this week more manageable?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 65,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-027",
+    "category": "Psychometric Practice",
+    "topic": "Stress & Prioritisation",
+    "difficulty": "Medium",
+    "kind": "sj",
+    "question": "Your team is already at capacity when your manager adds another important piece of work with the same deadline as an existing commitment.",
+    "options": [
+      "Accept it silently and ask the team to absorb the extra work.",
+      "Refuse the new work without discussing the existing commitments.",
+      "Show the current capacity and commitments, explain the trade-offs, and ask your manager to confirm what should move, be delayed or be resourced differently.",
+      "Delegate the new work to a colleague who is already fully allocated."
+    ],
+    "correctIndex": 2,
+    "optionFeedback": [
+      "This avoids a difficult conversation but sets the team up to miss something or absorb the cost through unsustainable effort.",
+      "This protects the team's capacity but may shut down a request that is genuinely important and could be resourced differently.",
+      "This makes the capacity constraint visible, gives the manager real choices and keeps the decision with the person who owns the priority.",
+      "This passes the overload to someone else and is likely to create a quality or morale problem rather than solving it."
+    ],
+    "explanation": "The strongest response is transparent about capacity and turns the request into a choice about priorities or resources. It does not simply refuse the work or pretend the team can absorb it. The alternatives either hide the problem or move it onto someone else.",
+    "hint": "What would your manager need to see to make a real priority choice?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 65,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-028",
+    "category": "Psychometric Practice",
+    "topic": "Stress & Prioritisation",
+    "difficulty": "Hard",
+    "kind": "sj",
+    "question": "A service issue is escalating. You have conflicting reports, limited facts and about thirty minutes before customers are affected. Senior people are asking for a decision.",
+    "options": [
+      "Wait for a complete picture before taking any action.",
+      "Make a confident decision alone based on instinct and announce it.",
+      "Separate known facts from assumptions, take the safest reversible step, set a review trigger, communicate what you know and what you are checking, and assign an owner for the next update.",
+      "Ask the senior people to decide and step back from the issue."
+    ],
+    "correctIndex": 2,
+    "optionFeedback": [
+      "This may avoid a premature action, but with customers about to be affected it can let the situation worsen while you wait.",
+      "This provides direction, but acting on instinct without separating facts from assumptions can amplify the problem and make the decision harder to correct.",
+      "This creates a clear, defensible action under uncertainty, keeps the response reversible where possible and maintains communication while facts are checked.",
+      "This may be appropriate if the issue is outside your authority, but stepping back without a recommendation leaves the senior group without the operational detail they need."
+    ],
+    "explanation": "The strongest response is designed for uncertainty: it separates facts from assumptions, takes the safest reversible step, sets a review point and communicates clearly. It gives senior stakeholders a decision they can support without pretending the picture is complete. The alternatives either wait too long, over-trust instinct or abdicate the operational judgement.",
+    "hint": "What is the safest action that can be taken now and reviewed in fifteen minutes?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-029",
+    "category": "Psychometric Practice",
+    "topic": "Integrity & Accountability",
+    "difficulty": "Easy",
+    "kind": "sj",
+    "question": "You notice that a small error you made in a shared document has gone unnoticed. It has not caused harm yet, but someone may rely on the figure later.",
+    "options": [
+      "Leave it because no one has noticed and the impact is small.",
+      "Correct it quietly without telling anyone.",
+      "Tell the document owner, correct the figure, and note briefly what you will check next time.",
+      "Wait to see whether anyone raises it before deciding what to do."
+    ],
+    "correctIndex": 2,
+    "optionFeedback": [
+      "This avoids an awkward conversation but leaves a known inaccuracy in a shared source that others may use.",
+      "A quiet correction fixes the file but may leave people who already saw the figure unaware that it has changed.",
+      "This corrects the record, keeps the owner informed and turns a small error into a useful check without making it bigger than it is.",
+      "This makes the response dependent on being caught and may allow the error to spread in the meantime."
+    ],
+    "explanation": "The strongest response is proportionate accountability: correct the error, tell the person who owns the document and note the learning. It does not require a dramatic disclosure for a minor issue, but it does not hide a known inaccuracy either. The alternatives either leave the error active or make the correction invisible to people who need to know.",
+    "hint": "Who else may rely on this figure, and what do they need to know?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-030",
+    "category": "Psychometric Practice",
+    "topic": "Integrity & Accountability",
+    "difficulty": "Easy",
+    "kind": "sj",
+    "question": "An expense claim lands in your approval queue. It includes an item that could be personal, but the description is ambiguous and the amount is modest.",
+    "options": [
+      "Approve it because the amount is small and the person is trusted.",
+      "Reject it immediately because it might be personal.",
+      "Ask the claimant for clarification against the expense policy, document the response, and then decide.",
+      "Mention it to other colleagues to see what they think."
+    ],
+    "correctIndex": 2,
+    "optionFeedback": [
+      "This avoids friction but treats a policy question as a trust question and may let an ineligible claim through.",
+      "This protects the policy but may reject a legitimate claim without giving the claimant a chance to explain.",
+      "This applies the policy, gives the claimant a fair opportunity to clarify and creates a record for the decision.",
+      "This introduces unnecessary disclosure and relies on opinion rather than the policy or the evidence."
+    ],
+    "explanation": "The strongest response is fair and documented. It asks for the missing information, checks it against the policy and then decides, rather than relying on trust, suspicion or colleagues' opinions. The alternatives either skip the check or make a decision before the facts are clear.",
+    "hint": "What evidence would make this claim clearly eligible or clearly not?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-031",
+    "category": "Psychometric Practice",
+    "topic": "Integrity & Accountability",
+    "difficulty": "Medium",
+    "kind": "sj",
+    "question": "A manager asks you to present an ambiguous set of results in the most favourable light for an upcoming meeting. The data could support several interpretations.",
+    "options": [
+      "Refuse to present the results at all.",
+      "Present the most favourable interpretation as requested and leave out the ambiguity.",
+      "Present a balanced view with the assumptions, the range of interpretations and a clear note on what is still uncertain.",
+      "Share the raw data with someone outside the meeting to get a second opinion before deciding."
+    ],
+    "correctIndex": 2,
+    "optionFeedback": [
+      "This avoids endorsing a misleading view, but it may leave the meeting without the analysis it needs and does not offer a constructive alternative.",
+      "This meets the manager's request but gives the audience a narrower picture than the data supports, which can lead to poor decisions.",
+      "This gives the audience the most useful reading of the data while keeping the uncertainty visible and the conclusions defensible.",
+      "A second opinion may help, but sharing raw data outside the meeting without a clear reason can create a separate confidentiality or trust issue."
+    ],
+    "explanation": "The strongest response is not to refuse the request outright or simply comply. It presents the strongest defensible interpretation alongside the assumptions and uncertainty, so the audience can see both the opportunity and the limits of the data. The alternatives either withhold the analysis or remove information the audience needs.",
+    "hint": "What would a reader need to know to use this analysis responsibly?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 65,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-032",
+    "category": "Psychometric Practice",
+    "topic": "Integrity & Accountability",
+    "difficulty": "Medium",
+    "kind": "sj",
+    "question": "A colleague asks you to record their attendance for a day they were not in the office, saying it is a one-off and they will owe you a favour.",
+    "options": [
+      "Agree because loyalty to a colleague matters and it is only one day.",
+      "Decline, explain why inaccurate records are a problem, and offer to help them find the proper route for the absence.",
+      "Report them immediately without speaking to them first.",
+      "Ignore the request and hope they do not ask again."
+    ],
+    "correctIndex": 1,
+    "optionFeedback": [
+      "This preserves the relationship in the moment but creates a false record and puts both of you in a difficult position if it is checked.",
+      "This is clear about the boundary, explains the reason and leaves the colleague with a legitimate way to resolve the absence.",
+      "The record issue matters, but reporting before any conversation may be disproportionate and misses the chance for a straightforward correction.",
+      "Avoidance leaves the request unresolved and may damage the relationship without protecting the record."
+    ],
+    "explanation": "The strongest response is a clear boundary with a practical alternative. It declines the inaccurate record, explains why it matters and helps the colleague use the proper process. The alternatives either create a false record, escalate too quickly or leave the issue to resurface.",
+    "hint": "How can you say no to the request while still helping the person solve the real problem?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 60,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-033",
+    "category": "Psychometric Practice",
+    "topic": "Integrity & Accountability",
+    "difficulty": "Hard",
+    "kind": "sj",
+    "question": "You learn that a senior leader has bypassed a financial control. There is no evidence of loss yet, but the shortcut could hide a larger issue. The leader is well regarded and under pressure.",
+    "options": [
+      "Leave it because no harm has occurred and the leader is trusted.",
+      "Confront the leader in a team meeting so others know the control matters.",
+      "Document the facts, raise the concern privately with the leader or the appropriate independent channel, and follow the organisation's policy for escalation.",
+      "Tell several colleagues so the issue is widely known and harder to ignore."
+    ],
+    "correctIndex": 2,
+    "optionFeedback": [
+      "Trust and seniority are relevant context, but they do not remove the need to understand why a control was bypassed and whether the exposure is growing.",
+      "A public confrontation may signal that controls matter, but it can turn a complex issue into a spectacle and reduce the chance of a factual resolution.",
+      "This keeps the response evidence-based, gives the leader a chance to explain and uses the proper channel if the concern is not resolved.",
+      "Widening the audience may feel like pressure, but it can breach confidentiality and make a fair investigation harder."
+    ],
+    "explanation": "The strongest response is proportionate and evidence-based. It records what is known, raises the concern through the right channel and follows policy rather than relying on public pressure or personal trust. The alternatives either ignore the risk, escalate in a way that undermines a fair process or spread information beyond those who need it.",
+    "hint": "What facts would an independent reviewer need, and what is the right channel for them?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-034",
+    "category": "Psychometric Practice",
+    "topic": "Consistency Exercises",
+    "difficulty": "Easy",
+    "kind": "sj",
+    "question": "Two related situations test whether your response is consistent and professional. Scenario A: You promised a colleague a draft by Friday. On Thursday, an urgent request from a client lands and will take most of the day. Scenario B: A customer asks you to apply a discount that falls outside your authority because they are upset. Which pair of responses is most consistent and professionally effective?",
+    "options": [
+      "A: Miss the Friday deadline without warning and send the draft when you can. B: Grant the discount to calm the customer down.",
+      "A: Tell the colleague early that the draft is at risk, agree a revised time and protect a smaller useful version if possible. B: Explain the policy, offer any compliant alternatives, and escalate through the approved route if the customer still needs an exception.",
+      "A: Send an incomplete draft without a note so the deadline is technically met. B: Refuse to discuss the discount and end the conversation.",
+      "A: Ask your manager to take over the whole task. B: Ignore the customer until they stop asking."
+    ],
+    "correctIndex": 1,
+    "optionFeedback": [
+      "Both responses avoid a difficult conversation: the colleague is left waiting and the customer gets an exception that is outside your authority.",
+      "Both responses communicate early, stay within the relevant boundaries and look for a legitimate way to help rather than simply saying yes or no.",
+      "Both responses prioritise the appearance of closure over a workable outcome: the draft is not genuinely delivered and the customer is shut down.",
+      "Both responses step away from ownership: one hands the whole task upwards and the other ignores a legitimate request."
+    ],
+    "explanation": "The strongest pair is consistent in two ways: it communicates before a problem becomes a surprise, and it looks for a compliant route rather than trading away a commitment or a control. The other pairs are also internally consistent, but they are consistent around avoidance, false closure or abdication, which makes them less professionally effective.",
+    "hint": "Which pair treats both the commitment and the boundary as worth protecting?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 75,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-035",
+    "category": "Psychometric Practice",
+    "topic": "Consistency Exercises",
+    "difficulty": "Medium",
+    "kind": "sj",
+    "question": "Two related situations test whether your response is consistent and professional. Scenario A: A peer gives you critical feedback that you think is partly inaccurate. Scenario B: You notice an error in a teammate's work shortly before it is submitted to a client. Which pair of responses is most consistent and professionally effective?",
+    "options": [
+      "A: Defend your approach and dismiss the feedback. B: Correct the error quietly without telling the teammate.",
+      "A: Ask for specific examples, reflect on what is fair, and agree what you will change or keep. B: Tell the teammate privately with specific evidence and help them correct it before submission.",
+      "A: Accept all the feedback without question. B: Raise the error in the next team meeting so everyone learns.",
+      "A: Ignore the feedback and avoid the peer. B: Escalate the error to the client's account manager immediately."
+    ],
+    "correctIndex": 1,
+    "optionFeedback": [
+      "Both responses avoid an open conversation: the feedback is rejected and the teammate is not given the chance to understand or fix the error.",
+      "Both responses use specifics, private discussion and a constructive next step rather than defensiveness or public exposure.",
+      "Both responses over-correct in opposite directions: one accepts without scrutiny and the other turns a fixable error into a public lesson.",
+      "Both responses escalate or withdraw before a direct conversation, which is likely to damage trust and may not resolve either issue."
+    ],
+    "explanation": "The strongest pair treats feedback and errors as information to examine rather than threats. In both cases it asks for specifics, keeps the conversation private where appropriate and focuses on a workable correction. The other pairs are consistent in avoidance, over-correction or premature escalation, none of which resolves the underlying issue as cleanly.",
+    "hint": "Which pair would make it easier for people to be honest with you in future?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 75,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-036",
+    "category": "Psychometric Practice",
+    "topic": "Consistency Exercises",
+    "difficulty": "Medium",
+    "kind": "sj",
+    "question": "Two related situations test whether your response is consistent and professional. Scenario A: A new risk emerges on a project you own and could affect the next milestone. Scenario B: A colleague misses a commitment that you depend on, and you learn about it only when you follow up. Which pair of responses is most consistent and professionally effective?",
+    "options": [
+      "A: Keep the risk private until you have a solution. B: Complain about the colleague to other team members.",
+      "A: Assess the risk, tell the affected people early, and agree a response with an owner and review point. B: Check the context with the colleague, explain the impact, and agree a recovery plan and an earlier warning next time.",
+      "A: Escalate to the sponsor immediately before doing any assessment. B: Complete the colleague's work yourself without mentioning it.",
+      "A: Continue as planned and hope the risk does not materialise. B: Point out the missed commitment in a group meeting."
+    ],
+    "correctIndex": 1,
+    "optionFeedback": [
+      "Both responses avoid direct problem-solving: the risk stays hidden and the colleague hears about the issue through others.",
+      "Both responses combine early communication with a concrete next step, and both keep the conversation focused on impact and recovery.",
+      "Both responses take ownership away from the people closest to the issue: one escalates before assessing and the other absorbs the work silently.",
+      "Both responses leave the problem unmanaged: the risk is ignored and the colleague is exposed in public rather than helped to recover."
+    ],
+    "explanation": "The strongest pair is consistent in its approach to uncertainty and missed commitments: assess, communicate early, agree a response and build a clearer early-warning habit. The other pairs are consistent in hiding the issue, over-escalating or avoiding a direct conversation, which makes the next occurrence more likely.",
+    "hint": "Which pair would improve the chance of hearing about the next problem earlier?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 75,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-037",
+    "category": "Psychometric Practice",
+    "topic": "Consistency Exercises",
+    "difficulty": "Hard",
+    "kind": "sj",
+    "question": "Two related situations test whether your response is consistent and professional. Scenario A: Your manager asks you to support a decision you disagree with. The decision is not unethical or unsafe, but you think another option is better. Scenario B: A team member challenges your decision in front of a client. Which pair of responses is most consistent and professionally effective?",
+    "options": [
+      "A: Undermine the decision in public so your view is heard. B: Defend your decision forcefully and close down the challenge.",
+      "A: Ask for the rationale, share your concerns privately, and commit to the decision if it remains unchanged. B: Acknowledge the challenge briefly, park the detail for after the client meeting, and follow up with the team member.",
+      "A: Comply silently and withdraw your support over time. B: Ignore the challenge and continue with the agenda.",
+      "A: Refuse to support the decision until your option is chosen. B: Reprimand the team member in front of the client."
+    ],
+    "correctIndex": 1,
+    "optionFeedback": [
+      "Both responses use public pressure to settle a disagreement, which can damage trust and distract from the client's needs.",
+      "Both responses keep disagreement within the right setting: concerns are raised privately, and the public moment is handled without escalating or ignoring the challenge.",
+      "Both responses avoid the real conversation: one withdraws support quietly and the other pretends the challenge is not there.",
+      "Both responses turn a professional disagreement into a confrontation, which is likely to harm the relationship and the client's confidence."
+    ],
+    "explanation": "The strongest pair separates private disagreement from public professionalism. In both scenarios, concerns are heard in the appropriate setting, while the immediate commitment or client interaction is handled steadily. The other pairs are consistent in using public pressure, silent withdrawal or confrontation, all of which make the disagreement harder to resolve.",
+    "hint": "Which pair keeps the disagreement real without making it public property?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 80,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-038",
+    "category": "Psychometric Practice",
+    "topic": "Behavioural Preferences",
+    "difficulty": "Easy",
+    "kind": "preference",
+    "question": "I keep a structured plan for my work and adjust it when priorities change.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neutral",
+      "Agree",
+      "Strongly agree"
+    ],
+    "correctIndex": -1,
+    "optionFeedback": [
+      "Strong disagreement may suggest that rigid plans feel less useful to you and that you prefer to respond to work as it unfolds.",
+      "Disagreement may suggest that you use plans selectively rather than as a regular part of your working style.",
+      "Neutral may suggest that planning is situational for you: helpful in some tasks and less helpful in others.",
+      "Agreement may suggest that you generally like to organise work in advance while still leaving room for change.",
+      "Strong agreement may suggest that structured planning is a central part of how you feel effective at work."
+    ],
+    "explanation": "There is no correct answer. This statement explores a conscientiousness-related preference: how you like to organise work and respond to changing priorities. Neither a planned nor a flexible style is inherently better; the useful question is where each helps you and what support you need.",
+    "hint": "When has a plan helped you, and when has it got in the way?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-039",
+    "category": "Psychometric Practice",
+    "topic": "Behavioural Preferences",
+    "difficulty": "Easy",
+    "kind": "preference",
+    "question": "I gain energy from speaking up in group discussions and meeting new colleagues.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neutral",
+      "Agree",
+      "Strongly agree"
+    ],
+    "correctIndex": -1,
+    "optionFeedback": [
+      "Strong disagreement may suggest that group settings use your energy and that you prefer quieter, written or one-to-one ways to contribute.",
+      "Disagreement may suggest that you are comfortable in groups but recharge more in quieter settings.",
+      "Neutral may suggest that your energy depends on the group, the topic or the purpose of the interaction.",
+      "Agreement may suggest that you often find group discussion energising and enjoy meeting new colleagues.",
+      "Strong agreement may suggest that frequent interaction is a strong source of energy for you."
+    ],
+    "explanation": "There is no correct answer. This statement explores an extraversion-related preference: how much you are energised by group interaction and new social contact. A preference for quieter settings is not a disadvantage, and a preference for frequent interaction is not a requirement for every role.",
+    "hint": "Which parts of your week leave you more energised, and which drain you?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-040",
+    "category": "Psychometric Practice",
+    "topic": "Behavioural Preferences",
+    "difficulty": "Easy",
+    "kind": "preference",
+    "question": "I adapt my approach to preserve working relationships, even when I disagree with someone.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neutral",
+      "Agree",
+      "Strongly agree"
+    ],
+    "correctIndex": -1,
+    "optionFeedback": [
+      "Strong disagreement may suggest that you prioritise directness or the substance of the disagreement over smoothing the relationship.",
+      "Disagreement may suggest that you balance relationships and candour, leaning toward directness in most work situations.",
+      "Neutral may suggest that you vary between candour and accommodation depending on the context and the person.",
+      "Agreement may suggest that you often look for ways to disagree without damaging the working relationship.",
+      "Strong agreement may suggest that preserving relationships is a strong filter on how you express disagreement."
+    ],
+    "explanation": "There is no correct answer. This statement explores an agreeableness-related preference: how you balance relational smoothing with directness when you disagree. Both can be useful in different settings, and the aim is to notice your default rather than to score it.",
+    "hint": "What do you usually protect first in a disagreement: the relationship or the point?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-041",
+    "category": "Psychometric Practice",
+    "topic": "Behavioural Preferences",
+    "difficulty": "Easy",
+    "kind": "preference",
+    "question": "I enjoy testing unfamiliar methods even when the current approach works well.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neutral",
+      "Agree",
+      "Strongly agree"
+    ],
+    "correctIndex": -1,
+    "optionFeedback": [
+      "Strong disagreement may suggest that you prefer proven methods and see little value in changing something that already works.",
+      "Disagreement may suggest that you are open to new methods when there is a clear reason, but not for novelty alone.",
+      "Neutral may suggest that novelty appeals in some areas of work but not others.",
+      "Agreement may suggest that you often look for better methods and enjoy experimenting with them.",
+      "Strong agreement may suggest that exploring new approaches is a strong source of interest for you."
+    ],
+    "explanation": "There is no correct answer. This statement explores an openness-related preference: how much you enjoy experimenting with unfamiliar methods. A preference for proven approaches can protect reliability, while an appetite for novelty can surface improvements; the balance depends on the context.",
+    "hint": "When is a working method worth protecting, and when is it worth testing?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-042",
+    "category": "Psychometric Practice",
+    "topic": "Behavioural Preferences",
+    "difficulty": "Easy",
+    "kind": "preference",
+    "question": "When plans change suddenly, I notice the disruption but recover my focus quickly.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neutral",
+      "Agree",
+      "Strongly agree"
+    ],
+    "correctIndex": -1,
+    "optionFeedback": [
+      "Strong disagreement may suggest that sudden change holds your attention for longer and that you may need more time or support to reset.",
+      "Disagreement may suggest that sudden changes affect your focus for a while before you settle.",
+      "Neutral may suggest that how quickly you recover depends on the size and type of the change.",
+      "Agreement may suggest that you usually notice the disruption and then find your footing fairly soon.",
+      "Strong agreement may suggest that you tend to regain focus quickly after an unexpected change."
+    ],
+    "explanation": "There is no correct answer. This statement explores an emotional-stability-related preference for responding to unexpected change. It is not a measure of resilience; it is a prompt for noticing the conditions that help you settle and the support that may be useful.",
+    "hint": "What usually helps you regain focus after a plan changes?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 45,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-043",
+    "category": "Psychometric Practice",
+    "topic": "Behavioural Preferences",
+    "difficulty": "Medium",
+    "kind": "preference",
+    "question": "I am comfortable taking the lead on a task even when I do not have a formal title.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neutral",
+      "Agree",
+      "Strongly agree"
+    ],
+    "correctIndex": -1,
+    "optionFeedback": [
+      "Strong disagreement may suggest that you prefer clear authority or contributing from a defined role rather than stepping forward informally.",
+      "Disagreement may suggest that you are willing to lead in familiar areas but prefer others to take the lead more often.",
+      "Neutral may suggest that your willingness depends on the task, the group or the expected outcome.",
+      "Agreement may suggest that you often step forward when a task needs direction.",
+      "Strong agreement may suggest that taking the lead is a natural and energising part of how you work."
+    ],
+    "explanation": "There is no correct answer. This statement explores a leadership-orientation preference: how comfortable you are taking informal responsibility for direction. It is not a verdict on leadership ability, and many effective contributors prefer to lead only in specific areas.",
+    "hint": "In which situations do you naturally step forward, and in which do you hold back?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-044",
+    "category": "Psychometric Practice",
+    "topic": "Behavioural Preferences",
+    "difficulty": "Medium",
+    "kind": "preference",
+    "question": "I would rather trial a promising but uncertain idea than wait for complete certainty.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neutral",
+      "Agree",
+      "Strongly agree"
+    ],
+    "correctIndex": -1,
+    "optionFeedback": [
+      "Strong disagreement may suggest that you prefer to reduce uncertainty and protect against the downside before acting.",
+      "Disagreement may suggest that you usually want more evidence or safeguards before trying something uncertain.",
+      "Neutral may suggest that your appetite depends on what is at stake and how reversible the decision is.",
+      "Agreement may suggest that you are often willing to test an idea before all the evidence is in.",
+      "Strong agreement may suggest that acting under uncertainty feels more natural to you than waiting for certainty."
+    ],
+    "explanation": "There is no correct answer. This statement explores a risk-tolerance preference: how you weigh the value of learning quickly against the value of reducing uncertainty first. Neither appetite is universally better; the useful question is what level of risk fits the situation and what safeguards you want.",
+    "hint": "Which decisions in your work are genuinely reversible, and which are not?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  },
+  {
+    "id": "PSY-045",
+    "category": "Psychometric Practice",
+    "topic": "Behavioural Preferences",
+    "difficulty": "Medium",
+    "kind": "preference",
+    "question": "I do my best work when I can decide how to approach a task independently.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neutral",
+      "Agree",
+      "Strongly agree"
+    ],
+    "correctIndex": -1,
+    "optionFeedback": [
+      "Strong disagreement may suggest that you get your best work done through close collaboration and shared decisions about method.",
+      "Disagreement may suggest that you prefer a good amount of input and alignment before choosing your own approach.",
+      "Neutral may suggest that your ideal mix of independence and collaboration varies by task.",
+      "Agreement may suggest that you are most effective with clear ownership of how the work is done.",
+      "Strong agreement may suggest that independence over method is important to your motivation and focus."
+    ],
+    "explanation": "There is no correct answer. This statement explores a teamwork-versus-autonomy preference: the conditions in which you feel most effective. A preference for autonomy does not imply a lack of teamwork, and a preference for collaboration does not imply a lack of independent judgement.",
+    "hint": "Which tasks do you want to own completely, and which benefit from shared decisions?",
+    "tags": [
+      "psychometric"
+    ],
+    "estimatedTimeSeconds": 50,
+    "paperAllowed": false,
+    "calculatorAllowed": false
+  }
+]

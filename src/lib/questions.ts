@@ -1,5 +1,10 @@
 import rawQuestions from '../data/questions.json'
 import rawAbstractQuestions from '../data/abstract-questions.json'
+import rawQuantQuestions from '../data/quant-questions.json'
+import rawVerbalQuestions from '../data/verbal-questions.json'
+import rawCriticalQuestions from '../data/critical-questions.json'
+import rawLogicQuestions from '../data/logic-questions.json'
+import rawPsychometricQuestions from '../data/psychometric-questions.json'
 import {
   NUMERICAL_TOPICS,
   type Category,
@@ -9,13 +14,21 @@ import {
   type Stats,
 } from '../types'
 
-export const questions = [...(rawQuestions as Question[]), ...(rawAbstractQuestions as Question[])]
+export const questions = [
+  ...(rawQuestions as Question[]),
+  ...(rawAbstractQuestions as Question[]),
+  ...(rawQuantQuestions as Question[]),
+  ...(rawVerbalQuestions as Question[]),
+  ...(rawCriticalQuestions as Question[]),
+  ...(rawLogicQuestions as Question[]),
+  ...(rawPsychometricQuestions as Question[]),
+]
 export const questionById = new Map(questions.map((q) => [q.id, q]))
 
 export function topicsFor(category: Category | 'All'): string[] {
   const pool = category === 'All' ? questions : questions.filter((q) => q.category === category)
   const topics = new Set(pool.map((q) => q.topic))
-  if (category === 'All' || category === 'Numerical') {
+  if (category === 'All' || category === 'Numerical Reasoning') {
     for (const topic of NUMERICAL_TOPICS) topics.add(topic)
   }
   return [...topics].sort()
