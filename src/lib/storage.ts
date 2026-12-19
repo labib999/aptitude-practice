@@ -32,7 +32,14 @@ function remove(key: string) {
 export const loadStats = () => read<Stats>(STATS_KEY, {})
 export const saveStats = (stats: Stats) => write(STATS_KEY, stats)
 
-export const loadSession = () => read<Session | null>(SESSION_KEY, null)
+export const loadSession = () => {
+  const session = read<Session | null>(SESSION_KEY, null)
+  // Sessions saved before the unseen filter existed do not have onlyUnseen.
+  if (session?.filters && typeof session.filters.onlyUnseen !== 'boolean') {
+    return { ...session, filters: { ...session.filters, onlyUnseen: false } }
+  }
+  return session
+}
 export const saveSession = (session: Session | null) => {
   if (session) write(SESSION_KEY, session)
   else remove(SESSION_KEY)

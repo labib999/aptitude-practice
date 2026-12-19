@@ -3,7 +3,7 @@ import { Home } from './components/Home'
 import { Quiz } from './components/Quiz'
 import { Results } from './components/Results'
 import { Setup } from './components/Setup'
-import { filterQuestions, mistakesFrom, questionById, questions } from './lib/questions'
+import { filterQuestions, isUnseen, mistakesFrom, questionById, questions } from './lib/questions'
 import { createSession, getResult, labelForFilters, recordAnswer } from './lib/session'
 import {
   loadHistory,
@@ -35,12 +35,14 @@ export default function App() {
   }
 
   function startQuickPractice() {
-    const coreQuestions = questions.filter((question) => question.category !== 'Psychometric Practice')
+    const unseenCore = questions.filter(
+      (question) => question.category !== 'Psychometric Practice' && isUnseen(question, stats),
+    )
     begin(
-      createSession(coreQuestions, 10, stats, {
+      createSession(unseenCore, 10, stats, {
         showTimer: true,
         filters: null,
-        label: 'Quick practice',
+        label: 'Quick practice · unseen',
       }),
     )
   }

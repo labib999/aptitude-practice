@@ -95,7 +95,13 @@ Selection is weighted random sampling without replacement, so a question never r
 | Three or more correct in a row | 0.5 |
 | Not seen for 30+ days | weight x 1.5 |
 
-Filters (category, topic, difficulty, paper, calculator, incorrect-only) are applied first. The weighting lives in `weightFor` in [`src/lib/questions.ts`](src/lib/questions.ts) if you want to tune it.
+Filters (category, topic, difficulty, paper, calculator, show mode: all / unseen only / got wrong) are applied first. The weighting lives in `weightFor` in [`src/lib/questions.ts`](src/lib/questions.ts) if you want to tune it.
+
+### Unseen-only practice
+
+Quick practice draws only from **unseen core questions** - questions that have never been attempted, excluding Psychometric Practice. Custom practice defaults to **Show: Unseen only** when unseen questions are available and can be switched to **All** or **Got wrong** to review. Behavioural-preference items are unscored and appear under **All**.
+
+Once every core question has been attempted, the Quick practice card reports **All done** instead of drawing repeats. Home and the category cards count unseen questions, and the count drops as questions are answered.
 
 ## Saved data
 

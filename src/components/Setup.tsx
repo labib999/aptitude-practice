@@ -17,6 +17,13 @@ const CATEGORY_OPTIONS: (Category | 'All')[] = ['All', ...CATEGORIES]
 const DIFFICULTY_OPTIONS: (Difficulty | 'Any')[] = ['Any', ...DIFFICULTIES]
 const YES_NO_OPTIONS: Either<YesNo>[] = ['Either', 'Yes', 'No']
 const COUNT_OPTIONS = [5, 10, 15, 20]
+const SHOW_OPTIONS = ['all', 'unseen', 'incorrect'] as const
+type ShowOption = (typeof SHOW_OPTIONS)[number]
+const SHOW_LABELS: Record<ShowOption, string> = {
+  all: 'All',
+  unseen: 'Unseen only',
+  incorrect: 'Got wrong',
+}
 
 function categoryLabel(value: Category | 'All'): string {
   return value === 'All' ? 'All' : CATEGORY_SHORT_LABELS[value]
@@ -29,15 +36,23 @@ interface SetupProps {
   onCancel: () => void
 }
 
-export function Setup({ initialCategory, stats, onStart, onCancel }: SetupProps) {
-  const [filters, setFilters] = useState<Filters>({
-    category: initialCategory,
+function initialFilters(category: Category | 'All', stats: Stats): Filters {
+  const base: Filters = {
+    category,
     topic: 'All',
     difficulty: 'Any',
     paper: 'Either',
     calculator: 'Either',
     onlyIncorrect: false,
-  })
+    onlyUnseen: true,
+  }
+  // Default to Unseen only when anything unseen exists in the chosen area.
+  // Otherwise open with All so the custom builder never starts empty.
+  return { ...base, onlyUnseen: filterQuestions(base, stats).length > 0 }
+}
+
+export function Setup({ initialCategory, stats, onStart, onCancel }: SetupProps) {
+  const [filters, setFilters] = useState<Filters>(() => initialFilters(initialCategory, stats))
   const [countChoice, setCountChoice] = useState<number | 'custom'>(10)
   const [customCount, setCustomCount] = useState('8')
   const [showTimer, setShowTimer] = useState(true)
@@ -45,6 +60,16 @@ export function Setup({ initialCategory, stats, onStart, onCancel }: SetupProps)
   const update = (patch: Partial<Filters>) => setFilters((current) => ({ ...current, ...patch }))
 
   const isPsychometric = filters.category === 'Psychometric Practice'
+  const showMode: ShowOption = filters.onlyUnseen ? 'unseen' : filters.onlyIncorrect ? 'incorrect' : 'all'
+
+  function setShowMode(mode: ShowOption) {
+    setFilters((current) => ({
+      ...current,
+      onlyUnseen: mode === 'unseen',
+      onlyIncorrect: mode === 'incorrect',
+    }))
+  }
+
   const topics = topicsFor(filters.category)
   const pool = filterQuestions(filters, stats)
   const available = pool.length
@@ -55,13 +80,29 @@ export function Setup({ initialCategory, stats, onStart, onCancel }: SetupProps)
   const parsedCustom = Math.floor(Number(customCount))
   const requested = countChoice === 'custom' ? (Number.isFinite(parsedCustom) ? parsedCustom : 0) : countChoice
   const actual = Math.max(0, Math.min(requested, available))
+  const showHelp =
+    showMode === 'unseen'
+      ? isPsychometric
+        ? "Only scored questions you've never attempted. Behavioural preferences have no score and appear under All."
+        : "Only questions you've never attempted. Answered questions can still be reviewed under All or Got wrong."
+      : showMode === 'incorrect'
+        ? 'Questions whose most recent answer was wrong.'
+        : 'All questions matching the filters, including ones you have already answered.'
+  const emptyMessage =
+    showMode === 'unseen'
+      ? isPsychometric
+        ? 'No unseen scored questions in this selection. Behavioural preferences appear under All.'
+        : 'No unseen questions match these filters. Switch Show to All to review.'
+      : showMode === 'incorrect'
+        ? 'No wrong answers match these filters.'
+        : 'No questions match these filters. Try loosening one.'
 
   return (
     <div className="space-y-5">
       <div>
         <h1 className="text-2xl font-semibold tracking-tight">Set up practice</h1>
         <p className="mt-2 text-sm leading-relaxed text-stone-600">
-          Choose what to practise. Your saved progress shapes the question mix.
+          Choose what to practise. New practice only shows questions you have not attempted yet unless you change Show.
         </p>
       </div>
 
@@ -75,9 +116,7 @@ export function Setup({ initialCategory, stats, onStart, onCancel }: SetupProps)
             update({
               category,
               topic: 'All',
-              ...(category === 'Psychometric Practice'
-                ? { onlyIncorrect: false, paper: 'Either', calculator: 'Either' }
-                : {}),
+              ...(category === 'Psychometric Practice' ? { paper: 'Either', calculator: 'Either' } : {}),
             })
           }
         />
@@ -116,38 +155,32 @@ export function Setup({ initialCategory, stats, onStart, onCancel }: SetupProps)
         </div>
 
         {!isPsychometric && (
-          <>
-            <div className="grid gap-5 sm:grid-cols-2">
-              <Segmented
-                label="Paper allowed"
-                value={filters.paper}
-                options={YES_NO_OPTIONS}
-                onChange={(paper) => update({ paper })}
-              />
-              <Segmented
-                label="Calculator allowed"
-                value={filters.calculator}
-                options={YES_NO_OPTIONS}
-                onChange={(calculator) => update({ calculator })}
-              />
-            </div>
-
-            <label className="flex cursor-pointer items-center justify-between gap-4 rounded-xl border border-stone-200 px-4 py-3">
-              <span>
-                <span className="block text-sm font-medium">Only questions I got wrong</span>
-                <span className="mt-0.5 block text-xs text-stone-500">
-                  Uses your most recent answer for each question.
-                </span>
-              </span>
-              <input
-                type="checkbox"
-                checked={filters.onlyIncorrect}
-                onChange={(event) => update({ onlyIncorrect: event.target.checked })}
-                className="size-5 shrink-0 accent-indigo-600"
-              />
-            </label>
-          </>
+          <div className="grid gap-5 sm:grid-cols-2">
+            <Segmented
+              label="Paper allowed"
+              value={filters.paper}
+              options={YES_NO_OPTIONS}
+              onChange={(paper) => update({ paper })}
+            />
+            <Segmented
+              label="Calculator allowed"
+              value={filters.calculator}
+              options={YES_NO_OPTIONS}
+              onChange={(calculator) => update({ calculator })}
+            />
+          </div>
         )}
+
+        <div>
+          <Segmented
+            label="Show"
+            value={showMode}
+            options={SHOW_OPTIONS}
+            formatOption={(mode) => SHOW_LABELS[mode]}
+            onChange={setShowMode}
+          />
+          <p className="mt-2 text-xs leading-relaxed text-stone-500">{showHelp}</p>
+        </div>
       </Card>
 
       <Card className="space-y-5 p-4 sm:p-6">
@@ -176,8 +209,10 @@ export function Setup({ initialCategory, stats, onStart, onCancel }: SetupProps)
           </div>
           <p className={`mt-2 text-xs ${available === 0 ? 'text-rose-600' : 'text-stone-500'}`}>
             {available === 0
-              ? 'No questions match these filters. Try loosening one.'
-              : `${available} question${available === 1 ? '' : 's'} match these filters.${
+              ? emptyMessage
+              : `${available} ${
+                  showMode === 'unseen' ? 'unseen ' : showMode === 'incorrect' ? 'wrong ' : ''
+                }question${available === 1 ? '' : 's'} ${available === 1 ? 'matches' : 'match'} these filters.${
                   requested > available ? ` Starting with ${available}.` : ''
                 }`}
           </p>

@@ -81,6 +81,9 @@ export function getResult(session: Session): SessionResult {
 }
 
 export function labelForFilters(filters: Filters): string {
+  if (filters.onlyUnseen) {
+    return filters.category !== 'All' ? `${filters.category} · unseen` : 'Unseen practice'
+  }
   if (filters.onlyIncorrect) return 'Mistake review'
   if (filters.category !== 'All') return filters.category
   if (filters.difficulty !== 'Any') return `${filters.difficulty} mixed practice`

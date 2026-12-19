@@ -1,6 +1,6 @@
 import { formatDate } from '../lib/format'
 import { CATEGORY_SHORT_LABELS } from '../lib/labels'
-import { categoryProgress, mistakesFrom, overallStats, questions } from '../lib/questions'
+import { categoryProgress, isUnseen, mistakesFrom, overallStats, questions } from '../lib/questions'
 import { CATEGORIES, type Category, type Session, type SessionSummary, type Stats } from '../types'
 import type { PillTone } from '../lib/tone'
 import { Button, Card, Pill, ProgressBar } from './ui'
@@ -17,7 +17,7 @@ interface HomeProps {
 
 function Stat({ label, value }: { label: string; value: string | number }) {
   return (
-    <div className="px-4 py-4 text-center sm:py-5">
+    <div className="rounded-xl bg-stone-50 px-3 py-3 text-center sm:py-4">
       <p className="text-lg font-semibold tabular-nums tracking-tight sm:text-xl">{value}</p>
       <p className="mt-0.5 text-xs text-stone-500">{label}</p>
     </div>
@@ -34,6 +34,11 @@ export function Home({ stats, history, session, onQuickStart, onSetup, onContinu
   const overall = overallStats(stats)
   const mistakeCount = mistakesFrom(stats).length
   const mistakeSessionSize = Math.min(10, mistakeCount)
+  const unseenCore = questions.filter(
+    (question) => question.category !== 'Psychometric Practice' && isUnseen(question, stats),
+  ).length
+  const quickCount = Math.min(10, unseenCore)
+  const quickComplete = unseenCore === 0
   const answered = session?.answers.length ?? 0
   const total = session?.questionIds.length ?? 0
 
@@ -43,7 +48,8 @@ export function Home({ stats, history, session, onQuickStart, onSetup, onContinu
         <p className="text-sm font-medium text-indigo-600">Daily practice</p>
         <h1 className="mt-1 text-2xl font-semibold tracking-tight sm:text-3xl">Aptitude practice</h1>
         <p className="mt-2 max-w-xl text-sm leading-relaxed text-stone-600 sm:text-base">
-          Short, focused sets with instant feedback. Your progress is saved on this device.
+          Short, focused sets with instant feedback. Practice draws only from questions you haven&apos;t attempted yet,
+          and your progress is saved on this device.
         </p>
       </section>
 
@@ -72,14 +78,20 @@ export function Home({ stats, history, session, onQuickStart, onSetup, onContinu
           <div>
             <h2 className="text-lg font-semibold tracking-tight">Quick practice</h2>
             <p className="mt-1 text-sm leading-relaxed text-indigo-100">
-              10 adaptive questions from the core aptitude areas. Psychometric practice stays separate.
+              {quickComplete
+                ? "You've attempted every core question. Use Custom practice or Mistakes to review."
+                : `Up to 10 adaptive questions drawn only from core questions you haven't attempted yet. ${unseenCore} unseen left. Psychometric practice stays separate.`}
             </p>
           </div>
-          <span className="shrink-0 rounded-full bg-white/15 px-2.5 py-1 text-xs font-medium">10 Qs</span>
+          <span className="shrink-0 rounded-full bg-white/15 px-2.5 py-1 text-xs font-medium">
+            {quickComplete ? 'All done' : `${quickCount} Qs`}
+          </span>
         </div>
-        <Button variant="inverse" className="mt-5 h-11 w-full sm:w-auto sm:px-5" onClick={onQuickStart}>
-          Start quick practice
-        </Button>
+        {!quickComplete && (
+          <Button variant="inverse" className="mt-5 h-11 w-full sm:w-auto sm:px-5" onClick={onQuickStart}>
+            Start quick practice
+          </Button>
+        )}
       </section>
 
       <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
@@ -93,9 +105,10 @@ export function Home({ stats, history, session, onQuickStart, onSetup, onContinu
         )}
       </div>
 
-      <Card className="grid grid-cols-3 divide-x divide-stone-200">
+      <Card className="grid grid-cols-2 gap-2 p-2 sm:grid-cols-4">
         <Stat label="Scored answers" value={overall.attempts} />
         <Stat label="Overall accuracy" value={overall.accuracy === null ? '—' : `${overall.accuracy}%`} />
+        <Stat label="Unseen core" value={unseenCore} />
         <Stat label="Sessions finished" value={history.length} />
       </Card>
 
@@ -119,9 +132,11 @@ export function Home({ stats, history, session, onQuickStart, onSetup, onContinu
                   {CATEGORY_SHORT_LABELS[category]}
                 </span>
                 <span className="mt-1 block text-xs text-stone-500">
-                  {progress.total} questions
-                  {progress.accuracy !== null ? ` · ${progress.accuracy}%` : ''}
+                  {progress.unseen} unseen · {progress.total} total
                 </span>
+                {progress.accuracy !== null && (
+                  <span className="mt-0.5 block text-xs text-stone-400">{progress.accuracy}% accuracy</span>
+                )}
               </button>
             )
           })}

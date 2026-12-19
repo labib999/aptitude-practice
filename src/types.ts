@@ -96,6 +96,8 @@ export interface Filters {
   paper: Either<YesNo>
   calculator: Either<YesNo>
   onlyIncorrect: boolean
+  /** Only questions that have never been attempted (behavioural preferences excluded). */
+  onlyUnseen: boolean
 }
 
 export interface SessionAnswer {

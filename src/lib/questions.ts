@@ -45,10 +45,20 @@ export function matchesFilters(question: Question, filters: Filters): boolean {
   return true
 }
 
+/** A scored question is unseen until it has been attempted at least once. */
+export function isUnseen(question: Question, stats: Stats): boolean {
+  if (question.kind === 'preference') return false
+  const stat = stats[question.id]
+  return !stat || stat.attempts === 0
+}
+
 export function filterQuestions(filters: Filters, stats: Stats): Question[] {
-  return questions.filter(
-    (q) => matchesFilters(q, filters) && (!filters.onlyIncorrect || stats[q.id]?.lastCorrect === false),
-  )
+  return questions.filter((question) => {
+    if (!matchesFilters(question, filters)) return false
+    if (filters.onlyUnseen && !isUnseen(question, stats)) return false
+    if (filters.onlyIncorrect && stats[question.id]?.lastCorrect !== false) return false
+    return true
+  })
 }
 
 const DAY = 24 * 60 * 60 * 1000
@@ -101,10 +111,15 @@ export function categoryProgress(category: Category, stats: Stats) {
   let attempts = 0
   let correct = 0
   let seen = 0
+  let unseen = 0
 
   for (const q of pool) {
+    if (q.kind === 'preference') continue
     const stat = stats[q.id]
-    if (!stat) continue
+    if (!stat || stat.attempts === 0) {
+      unseen += 1
+      continue
+    }
     seen += 1
     attempts += stat.attempts
     correct += stat.correct
@@ -113,6 +128,7 @@ export function categoryProgress(category: Category, stats: Stats) {
   return {
     total: pool.length,
     seen,
+    unseen,
     accuracy: attempts > 0 ? Math.round((correct / attempts) * 100) : null,
   }
 }
